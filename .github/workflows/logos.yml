@@ -1,0 +1,35 @@
+name: جلب شعارات الأندية
+
+on:
+  schedule:
+    - cron: "41 3 1 * *"   # مرة بالشهر
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: جلب الشعارات
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python3 scripts/fetch_logos.py
+
+      - name: حفظ التغييرات
+        run: |
+          [ -f data/logos.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/logos.json
+          if git diff --cached --quiet; then
+            echo "لا جديد"
+            exit 0
+          fi
+          git commit -m "تحديث شعارات الأندية"
+          git pull --rebase
+          git push
