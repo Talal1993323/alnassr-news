@@ -468,28 +468,49 @@ fun NewsScreen(state: UiState<List<NewsItem>>, now: Long, onRefresh: () -> Unit)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun StandingsScreen(state: UiState<MatchesData>, onRefresh: () -> Unit) {
-    val rows = state.data?.standings.orEmpty()
-    val myId = state.data?.team?.id
+fun StandingsScreen(state: UiState<List<StandingTable>>, onRefresh: () -> Unit) {
+    val tables = state.data.orEmpty()
+    val uri = LocalUriHandler.current
     PullToRefreshBox(isRefreshing = state.loading, onRefresh = onRefresh, modifier = Modifier.fillMaxSize()) {
         LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 8.dp)) {
-            item { Header("ترتيب الدوري", state.data?.leagueAr ?: "دوري روشن السعودي") }
-            if (rows.isEmpty()) {
-                item { EmptyState("الترتيب غير متوفر بعد", "بيظهر هنا تلقائياً أول ما تجهز البيانات") }
-            } else {
+            item { Header("الترتيب", "البطولات اللي يشارك فيها النصر") }
+            item { OfflineNote(state.failed && state.data != null) }
+            if (tables.isEmpty()) {
                 item {
-                    CardBox(Modifier.padding(horizontal = 16.dp).padding(top = 16.dp)) {
-                        Column(Modifier.padding(vertical = 8.dp)) {
-                            StandingLine("#", null, "النادي", "لعب", "+/-", "نقاط", header = true, highlight = false)
-                            rows.forEach { r ->
-                                StandingLine(
-                                    "${r.rank}", r.team.logo, r.team.nameAr, "${r.played}",
-                                    if (r.gd > 0) "+${r.gd}" else "${r.gd}", "${r.points}",
-                                    header = false, highlight = r.team.id == myId,
-                                )
+                    if (state.loading) EmptyState("جاري التحميل…", "")
+                    else EmptyState("الترتيب غير متوفر حالياً", "اسحب للتحديث")
+                }
+            } else {
+                tables.forEach { t ->
+                    item(key = t.titleAr) { Column {
+                        SectionTitle(t.titleAr)
+                        CardBox(Modifier.padding(horizontal = 16.dp)) {
+                            Column(Modifier.padding(vertical = 8.dp)) {
+                                StandingLine("#", null, "النادي", "لعب", "+/-", "نقاط", header = true, highlight = false)
+                                t.rows.forEach { r ->
+                                    StandingLine(
+                                        "${r.rank}", "", r.nameAr, "${r.played}",
+                                        if (r.gd > 0) "+${r.gd}" else "${r.gd}", "${r.points}",
+                                        header = false, highlight = r.isNassr,
+                                    )
+                                }
                             }
                         }
-                    }
+                        if (t.source.isNotBlank()) {
+                            Text(
+                                "المصدر: ${t.source}", color = NassrColors.Muted, fontSize = 11.sp,
+                                modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp)
+                                    .clickable(enabled = t.sourceUrl.isNotBlank()) { runCatching { uri.openUri(t.sourceUrl) } },
+                            )
+                        }
+                    } }
+                }
+                item {
+                    Text(
+                        "كأس الملك والسوبر بنظام خروج المغلوب، فما لها جدول ترتيب",
+                        color = NassrColors.Muted, fontSize = 12.sp, textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 12.dp),
+                    )
                 }
             }
             item { Footer() }
@@ -512,7 +533,7 @@ private fun StandingLine(
     ) {
         Text(rank, Modifier.width(28.dp), color = color, fontWeight = weight, fontSize = 13.sp)
         if (logo != null) {
-            TeamLogo(logo, 22)
+            TeamLogo(logo, 22, name)
             Spacer(Modifier.width(8.dp))
         }
         Text(name, Modifier.weight(1f), color = color, fontWeight = weight, fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)

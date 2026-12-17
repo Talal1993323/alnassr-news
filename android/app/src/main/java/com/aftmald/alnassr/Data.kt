@@ -25,6 +25,7 @@ import java.time.format.DateTimeFormatter
 object Urls {
     private const val BASE = "https://raw.githubusercontent.com/Talal1993323/alnassr-news/main/data/"
     const val NEWS = BASE + "news.json"
+    const val STANDINGS = BASE + "standings.json"
 
     // تقويم FotMob الرسمي لمباريات النصر (مخصص لبرامج التقويم) — يُقرأ من جوال المستخدم مباشرة
     const val MATCHES_ICS = "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/101918.ics"
@@ -65,6 +66,13 @@ data class MatchesData(
     val standings: List<StandingRow>,
     val updatedAtMs: Long,
 )
+
+data class TableRow(
+    val rank: Int, val nameAr: String, val isNassr: Boolean, val played: Int,
+    val win: Int, val draw: Int, val lose: Int, val gd: Int, val points: Int,
+)
+
+data class StandingTable(val titleAr: String, val source: String, val sourceUrl: String, val rows: List<TableRow>)
 
 data class NewsItem(val id: String, val title: String, val source: String, val link: String, val publishedMs: Long)
 
@@ -230,6 +238,24 @@ fun matchesFromIcs(text: String): MatchesData {
     )
 }
 
+fun parseStandings(json: String): List<StandingTable> =
+    JSONObject(json).optJSONArray("tables").mapObjects { t ->
+        StandingTable(
+            titleAr = t.optString("title_ar"),
+            source = t.optString("source"),
+            sourceUrl = t.optString("source_url"),
+            rows = t.optJSONArray("rows").mapObjects { r ->
+                TableRow(
+                    rank = r.optInt("rank"),
+                    nameAr = r.optString("name_ar").ifBlank { r.optString("name") },
+                    isNassr = r.optBoolean("is_nassr"),
+                    played = r.optInt("played"), win = r.optInt("win"), draw = r.optInt("draw"),
+                    lose = r.optInt("lose"), gd = r.optInt("gd"), points = r.optInt("points"),
+                )
+            },
+        )
+    }.filter { it.rows.isNotEmpty() }
+
 fun parseNews(json: String): List<NewsItem> =
     JSONObject(json).optJSONArray("items").mapObjects { n ->
         NewsItem(
@@ -277,6 +303,11 @@ class Repository(context: Context) {
         return txt?.let { t -> runCatching { matchesFromIcs(t) }.getOrNull()?.takeIf { it.fixtures.isNotEmpty() } } to online
     }
 
+    suspend fun standings(): Pair<List<StandingTable>?, Boolean> {
+        val (txt, online) = load(Urls.STANDINGS, "standings")
+        return txt?.let { runCatching { parseStandings(it) }.getOrNull() } to online
+    }
+
     suspend fun news(): Pair<List<NewsItem>?, Boolean> {
         val (txt, online) = load(Urls.NEWS, "news")
         return txt?.let { runCatching { parseNews(it) }.getOrNull() } to online
@@ -294,9 +325,13 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val _news = MutableStateFlow(UiState<List<NewsItem>>())
     val news: StateFlow<UiState<List<NewsItem>>> = _news
 
+    private val _standings = MutableStateFlow(UiState<List<StandingTable>>())
+    val standings: StateFlow<UiState<List<StandingTable>>> = _standings
+
     init {
         refreshMatches()
         refreshNews()
+        refreshStandings()
         // حول وقت المباراة: نعيد قراءة التقويم كل 10 دقائق (مثل برامج التقويم، بدون إزعاج للمصدر)
         viewModelScope.launch {
             while (true) {
@@ -311,6 +346,14 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             if (!quiet) _matches.value = _matches.value.copy(loading = true)
             val (d, online) = repo.matches()
             _matches.value = UiState(d ?: _matches.value.data, loading = false, failed = !online)
+        }
+    }
+
+    fun refreshStandings() {
+        viewModelScope.launch {
+            _standings.value = _standings.value.copy(loading = true)
+            val (d, online) = repo.standings()
+            _standings.value = UiState(d ?: _standings.value.data, loading = false, failed = !online)
         }
     }
 
