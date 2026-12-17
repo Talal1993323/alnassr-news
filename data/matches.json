@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "league_id": 307,
+    "league_name": "Pro League",
+    "league_logo": "https://media.api-sports.io/football/leagues/307.png",
+    "season": 2026,
+    "team_id": 2939,
+    "team": {
+      "id": 2939,
+      "name": "Al-Nassr",
+      "name_ar": "النصر",
+      "logo": "https://media.api-sports.io/football/teams/2939.png"
+    },
+    "last_full": "2026-12-17T22:02:48Z"
+  },
+  "team": {
+    "id": 2939,
+    "name": "Al-Nassr",
+    "name_ar": "النصر",
+    "logo": "https://media.api-sports.io/football/teams/2939.png"
+  },
+  "league": {
+    "id": 307,
+    "name": "Pro League",
+    "name_ar": "دوري روشن السعودي",
+    "logo": "https://media.api-sports.io/football/leagues/307.png",
+    "season": 2026
+  },
+  "fixtures": [],
+  "standings": [],
+  "api_errors": [
+    "/fixtures {'team': 2939, 'season': 2026}: {\"plan\": \"Free plans do not have access to this season, try from 2022 to 2024.\"}",
+    "/standings {'league': 307, 'season': 2026}: {\"plan\": \"Free plans do not have access to this season, try from 2022 to 2024.\"}"
+  ],
+  "updated_at": "2026-12-17T22:02:48Z"
+}
