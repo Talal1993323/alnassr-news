@@ -135,9 +135,19 @@ fun CardBox(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
 }
 
 @Composable
-fun TeamLogo(url: String, size: Int) {
+fun TeamLogo(url: String, size: Int, name: String = "") {
     if (url.isBlank()) {
-        Box(Modifier.size(size.dp).clip(CircleShape).background(NassrColors.Bg))
+        val mine = name == "النصر"
+        Box(
+            Modifier.size(size.dp).clip(CircleShape).background(if (mine) NassrColors.Yellow else NassrColors.Navy),
+            contentAlignment = Alignment.Center,
+        ) {
+            Text(
+                name.removePrefix("ال").take(1),
+                color = if (mine) NassrColors.Navy else NassrColors.Yellow,
+                fontWeight = FontWeight.ExtraBold, fontSize = (size * 0.42f).sp,
+            )
+        }
     } else {
         AsyncImage(model = url, contentDescription = null, modifier = Modifier.size(size.dp))
     }
@@ -222,7 +232,7 @@ fun MatchesScreen(state: UiState<MatchesData>, now: Long, onRefresh: () -> Unit)
             if (data == null || data.fixtures.isEmpty()) {
                 item {
                     if (state.loading) EmptyState("جاري التحميل…", "")
-                    else EmptyState("المباريات غير متوفرة بعد", "أول ما تجهز بيانات المباريات بتظهر هنا تلقائياً. اسحب للتحديث.")
+                    else EmptyState("تعذّر تحميل المباريات", "تأكد من الاتصال واسحب للتحديث")
                 }
             } else {
                 val fx = data.fixtures
@@ -252,7 +262,11 @@ fun MatchesScreen(state: UiState<MatchesData>, now: Long, onRefresh: () -> Unit)
 @Composable
 fun HeroMatch(f: Fixture, now: Long, myTeamId: Int?) {
     val phase = f.phase(now)
-    CardBox(Modifier.padding(horizontal = 16.dp).padding(top = 16.dp)) {
+    val uri = LocalUriHandler.current
+    CardBox(
+        Modifier.padding(horizontal = 16.dp).padding(top = 16.dp)
+            .clickable(enabled = f.link.isNotBlank()) { runCatching { uri.openUri(f.link) } },
+    ) {
         Column(Modifier.padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
                 listOf(f.competitionAr, f.roundAr).filter { it.isNotBlank() }.joinToString(" • "),
@@ -269,12 +283,12 @@ fun HeroMatch(f: Fixture, now: Long, myTeamId: Int?) {
                 Phase.LIVE -> {
                     LiveBadge("مباشر  ${f.approxMinute(now)}")
                     Spacer(Modifier.height(8.dp))
-                    Text("النتيجة تتحدث بين الشوطين ونهاية المباراة", color = NassrColors.Muted, fontSize = 12.sp)
+                    Text("النتيجة النهائية تظهر هنا بعد صافرة النهاية", color = NassrColors.Muted, fontSize = 12.sp)
                 }
                 Phase.HALFTIME -> {
                     LiveBadge("استراحة بين الشوطين")
                 }
-                Phase.UPCOMING -> Countdown(f.kickoffMs - now)
+                Phase.UPCOMING -> if (f.timeTbd) Pill("موعد الانطلاق لم يُعلن بعد") else Countdown(f.kickoffMs - now)
                 Phase.FINISHED -> {
                     val r = resultFor(f, myTeamId)
                     Pill("انتهت${if (r.isNotEmpty()) " • $r" else ""}")
@@ -293,7 +307,7 @@ fun HeroMatch(f: Fixture, now: Long, myTeamId: Int?) {
 @Composable
 private fun HeroTeam(t: Team, modifier: Modifier) {
     Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
-        TeamLogo(t.logo, 60)
+        TeamLogo(t.logo, 60, t.nameAr)
         Spacer(Modifier.height(8.dp))
         Text(
             t.nameAr, fontWeight = FontWeight.Bold, color = NassrColors.Text, fontSize = 15.sp,
@@ -307,7 +321,10 @@ private fun HeroCenter(f: Fixture, phase: Phase, now: Long) {
     val hasScore = f.goalsHome != null && f.goalsAway != null
     when {
         phase == Phase.UPCOMING -> Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(timeText(f.kickoffMs), fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, color = NassrColors.Navy)
+            Text(
+                if (f.timeTbd) "—" else timeText(f.kickoffMs),
+                fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, color = NassrColors.Navy,
+            )
             Text(dayText(f.kickoffMs), color = NassrColors.Muted, fontSize = 12.sp, textAlign = TextAlign.Center)
         }
         hasScore -> Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -349,7 +366,11 @@ private fun CountBox(v: Long, label: String) {
 @Composable
 fun MatchRow(f: Fixture, now: Long) {
     val phase = f.phase(now)
-    CardBox(Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) {
+    val uri = LocalUriHandler.current
+    CardBox(
+        Modifier.padding(horizontal = 16.dp, vertical = 5.dp)
+            .clickable(enabled = f.link.isNotBlank()) { runCatching { uri.openUri(f.link) } },
+    ) {
         Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
             Text(
                 "${dayText(f.kickoffMs)} • ${f.competitionAr}",
@@ -358,12 +379,12 @@ fun MatchRow(f: Fixture, now: Long) {
             Spacer(Modifier.height(8.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
-                    TeamLogo(f.home.logo, 26)
+                    TeamLogo(f.home.logo, 26, f.home.nameAr)
                     Spacer(Modifier.width(8.dp))
                     Text(f.home.nameAr, fontWeight = FontWeight.SemiBold, fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
                 val center = when {
-                    phase == Phase.UPCOMING -> timeText(f.kickoffMs)
+                    phase == Phase.UPCOMING -> if (f.timeTbd) "—" else timeText(f.kickoffMs)
                     f.goalsHome != null && f.goalsAway != null -> "${f.goalsHome} - ${f.goalsAway}"
                     phase == Phase.OFF -> statusText(f.status)
                     else -> "–"
@@ -375,7 +396,7 @@ fun MatchRow(f: Fixture, now: Long) {
                 Row(Modifier.weight(1f), horizontalArrangement = Arrangement.End, verticalAlignment = Alignment.CenterVertically) {
                     Text(f.away.nameAr, fontWeight = FontWeight.SemiBold, fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     Spacer(Modifier.width(8.dp))
-                    TeamLogo(f.away.logo, 26)
+                    TeamLogo(f.away.logo, 26, f.away.nameAr)
                 }
             }
         }

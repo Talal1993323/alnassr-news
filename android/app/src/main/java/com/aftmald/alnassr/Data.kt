@@ -15,13 +15,19 @@ import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URL
 import java.time.Instant
+import java.time.LocalDate
+import java.time.LocalDateTime
+import java.time.ZoneOffset
+import java.time.format.DateTimeFormatter
 
 // ===================== المصادر =====================
 
 object Urls {
     private const val BASE = "https://raw.githubusercontent.com/Talal1993323/alnassr-news/main/data/"
     const val NEWS = BASE + "news.json"
-    const val MATCHES = BASE + "matches.json"
+
+    // تقويم FotMob الرسمي لمباريات النصر (مخصص لبرامج التقويم) — يُقرأ من جوال المستخدم مباشرة
+    const val MATCHES_ICS = "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/101918.ics"
 }
 
 // ===================== النماذج =====================
@@ -41,6 +47,8 @@ data class Fixture(
     val goalsAway: Int?,
     val htHome: Int?,
     val htAway: Int?,
+    val timeTbd: Boolean = false,   // الوقت لم يُعلن بعد
+    val link: String = "",
 ) {
     val kickoffMs get() = ts * 1000
 }
@@ -96,6 +104,7 @@ fun Fixture.approxMinute(now: Long): String {
 
 fun MatchesData.needsLivePolling(now: Long) = fixtures.any {
     it.phase(now) == Phase.LIVE || it.phase(now) == Phase.HALFTIME ||
+        (it.phase(now) == Phase.PENDING && now - it.kickoffMs < 8 * 3600_000L) ||
         (it.phase(now) == Phase.UPCOMING && it.kickoffMs - now < 10 * 60 * 1000)
 }
 
@@ -118,39 +127,106 @@ private inline fun <T> JSONArray?.mapObjects(f: (JSONObject) -> T): List<T> {
     return (0 until length()).mapNotNull { i -> optJSONObject(i)?.let { runCatching { f(it) }.getOrNull() } }
 }
 
-fun parseMatches(json: String): MatchesData {
-    val root = JSONObject(json)
-    val fixtures = root.optJSONArray("fixtures").mapObjects { f ->
-        val goals = f.optJSONObject("goals") ?: JSONObject()
-        val ht = f.optJSONObject("ht") ?: JSONObject()
-        Fixture(
-            id = f.optLong("id"),
-            ts = f.optLong("ts"),
-            status = f.optString("status"),
-            competitionAr = f.optString("competition_ar"),
-            roundAr = f.optString("round_ar"),
-            venue = f.optString("venue"),
-            home = parseTeam(f.optJSONObject("home")),
-            away = parseTeam(f.optJSONObject("away")),
-            goalsHome = goals.intOrNull("home"),
-            goalsAway = goals.intOrNull("away"),
-            htHome = ht.intOrNull("home"),
-            htAway = ht.intOrNull("away"),
-        )
-    }.sortedBy { it.ts }
-    val standings = root.optJSONArray("standings").mapObjects { r ->
-        StandingRow(
-            rank = r.optInt("rank"), team = parseTeam(r.optJSONObject("team")),
-            played = r.optInt("played"), win = r.optInt("win"), draw = r.optInt("draw"),
-            lose = r.optInt("lose"), gd = r.optInt("gd"), points = r.optInt("points"),
-        )
+// ===================== تقويم ICS =====================
+
+private val TEAMS_AR = mapOf(
+    "nassr" to "النصر", "hilal" to "الهلال", "ittihad" to "الاتحاد", "ahli" to "الأهلي",
+    "shabab" to "الشباب", "ettifaq" to "الاتفاق", "fateh" to "الفتح", "taawoun" to "التعاون",
+    "fayha" to "الفيحاء", "khaleej" to "الخليج", "riyadh" to "الرياض", "kholood" to "الخلود",
+    "okhdood" to "الأخدود", "damac" to "ضمك", "qadsiah" to "القادسية", "hazem" to "الحزم",
+    "najma" to "النجمة", "neom" to "نيوم", "diriyah" to "الدرعية", "faisaly" to "الفيصلي",
+    "abha" to "أبها", "wehda" to "الوحدة", "orobah" to "العروبة",
+    // أندية خارجية (آسيا)
+    "ain" to "العين", "sadd" to "السد", "gharafa" to "الغرافة", "wasl" to "الوصل",
+    "shamal" to "الشمال", "shababahlidubai" to "شباب الأهلي دبي",
+    "pakhtakortashkent" to "باختاكور طشقند", "neftchifargona" to "نفتشي فرغانة",
+)
+
+/** مطابقة كاملة على الاسم المبسّط فقط (عشان «شباب الأهلي دبي» ما يصير «الشباب») */
+fun teamAr(name: String): String {
+    val key = name.lowercase()
+        .replace(Regex("\\b(al|fc|sc|club|saudi)\\b"), " ")
+        .replace(Regex("[^a-z]"), "")
+    return TEAMS_AR[key] ?: name
+}
+
+fun competitionAr(name: String): String {
+    val n = name.lowercase()
+    return when {
+        "elite" in n -> "دوري أبطال آسيا للنخبة"
+        "champions league two" in n -> "دوري أبطال آسيا 2"
+        "champions league" in n -> "دوري أبطال آسيا"
+        "super cup" in n -> "كأس السوبر السعودي"
+        "king" in n -> "كأس الملك"
+        "pro league" in n -> "دوري روشن السعودي"
+        "club world cup" in n -> "كأس العالم للأندية"
+        "friendl" in n -> "مباراة ودية"
+        else -> name
     }
+}
+
+private val ICS_DT = DateTimeFormatter.ofPattern("yyyyMMdd'T'HHmmss")
+private val SUMMARY_RE = Regex("^(.+?)\\s+-\\s+(.+?)(?:\\s*\\((\\d+)\\s*-\\s*(\\d+)\\))?\\s*$")
+
+private fun icsUnescape(v: String) = v.replace("\\n", "\n").replace("\\N", "\n")
+    .replace("\\,", ",").replace("\\;", ";").replace("\\\\", "\\")
+
+fun parseIcs(text: String): List<Fixture> {
+    val unfolded = text.replace("\r\n", "\n").replace(Regex("\n[ \t]"), "")
+    return unfolded.split("BEGIN:VEVENT").drop(1).mapNotNull { block ->
+        runCatching {
+            val ev = block.substringBefore("BEGIN:VALARM").substringBefore("END:VEVENT")
+            fun field(name: String): String? = ev.lineSequence()
+                .firstOrNull { it.startsWith("$name:") || it.startsWith("$name;") }
+                ?.substringAfter(":")?.trim()
+
+            val dt = field("DTSTART") ?: return@runCatching null
+            val raw = dt.removeSuffix("Z")
+            val (ts, tbd) = if (raw.length == 8) {
+                LocalDate.parse(raw, DateTimeFormatter.BASIC_ISO_DATE).atStartOfDay().toEpochSecond(ZoneOffset.UTC) to true
+            } else {
+                LocalDateTime.parse(raw, ICS_DT).toEpochSecond(ZoneOffset.UTC) to raw.endsWith("T000000")
+            }
+
+            val summary = icsUnescape(field("SUMMARY").orEmpty()).dropWhile { !it.isLetterOrDigit() }.trim()
+            val m = SUMMARY_RE.find(summary) ?: return@runCatching null
+            val home = m.groupValues[1].trim()
+            val away = m.groupValues[2].trim()
+            val gh = m.groupValues[3].toIntOrNull()
+            val ga = m.groupValues[4].toIntOrNull()
+
+            val desc = icsUnescape(field("DESCRIPTION").orEmpty())
+            val competition = desc.substringAfter("\n", "").trim()
+            val uid = field("UID").orEmpty()
+
+            fun team(n: String) = Team(
+                id = if (teamAr(n) == "النصر") 1 else n.hashCode(),
+                name = n, nameAr = teamAr(n), logo = "",
+            )
+            Fixture(
+                id = uid.substringBefore("-").toLongOrNull() ?: summary.hashCode().toLong(),
+                ts = ts,
+                status = if (gh != null && ga != null) "FT" else "NS",
+                competitionAr = competitionAr(competition),
+                roundAr = "",
+                venue = icsUnescape(field("LOCATION").orEmpty()).substringBefore(",").trim(),
+                home = team(home), away = team(away),
+                goalsHome = gh, goalsAway = ga, htHome = null, htAway = null,
+                timeTbd = tbd,
+                link = field("URL").orEmpty(),
+            )
+        }.getOrNull()
+    }.sortedBy { it.ts }
+}
+
+fun matchesFromIcs(text: String): MatchesData {
+    val fixtures = parseIcs(text)
     return MatchesData(
-        team = root.optJSONObject("team")?.let { parseTeam(it) },
-        leagueAr = root.optJSONObject("league")?.optString("name_ar").orEmpty().ifBlank { "دوري روشن السعودي" },
+        team = Team(1, "Al Nassr FC", "النصر", ""),
+        leagueAr = "مواعيد ونتائج النصر",
         fixtures = fixtures,
-        standings = standings,
-        updatedAtMs = parseInstant(root.optString("updated_at")),
+        standings = emptyList(),
+        updatedAtMs = System.currentTimeMillis(),
     )
 }
 
@@ -197,8 +273,8 @@ class Repository(context: Context) {
     }
 
     suspend fun matches(): Pair<MatchesData?, Boolean> {
-        val (txt, online) = load(Urls.MATCHES, "matches")
-        return txt?.let { runCatching { parseMatches(it) }.getOrNull() } to online
+        val (txt, online) = load(Urls.MATCHES_ICS, "matches_ics")
+        return txt?.let { t -> runCatching { matchesFromIcs(t) }.getOrNull()?.takeIf { it.fixtures.isNotEmpty() } } to online
     }
 
     suspend fun news(): Pair<List<NewsItem>?, Boolean> {
@@ -221,10 +297,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     init {
         refreshMatches()
         refreshNews()
-        // وقت المباراة: نعيد القراءة كل دقيقة عشان النتيجة تظهر أول ما تتحدث
+        // حول وقت المباراة: نعيد قراءة التقويم كل 10 دقائق (مثل برامج التقويم، بدون إزعاج للمصدر)
         viewModelScope.launch {
             while (true) {
-                delay(60_000)
+                delay(10 * 60_000L)
                 if (_matches.value.data?.needsLivePolling(System.currentTimeMillis()) == true) refreshMatches(quiet = true)
             }
         }
