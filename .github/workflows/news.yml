@@ -1,0 +1,36 @@
+name: جلب أخبار النصر
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # كل نص ساعة (بتوقيت UTC، وGitHub ممكن يتأخر كم دقيقة)
+  workflow_dispatch:          # زر تشغيل يدوي من تبويب Actions
+
+permissions:
+  contents: write             # عشان يقدر يحفظ news.json في المستودع
+
+concurrency:
+  group: fetch-news
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: جلب الأخبار
+        run: python3 scripts/fetch_news.py
+
+      - name: حفظ التغييرات
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if git diff --cached --quiet; then
+            echo "لا جديد"
+            exit 0
+          fi
+          git commit -m "تحديث أخبار النصر"
+          git pull --rebase
+          git push
