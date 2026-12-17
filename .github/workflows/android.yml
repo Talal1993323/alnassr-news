@@ -1,0 +1,52 @@
+name: بناء التطبيق
+
+on:
+  push:
+    branches: [main]
+    paths: ["android/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: "8.10.2"
+
+      # نفس مفتاح التوقيع في كل بناء، عشان التحديث يركب فوق النسخة القديمة
+      - name: مفتاح التوقيع
+        uses: actions/cache@v6
+        with:
+          path: ~/.android/debug.keystore
+          key: alnassr-debug-keystore-v1
+
+      - name: بناء APK
+        working-directory: android
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: نشر الإصدار
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk AlNassr.apk
+          TAG="v1.0.${{ github.run_number }}"
+          gh release create "$TAG" AlNassr.apk \
+            --title "النصر $TAG" \
+            --notes "تحميل مباشر: https://github.com/${{ github.repository }}/releases/latest/download/AlNassr.apk" \
+            --latest
