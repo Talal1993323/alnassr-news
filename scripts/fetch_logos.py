@@ -1,102 +1,73 @@
 #!/usr/bin/env python3
 """
-يجيب روابط شعارات الأندية (اللي يواجهها النصر أو في جداوله) من API-Football ويحفظها في data/logos.json
-المفتاح: API_FOOTBALL_KEY. البحث عن الفرق متاح في الخطة المجانية (~20 طلب لكل تشغيل).
-التطبيق يعرض الشعار من الرابط مباشرة، وإذا ما لقى شعار يعرض أول حرف.
+يجيب شعارات الأندية من TheSportsDB (الـ API المجاني، المفتاح العام 123) ويحفظها في data/logos.json
+
+الخطة المجانية محدودة: البحث في الدوري يرجع أول 10 أندية فقط، والترتيب أول 5،
+فالتغطية جزئية. نحتفظ بأي شعار انحفظ سابقاً، ونضيف الجديد.
+طلبات قليلة جداً مع انتظار بينها احتراماً لحدود الموقع.
 """
 import json
-import os
 import re
 import sys
 import time
 import urllib.parse
 import urllib.request
+from datetime import datetime, timezone
 from pathlib import Path
 
 OUTPUT = Path(__file__).resolve().parent.parent / "data" / "logos.json"
-API = "https://v3.football.api-sports.io"
-SA, AE, QA, UZ, IR, IQ = "Saudi-Arabia", "United-Arab-Emirates", "Qatar", "Uzbekistan", "Iran", "Iraq"
+BASE = "https://www.thesportsdb.com/api/v1/json/123/"
+UA = "AlNassrApp/1.0 (https://github.com/Talal1993323/alnassr-news)"
+PAUSE = 4
 
-# (الاسم العربي كما يظهر في التطبيق، كلمات البحث في اسم الفريق، الدولة، نص البحث)
-TARGETS = [
-    ("النصر", ["nassr"], SA, "Nassr"),
-    ("الهلال", ["hilal"], SA, "Hilal"),
-    ("الاتحاد", ["ittihad"], SA, "Ittihad"),
-    ("الأهلي", ["ahli"], SA, "Ahli"),
-    ("الشباب", ["shabab"], SA, "Shabab"),
-    ("الاتفاق", ["ettifaq", "ittifaq"], SA, "Ettifaq"),
-    ("الفتح", ["fateh", "fatah"], SA, "Fateh"),
-    ("التعاون", ["taawo", "taawu"], SA, "Taawoun"),
-    ("الفيحاء", ["fayha", "feiha", "faiha"], SA, "Fayha"),
-    ("الخليج", ["khaleej", "khalij"], SA, "Khaleej"),
-    ("الرياض", ["riyadh"], SA, "Riyadh"),
-    ("الخلود", ["kholood", "khulud"], SA, "Kholood"),
-    ("الأخدود", ["okhdood", "akhdoud", "ukhdood"], SA, "Okhdood"),
-    ("ضمك", ["damac", "dhamk"], SA, "Damac"),
-    ("القادسية", ["qadisiya", "qadsiah", "qadsia", "qadisiyah"], SA, "Qadsiah"),
-    ("الحزم", ["hazem", "hazm"], SA, "Hazem"),
-    ("النجمة", ["najma"], SA, "Najma"),
-    ("نيوم", ["neom"], SA, "Neom"),
-    ("الدرعية", ["diriyah", "diriya"], SA, "Diriyah"),
-    ("الفيصلي", ["faisaly", "faysali"], SA, "Faisaly"),
-    ("أبها", ["abha"], SA, "Abha"),
-    ("العروبة", ["orobah", "urubah", "oruba"], SA, "Orobah"),
-    ("الوحدة", ["wehda", "wahda"], SA, "Wehda"),
-    ("الرائد", ["raed"], SA, "Raed"),
+# (الاسم العربي في التطبيق، كلمات مطابقة في الاسم الإنجليزي بعد التبسيط)
+TEAMS = [
+    ("النصر", ["alnassr"]), ("الهلال", ["alhilal"]), ("الاتحاد", ["alittihad"]),
+    ("الأهلي", ["alahli"]), ("الشباب", ["alshabab"]), ("الاتفاق", ["alettifaq", "alittifaq"]),
+    ("الفتح", ["alfateh"]), ("التعاون", ["altaawoun", "altaawon"]), ("الفيحاء", ["alfayha", "alfeiha"]),
+    ("الخليج", ["alkhaleej"]), ("الرياض", ["alriyadh"]), ("الخلود", ["alkholood"]),
+    ("الأخدود", ["alokhdood", "alakhdoud"]), ("ضمك", ["damac", "dhamk"]),
+    ("القادسية", ["alqadsiah", "alqadisiyah", "alqadsia"]), ("الحزم", ["alhazem", "alhazm"]),
+    ("النجمة", ["alnajma"]), ("نيوم", ["neom"]), ("الدرعية", ["aldiriyah"]),
+    ("الفيصلي", ["alfaisaly"]), ("أبها", ["abha"]), ("العروبة", ["alorobah", "aluruba"]),
+    ("الوحدة", ["alwehda"]), ("الرائد", ["alraed"]),
     # آسيا
-    ("العين", ["alain"], AE, "Al Ain"),
-    ("الوصل", ["wasl"], AE, "Wasl"),
-    ("شباب الأهلي", ["shababalahli", "shababahli"], AE, "Shabab Al Ahli"),
-    ("السد", ["sadd"], QA, "Sadd"),
-    ("الغرافة", ["gharafa"], QA, "Gharafa"),
-    ("الشمال", ["shamal"], QA, "Shamal"),
-    ("باختاكور", ["pakhtakor", "paxtakor"], UZ, "Pakhtakor"),
-    ("نفتشي", ["neftchi"], UZ, "Neftchi"),
-    ("استقلال طهران", ["esteghlal"], IR, "Esteghlal"),
-    ("تراكتور", ["tractor"], IR, "Tractor"),
-    ("القوة الجوية", ["quwa", "jawiya", "airforce"], IQ, "Quwa"),
+    ("العين", ["alain"]), ("الوصل", ["alwasl"]), ("شباب الأهلي", ["shababalahli"]),
+    ("السد", ["alsadd"]), ("الغرافة", ["algharafa"]), ("الشمال", ["alshamal"]),
+    ("باختاكور", ["pakhtakor", "paxtakor"]), ("نفتشي", ["neftchi"]),
+    ("استقلال طهران", ["esteghlal"]), ("تراكتور", ["tractor"]), ("القوة الجوية", ["alquwa", "airforce"]),
 ]
+
+SAUDI_COUNT = 24  # أول 24 في القائمة أندية سعودية
+
+# مصادر قليلة: كل طلب يرجع مجموعة أندية
+SEARCH_LEAGUES = ["Saudi-Arabian Pro League", "UAE Pro League", "Qatar Stars League"]
+SPL_ID = "4668"
+
+
+def season_label() -> str:
+    now = datetime.now(timezone.utc)
+    y = now.year if now.month >= 7 else now.year - 1
+    return f"{y}-{y + 1}"
+
+
+def get(path: str) -> dict:
+    req = urllib.request.Request(BASE + path, headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return json.loads(r.read().decode("utf-8")) or {}
+    except Exception as e:
+        print(f"✗ {path}: {e}", file=sys.stderr)
+        return {}
+    finally:
+        time.sleep(PAUSE)
 
 
 def simple(name: str) -> str:
-    return re.sub(r"[^a-z]", "", name.lower())
-
-
-class Api:
-    def __init__(self, key: str):
-        self.key = key
-        self.calls = 0
-
-    def get(self, path: str, **params) -> list:
-        url = f"{API}{path}?{urllib.parse.urlencode(params)}"
-        req = urllib.request.Request(url, headers={"x-apisports-key": self.key})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            data = json.loads(r.read().decode("utf-8"))
-        self.calls += 1
-        if data.get("errors"):
-            print(f"✗ {path} {params}: {data['errors']}", file=sys.stderr)
-        time.sleep(7)  # الخطة المجانية: 10 طلبات بالدقيقة
-        return data.get("response") or []
-
-
-def pick(teams: list, keys: list[str], country: str):
-    for t in teams:
-        tm = t.get("team", {})
-        if tm.get("country") != country or not tm.get("logo"):
-            continue
-        n = simple(tm.get("name", ""))
-        if any(k in n for k in keys):
-            return tm
-    return None
+    return re.sub(r"[^a-z]", "", (name or "").lower())
 
 
 def main() -> int:
-    key = os.environ.get("API_FOOTBALL_KEY", "").strip()
-    if not key:
-        print("لا يوجد API_FOOTBALL_KEY — تم التخطي")
-        return 0
-    api = Api(key)
-
     old = {}
     if OUTPUT.exists():
         try:
@@ -104,29 +75,36 @@ def main() -> int:
         except json.JSONDecodeError:
             old = {}
 
-    # الدوري السعودي (موسم 2024 متاح مجاناً) يغطي أغلب الأندية بطلب واحد
-    league = api.get("/teams", league=307, season=2024)
-    found: dict[str, str] = {}
-    for ar, keys, country, term in TARGETS:
-        tm = pick(league, keys, country) if country == SA else None
-        if not tm and ar not in old:
-            tm = pick(api.get("/teams", search=term), keys, country)
-        if tm:
-            found[ar] = tm["logo"]
-            print(f"✓ {ar}: {tm['name']}")
-        elif ar in old:
-            found[ar] = old[ar]
-        else:
-            print(f"✗ {ar}: ما لقيت شعار", file=sys.stderr)
+    # (اسم إنجليزي, رابط الشعار, هل هو سعودي) — عشان «الأهلي» القطري ما يغطي على السعودي
+    candidates: list[tuple[str, str, bool]] = []
+    for lg in SEARCH_LEAGUES:
+        for t in (get("search_all_teams.php?l=" + urllib.parse.quote(lg)).get("teams") or []):
+            candidates.append((t.get("strTeam", ""), t.get("strBadge") or "", lg == SEARCH_LEAGUES[0]))
+    for t in (get(f"lookuptable.php?l={SPL_ID}&s={season_label()}").get("table") or []):
+        candidates.append((t.get("strTeam", ""), t.get("strBadge") or "", True))
 
-    if not found:
-        return 1
+    found = dict(old)
+    for name, badge, saudi in candidates:
+        if not badge:
+            continue
+        key = simple(name)
+        for i, (ar, keys) in enumerate(TEAMS):
+            if (i < SAUDI_COUNT) != saudi:
+                continue
+            if any(k == key or key.startswith(k) for k in keys):
+                url = badge.rstrip("/") + "/small"
+                if found.get(ar) != url:
+                    print(f"✓ {ar} ← {name}")
+                found[ar] = url
+                break
+
+    missing = [ar for ar, _ in TEAMS if ar not in found]
+    print(f"شعارات متوفرة: {len(found)} — بدون شعار: {', '.join(missing) or 'لا يوجد'}")
     if found == old:
-        print(f"لا تغيير ({api.calls} طلب)")
+        print("لا تغيير")
         return 0
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(json.dumps({"teams": found}, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"تم الحفظ: {len(found)} شعار ({api.calls} طلب)")
+    OUTPUT.write_text(json.dumps({"source": "TheSportsDB", "teams": found}, ensure_ascii=False, indent=2), encoding="utf-8")
     return 0
 
 
