@@ -1,0 +1,39 @@
+name: جلب مباريات النصر
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # كل 10 دقائق، لكن السكربت ما يطلب من الـ API إلا وقت الحاجة
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-matches
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: جلب المباريات
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python3 scripts/fetch_matches.py
+
+      - name: حفظ التغييرات
+        run: |
+          [ -f data/matches.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/matches.json
+          if git diff --cached --quiet; then
+            echo "لا جديد"
+            exit 0
+          fi
+          git commit -m "تحديث مباريات النصر"
+          git pull --rebase
+          git push
