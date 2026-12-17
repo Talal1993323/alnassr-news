@@ -36,6 +36,17 @@ jobs:
           path: ~/.android/debug.keystore
           key: alnassr-debug-keystore-v1
 
+      # خط «تجوال» (رخصة OFL) من مستودع Google Fonts
+      - name: الخطوط
+        run: |
+          mkdir -p android/app/src/main/res/font
+          for w in Regular Medium Bold ExtraBold Black; do
+            n=$(echo "$w" | tr 'A-Z' 'a-z')
+            curl -fsSL -o "android/app/src/main/res/font/tajawal_$n.ttf" \
+              "https://raw.githubusercontent.com/google/fonts/main/ofl/tajawal/Tajawal-$w.ttf"
+          done
+          ls -la android/app/src/main/res/font
+
       - name: بناء APK
         working-directory: android
         run: gradle assembleRelease --no-daemon --stacktrace
