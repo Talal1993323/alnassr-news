@@ -1,0 +1,22 @@
+{
+  "source": "TheSportsDB",
+  "teams": {
+    "أبها": "https://r2.thesportsdb.com/images/media/team/badge/e00pwe1677530619.png/small",
+    "الأهلي": "https://r2.thesportsdb.com/images/media/team/badge/1bbtgb1755192301.png/tiny/small",
+    "الدرعية": "https://r2.thesportsdb.com/images/media/team/badge/0m7ub31782452735.png/small",
+    "الاتفاق": "https://r2.thesportsdb.com/images/media/team/badge/m272h51694761970.png/small",
+    "الفيصلي": "https://r2.thesportsdb.com/images/media/team/badge/a81pz21646835057.png/small",
+    "الفتح": "https://r2.thesportsdb.com/images/media/team/badge/a5cjf41662659789.png/small",
+    "الفيحاء": "https://r2.thesportsdb.com/images/media/team/badge/jl3spp1677530565.png/small",
+    "الحزم": "https://r2.thesportsdb.com/images/media/team/badge/3uy27p1635871755.png/small",
+    "الهلال": "https://r2.thesportsdb.com/images/media/team/badge/w0b80d1661656916.png/tiny/small",
+    "الاتحاد": "https://r2.thesportsdb.com/images/media/team/badge/8n1t1j1755192418.png/tiny/small",
+    "العين": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png/small",
+    "الوصل": "https://r2.thesportsdb.com/images/media/team/badge/s3o3ew1578859398.png/small",
+    "الغرافة": "https://r2.thesportsdb.com/images/media/team/badge/a2gm031796080607.png/small",
+    "السد": "https://r2.thesportsdb.com/images/media/team/badge/908a011774579337.png/small",
+    "الشمال": "https://r2.thesportsdb.com/images/media/team/badge/qghkxn1720532526.png/small",
+    "النصر": "https://r2.thesportsdb.com/images/media/team/badge/84yvqi1748524565.png/tiny/small",
+    "القادسية": "https://r2.thesportsdb.com/images/media/team/badge/ok63wb1719134839.png/tiny/small"
+  }
+}
