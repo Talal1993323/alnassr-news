@@ -3,8 +3,8 @@
     <style name="Theme.AlNassr" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/bg</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
-    <color name="bg">#F4F6FB</color>
-    <color name="icon_bg">#0B2A6F</color>
+    <color name="bg">#040A1C</color>
+    <color name="icon_bg">#040A1C</color>
 </resources>

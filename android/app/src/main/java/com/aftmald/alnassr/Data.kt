@@ -26,6 +26,7 @@ object Urls {
     private const val BASE = "https://raw.githubusercontent.com/Talal1993323/alnassr-news/main/data/"
     const val NEWS = BASE + "news.json"
     const val STANDINGS = BASE + "standings.json"
+    const val LOGOS = BASE + "logos.json"
 
     // تقويم FotMob الرسمي لمباريات النصر (مخصص لبرامج التقويم) — يُقرأ من جوال المستخدم مباشرة
     const val MATCHES_ICS = "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/101918.ics"
@@ -146,8 +147,8 @@ private val TEAMS_AR = mapOf(
     "abha" to "أبها", "wehda" to "الوحدة", "orobah" to "العروبة",
     // أندية خارجية (آسيا)
     "ain" to "العين", "sadd" to "السد", "gharafa" to "الغرافة", "wasl" to "الوصل",
-    "shamal" to "الشمال", "shababahlidubai" to "شباب الأهلي دبي",
-    "pakhtakortashkent" to "باختاكور طشقند", "neftchifargona" to "نفتشي فرغانة",
+    "shamal" to "الشمال", "shababahlidubai" to "شباب الأهلي",
+    "pakhtakortashkent" to "باختاكور", "neftchifargona" to "نفتشي",
 )
 
 /** مطابقة كاملة على الاسم المبسّط فقط (عشان «شباب الأهلي دبي» ما يصير «الشباب») */
@@ -303,6 +304,16 @@ class Repository(context: Context) {
         return txt?.let { t -> runCatching { matchesFromIcs(t) }.getOrNull()?.takeIf { it.fixtures.isNotEmpty() } } to online
     }
 
+    suspend fun logos(): Map<String, String>? {
+        val (txt, _) = load(Urls.LOGOS, "logos")
+        return txt?.let { t ->
+            runCatching {
+                val o = JSONObject(t).optJSONObject("teams") ?: JSONObject()
+                o.keys().asSequence().associateWith { o.optString(it) }.filterValues { it.isNotBlank() }
+            }.getOrNull()
+        }
+    }
+
     suspend fun standings(): Pair<List<StandingTable>?, Boolean> {
         val (txt, online) = load(Urls.STANDINGS, "standings")
         return txt?.let { runCatching { parseStandings(it) }.getOrNull() } to online
@@ -325,6 +336,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val _news = MutableStateFlow(UiState<List<NewsItem>>())
     val news: StateFlow<UiState<List<NewsItem>>> = _news
 
+    private val _logos = MutableStateFlow<Map<String, String>>(emptyMap())
+    val logos: StateFlow<Map<String, String>> = _logos
+
     private val _standings = MutableStateFlow(UiState<List<StandingTable>>())
     val standings: StateFlow<UiState<List<StandingTable>>> = _standings
 
@@ -332,6 +346,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         refreshMatches()
         refreshNews()
         refreshStandings()
+        viewModelScope.launch { repo.logos()?.let { _logos.value = it } }
         // حول وقت المباراة: نعيد قراءة التقويم كل 10 دقائق (مثل برامج التقويم، بدون إزعاج للمصدر)
         viewModelScope.launch {
             while (true) {

@@ -1,17 +1,23 @@
 package com.aftmald.alnassr
 
+import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -19,30 +25,38 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.lightColorScheme
-import androidx.compose.material3.pulltorefresh.PullToRefreshBox
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.LocalTextStyle
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.graphics.CompositingStrategy
+import androidx.compose.ui.graphics.BlendMode
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
@@ -51,32 +65,54 @@ import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
-// ===================== الألوان والثيم =====================
+// ===================== الهوية =====================
 
-object NassrColors {
+object Lux {
+    val Night = Color(0xFF040A1C)
+    val Navy = Color(0xFF0A1A44)
+    val NavyMid = Color(0xFF142C70)
+    val Royal = Color(0xFF1D3FA0)
+    val Gold = Color(0xFFE9C46A)
+    val GoldLight = Color(0xFFFFE9AE)
+    val GoldDeep = Color(0xFFB0812A)
     val Yellow = Color(0xFFFFD200)
-    val Navy = Color(0xFF0B2A6F)
-    val NavyLight = Color(0xFF1C4BB5)
-    val Bg = Color(0xFFF4F6FB)
-    val Surface = Color.White
-    val Text = Color(0xFF14182B)
-    val Muted = Color(0xFF7A8199)
-    val Live = Color(0xFFE53935)
-    val Win = Color(0xFF2E7D32)
-    val HighlightRow = Color(0xFFFFF6CC)
+    val Text = Color(0xFFF5F1E6)
+    val Muted = Color(0xFF8F9AC0)
+    val Live = Color(0xFFFF4B5C)
+    val Win = Color(0xFF34D399)
+    val Draw = Color(0xFFA7B0CF)
+    val Loss = Color(0xFFFF6B6B)
+    val Glass = Color(0x12FFFFFF)
+    val GlassStrong = Color(0x1FFFFFFF)
+
+    val gold: Brush get() = Brush.linearGradient(listOf(GoldDeep, GoldLight, Gold, GoldDeep))
+    val goldH: Brush get() = Brush.horizontalGradient(listOf(GoldDeep, GoldLight, Gold))
+    val border: Brush get() = Brush.linearGradient(listOf(Gold.copy(alpha = 0.55f), Color.Transparent, Gold.copy(alpha = 0.25f)))
 }
+
+val Tajawal = FontFamily(
+    Font(R.font.tajawal_regular, FontWeight.Normal),
+    Font(R.font.tajawal_medium, FontWeight.Medium),
+    Font(R.font.tajawal_bold, FontWeight.Bold),
+    Font(R.font.tajawal_extrabold, FontWeight.ExtraBold),
+    Font(R.font.tajawal_black, FontWeight.Black),
+)
+
+val LocalLogos = compositionLocalOf<Map<String, String>> { emptyMap() }
 
 @Composable
 fun NassrTheme(content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = lightColorScheme(
-            primary = NassrColors.Navy,
-            secondary = NassrColors.Yellow,
-            background = NassrColors.Bg,
-            surface = NassrColors.Surface,
+        colorScheme = darkColorScheme(
+            primary = Lux.Gold, secondary = Lux.Yellow, background = Lux.Night,
+            surface = Lux.Navy, onPrimary = Lux.Night, onSurface = Lux.Text, onBackground = Lux.Text,
         ),
-        content = content,
-    )
+    ) {
+        CompositionLocalProvider(
+            LocalTextStyle provides TextStyle(fontFamily = Tajawal, color = Lux.Text),
+            content = content,
+        )
+    }
 }
 
 // ===================== الوقت =====================
@@ -103,73 +139,232 @@ fun agoText(ms: Long, now: Long): String {
     }
 }
 
-// ===================== مكونات مشتركة =====================
-
-@Composable
-fun Header(title: String, subtitle: String, dark: Boolean = true) {
-    val bg = if (dark) Brush.verticalGradient(listOf(NassrColors.Navy, NassrColors.NavyLight))
-    else Brush.verticalGradient(listOf(NassrColors.Yellow, Color(0xFFFFC400)))
-    val fg = if (dark) Color.White else NassrColors.Navy
-    Column(
-        Modifier
-            .fillMaxWidth()
-            .background(bg, RoundedCornerShape(bottomStart = 28.dp, bottomEnd = 28.dp))
-            .statusBarsPadding()
-            .padding(horizontal = 20.dp, vertical = 18.dp),
-    ) {
-        Text(title, color = if (dark) NassrColors.Yellow else NassrColors.Navy, fontSize = 26.sp, fontWeight = FontWeight.ExtraBold)
-        Spacer(Modifier.height(2.dp))
-        Text(subtitle, color = fg.copy(alpha = 0.85f), fontSize = 14.sp)
+fun spanText(ms: Long): String {
+    val totalMin = (ms / 60000).coerceAtLeast(0)
+    val d = totalMin / 1440
+    val h = (totalMin % 1440) / 60
+    val m = totalMin % 60
+    return when {
+        d > 0 -> "$d يوم" + if (h > 0) " و $h ساعة" else ""
+        h > 0 -> "$h ساعة" + if (m > 0) " و $m دقيقة" else ""
+        else -> "$m دقيقة"
     }
 }
 
-@Composable
-fun CardBox(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
-    Box(
-        modifier
-            .fillMaxWidth()
-            .shadow(3.dp, RoundedCornerShape(20.dp), clip = false)
-            .clip(RoundedCornerShape(20.dp))
-            .background(NassrColors.Surface),
-    ) { content() }
-}
+private fun lerpF(a: Float, b: Float, t: Float) = a + (b - a) * t
 
+// ===================== الشعار الأصلي (مو شعار النادي) =====================
+
+/** شعار أصلي: معيّن ذهبي وبداخله حرف «ن» بخط هندسي، مع لمعة متحركة */
 @Composable
-fun TeamLogo(url: String, size: Int, name: String = "") {
-    if (url.isBlank()) {
-        val mine = name == "النصر"
-        Box(
-            Modifier.size(size.dp).clip(CircleShape).background(if (mine) NassrColors.Yellow else NassrColors.Navy),
-            contentAlignment = Alignment.Center,
-        ) {
-            Text(
-                name.removePrefix("ال").take(1),
-                color = if (mine) NassrColors.Navy else NassrColors.Yellow,
-                fontWeight = FontWeight.ExtraBold, fontSize = (size * 0.42f).sp,
+fun Emblem(size: Dp, modifier: Modifier = Modifier, shimmer: Boolean = true) {
+    val t by rememberInfiniteTransition(label = "sh").animateFloat(
+        initialValue = -1f, targetValue = 2f,
+        animationSpec = infiniteRepeatable(tween(2600, easing = LinearEasing), RepeatMode.Restart),
+        label = "shx",
+    )
+    Canvas(
+        modifier
+            .size(size)
+            .graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen },
+    ) {
+        val w = this.size.width
+        val goldBrush = Brush.linearGradient(
+            listOf(Lux.GoldDeep, Lux.GoldLight, Lux.Gold, Lux.GoldDeep),
+            start = Offset.Zero, end = Offset(w, w),
+        )
+        // الخلفية: معيّن كحلي
+        val diamond = Path().apply {
+            moveTo(w * 0.5f, w * 0.03f); lineTo(w * 0.97f, w * 0.5f)
+            lineTo(w * 0.5f, w * 0.97f); lineTo(w * 0.03f, w * 0.5f); close()
+        }
+        drawPath(diamond, Brush.radialGradient(listOf(Lux.Royal, Lux.Navy, Lux.Night), center = Offset(w * 0.5f, w * 0.4f), radius = w * 0.7f))
+        drawPath(diamond, goldBrush, style = Stroke(width = w * 0.035f))
+        // إطار داخلي رفيع
+        val inner = Path().apply {
+            moveTo(w * 0.5f, w * 0.12f); lineTo(w * 0.88f, w * 0.5f)
+            lineTo(w * 0.5f, w * 0.88f); lineTo(w * 0.12f, w * 0.5f); close()
+        }
+        drawPath(inner, Lux.Gold.copy(alpha = 0.35f), style = Stroke(width = w * 0.01f))
+        // حرف ن
+        val nun = Path().apply {
+            moveTo(w * 0.33f, w * 0.47f)
+            cubicTo(w * 0.33f, w * 0.72f, w * 0.67f, w * 0.72f, w * 0.67f, w * 0.47f)
+        }
+        drawPath(nun, goldBrush, style = Stroke(width = w * 0.075f, cap = StrokeCap.Round))
+        drawCircle(goldBrush, radius = w * 0.048f, center = Offset(w * 0.5f, w * 0.355f))
+        // اللمعة
+        if (shimmer) {
+            val x = w * t
+            drawRect(
+                Brush.linearGradient(
+                    listOf(Color.Transparent, Color.White.copy(alpha = 0.55f), Color.Transparent),
+                    start = Offset(x - w * 0.25f, 0f), end = Offset(x + w * 0.25f, w),
+                ),
+                size = Size(w, w), blendMode = BlendMode.SrcAtop,
             )
         }
-    } else {
-        AsyncImage(model = url, contentDescription = null, modifier = Modifier.size(size.dp))
     }
 }
 
+// ===================== خلفية حية =====================
+
 @Composable
-fun SectionTitle(text: String) {
+fun LuxBackground(modifier: Modifier = Modifier) {
+    val tr = rememberInfiniteTransition(label = "bg")
+    val a by tr.animateFloat(0f, 1f, infiniteRepeatable(tween(14000, easing = LinearEasing), RepeatMode.Reverse), label = "a")
+    val b by tr.animateFloat(0f, 1f, infiniteRepeatable(tween(19000, easing = LinearEasing), RepeatMode.Reverse), label = "b")
+    Canvas(modifier.fillMaxSize()) {
+        drawRect(Brush.verticalGradient(listOf(Lux.Navy, Lux.Night, Color(0xFF02050F))))
+        val w = size.width
+        val h = size.height
+        drawCircle(
+            Brush.radialGradient(listOf(Lux.Royal.copy(alpha = 0.45f), Color.Transparent), center = Offset(lerpF(0.1f, 0.9f, a) * w, h * 0.18f), radius = w * 0.75f),
+            radius = w * 0.75f, center = Offset(lerpF(0.1f, 0.9f, a) * w, h * 0.18f),
+        )
+        drawCircle(
+            Brush.radialGradient(listOf(Lux.Gold.copy(alpha = 0.14f), Color.Transparent), center = Offset(lerpF(0.85f, 0.15f, b) * w, h * 0.72f), radius = w * 0.65f),
+            radius = w * 0.65f, center = Offset(lerpF(0.85f, 0.15f, b) * w, h * 0.72f),
+        )
+        // نقش نجدي (مثلثات) خفيف أعلى الشاشة
+        val step = w / 18f
+        val y0 = h * 0.235f
+        for (i in 0..18) {
+            val p = Path().apply {
+                moveTo(i * step, y0); lineTo(i * step + step / 2, y0 - step * 0.6f); lineTo(i * step + step, y0); close()
+            }
+            drawPath(p, Lux.Gold.copy(alpha = 0.06f))
+        }
+    }
+}
+
+// ===================== مكونات =====================
+
+fun Modifier.glass(shape: Shape = RoundedCornerShape(26.dp), strong: Boolean = false): Modifier =
+    this.clip(shape)
+        .background(Brush.verticalGradient(listOf(if (strong) Lux.GlassStrong else Lux.Glass, Color(0x08FFFFFF))), shape)
+        .border(1.dp, Lux.border, shape)
+
+@Composable
+fun GoldText(text: String, size: Int, weight: FontWeight = FontWeight.ExtraBold, modifier: Modifier = Modifier) {
     Text(
-        text, color = NassrColors.Navy, fontWeight = FontWeight.Bold, fontSize = 17.sp,
-        modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 18.dp, bottom = 8.dp),
+        text, modifier = modifier,
+        style = TextStyle(brush = Lux.goldH, fontFamily = Tajawal, fontSize = size.sp, fontWeight = weight),
     )
 }
 
 @Composable
-fun EmptyState(title: String, body: String) {
+fun SectionTitle(text: String, modifier: Modifier = Modifier) {
+    Row(modifier.fillMaxWidth().padding(start = 22.dp, end = 22.dp, top = 22.dp, bottom = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.width(4.dp).height(18.dp).clip(RoundedCornerShape(2.dp)).background(Lux.gold))
+        Spacer(Modifier.width(10.dp))
+        Text(text, fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, color = Lux.Text)
+        Spacer(Modifier.width(12.dp))
+        Box(Modifier.weight(1f).height(1.dp).background(Brush.horizontalGradient(listOf(Lux.Gold.copy(alpha = 0.4f), Color.Transparent))))
+    }
+}
+
+@Composable
+fun Crest(nameAr: String, size: Dp, modifier: Modifier = Modifier) {
+    val url = LocalLogos.current[nameAr]
+    if (url != null) {
+        AsyncImage(model = url, contentDescription = nameAr, modifier = modifier.size(size))
+    } else {
+        Box(
+            modifier.size(size).clip(CircleShape)
+                .background(Brush.linearGradient(listOf(Lux.NavyMid, Lux.Navy)))
+                .border(1.dp, Lux.Gold.copy(alpha = 0.5f), CircleShape),
+            contentAlignment = Alignment.Center,
+        ) {
+            Text(nameAr.removePrefix("ال").take(1), color = Lux.Gold, fontWeight = FontWeight.Black, fontSize = (size.value * 0.42f).sp)
+        }
+    }
+}
+
+@Composable
+fun Chip(text: String, color: Color = Lux.Gold, filled: Boolean = false) {
+    Text(
+        text, color = if (filled) Lux.Night else color, fontSize = 12.sp, fontWeight = FontWeight.Bold,
+        modifier = Modifier
+            .clip(RoundedCornerShape(50))
+            .then(if (filled) Modifier.background(color) else Modifier.background(color.copy(alpha = 0.12f)).border(1.dp, color.copy(alpha = 0.35f), RoundedCornerShape(50)))
+            .padding(horizontal = 12.dp, vertical = 5.dp),
+    )
+}
+
+@Composable
+fun LiveBadge(text: String) {
+    val pulse by rememberInfiniteTransition(label = "pulse").animateFloat(
+        1f, 0.2f, infiniteRepeatable(tween(650, easing = LinearEasing), RepeatMode.Reverse), label = "p",
+    )
+    Row(
+        Modifier.clip(RoundedCornerShape(50)).background(Lux.Live.copy(alpha = 0.14f))
+            .border(1.dp, Lux.Live.copy(alpha = 0.4f), RoundedCornerShape(50))
+            .padding(horizontal = 14.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Box(Modifier.size(8.dp).alpha(pulse).clip(CircleShape).background(Lux.Live))
+        Spacer(Modifier.width(8.dp))
+        Text(text, color = Lux.Live, fontWeight = FontWeight.ExtraBold, fontSize = 13.sp)
+    }
+}
+
+/** أرقام تتدحرج مثل لوحات الملاعب */
+@Composable
+fun RollingNumber(value: Long, digits: Int = 2, size: Int = 24) {
+    val s = value.toString().padStart(digits, '0')
+    Row {
+        s.forEach { ch ->
+            AnimatedContent(
+                targetState = ch,
+                transitionSpec = {
+                    (slideInVertically(tween(380)) { -it } + fadeIn(tween(380))) togetherWith
+                        (slideOutVertically(tween(380)) { it } + fadeOut(tween(380)))
+                },
+                label = "d",
+            ) { c ->
+                Text(c.toString(), style = TextStyle(brush = Lux.gold, fontFamily = Tajawal, fontSize = size.sp, fontWeight = FontWeight.Black))
+            }
+        }
+    }
+}
+
+@Composable
+fun CountdownBoxes(leftMs: Long) {
+    val s = (leftMs / 1000).coerceAtLeast(0)
+    val d = s / 86400
+    val h = (s % 86400) / 3600
+    val m = (s % 3600) / 60
+    val sec = s % 60
+    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        if (d > 0) CountCell(d, "يوم")
+        CountCell(h, "ساعة")
+        CountCell(m, "دقيقة")
+        if (d == 0L) CountCell(sec, "ثانية")
+    }
+}
+
+@Composable
+private fun CountCell(v: Long, label: String) {
     Column(
-        Modifier.fillMaxWidth().padding(32.dp),
+        Modifier.glass(RoundedCornerShape(16.dp), strong = true).padding(horizontal = 14.dp, vertical = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Text(title, fontWeight = FontWeight.Bold, color = NassrColors.Text, fontSize = 17.sp, textAlign = TextAlign.Center)
-        Spacer(Modifier.height(6.dp))
-        Text(body, color = NassrColors.Muted, fontSize = 14.sp, textAlign = TextAlign.Center)
+        RollingNumber(v, size = 24)
+        Text(label, color = Lux.Muted, fontSize = 11.sp)
+    }
+}
+
+@Composable
+fun EmptyState(title: String, body: String) {
+    Column(Modifier.fillMaxWidth().padding(36.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        Emblem(56.dp, shimmer = true)
+        Spacer(Modifier.height(14.dp))
+        Text(title, fontWeight = FontWeight.Bold, fontSize = 17.sp, textAlign = TextAlign.Center)
+        if (body.isNotBlank()) {
+            Spacer(Modifier.height(6.dp))
+            Text(body, color = Lux.Muted, fontSize = 14.sp, textAlign = TextAlign.Center)
+        }
     }
 }
 
@@ -177,8 +372,7 @@ fun EmptyState(title: String, body: String) {
 fun OfflineNote(show: Boolean) {
     if (show) {
         Text(
-            "ما فيه اتصال — هذي آخر بيانات محفوظة",
-            color = NassrColors.Muted, fontSize = 12.sp,
+            "ما فيه اتصال — هذي آخر بيانات محفوظة", color = Lux.Muted, fontSize = 12.sp,
             modifier = Modifier.fillMaxWidth().padding(top = 8.dp), textAlign = TextAlign.Center,
         )
     }
@@ -186,359 +380,15 @@ fun OfflineNote(show: Boolean) {
 
 @Composable
 fun Footer() {
-    Text(
-        "تطوير AFTMALD 🤎", color = NassrColors.Muted, fontSize = 12.sp,
-        modifier = Modifier.fillMaxWidth().padding(vertical = 20.dp), textAlign = TextAlign.Center,
-    )
-}
-
-@Composable
-fun LiveBadge(text: String) {
-    val pulse by rememberInfiniteTransition(label = "pulse").animateFloat(
-        initialValue = 1f, targetValue = 0.25f,
-        animationSpec = infiniteRepeatable(tween(700, easing = LinearEasing), RepeatMode.Reverse),
-        label = "alpha",
-    )
-    Row(
-        Modifier.clip(RoundedCornerShape(50)).background(NassrColors.Live.copy(alpha = 0.1f))
-            .padding(horizontal = 12.dp, vertical = 5.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(Modifier.size(8.dp).alpha(pulse).clip(CircleShape).background(NassrColors.Live))
-        Spacer(Modifier.width(6.dp))
-        Text(text, color = NassrColors.Live, fontWeight = FontWeight.Bold, fontSize = 13.sp)
-    }
-}
-
-@Composable
-fun Pill(text: String, bg: Color = NassrColors.Bg, fg: Color = NassrColors.Navy) {
-    Text(
-        text, color = fg, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
-        modifier = Modifier.clip(RoundedCornerShape(50)).background(bg).padding(horizontal = 12.dp, vertical = 5.dp),
-    )
-}
-
-// ===================== المباريات =====================
-
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-fun MatchesScreen(state: UiState<MatchesData>, now: Long, onRefresh: () -> Unit) {
-    val data = state.data
-    PullToRefreshBox(isRefreshing = state.loading, onRefresh = onRefresh, modifier = Modifier.fillMaxSize()) {
-        LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 8.dp)) {
-            item { Header("النصر", data?.leagueAr ?: "دوري روشن السعودي") }
-            item { OfflineNote(state.failed && data != null) }
-
-            if (data == null || data.fixtures.isEmpty()) {
-                item {
-                    if (state.loading) EmptyState("جاري التحميل…", "")
-                    else EmptyState("تعذّر تحميل المباريات", "تأكد من الاتصال واسحب للتحديث")
-                }
-            } else {
-                val fx = data.fixtures
-                val live = fx.firstOrNull { it.phase(now) == Phase.LIVE || it.phase(now) == Phase.HALFTIME }
-                val next = fx.firstOrNull { it.phase(now) == Phase.UPCOMING }
-                val results = fx.filter { it.phase(now) == Phase.FINISHED || it.phase(now) == Phase.PENDING }.reversed()
-                val featured = live ?: next ?: results.firstOrNull()
-
-                featured?.let { item { HeroMatch(it, now, data.team?.id) } }
-
-                val upcoming = fx.filter { it.phase(now) == Phase.UPCOMING && it.id != featured?.id }
-                if (upcoming.isNotEmpty()) {
-                    item { SectionTitle("المباريات القادمة") }
-                    items(upcoming, key = { "u${it.id}" }) { MatchRow(it, now) }
-                }
-                val past = results.filter { it.id != featured?.id }
-                if (past.isNotEmpty()) {
-                    item { SectionTitle("النتائج") }
-                    items(past, key = { "r${it.id}" }) { MatchRow(it, now) }
-                }
-            }
-            item { Footer() }
-        }
-    }
-}
-
-@Composable
-fun HeroMatch(f: Fixture, now: Long, myTeamId: Int?) {
-    val phase = f.phase(now)
-    val uri = LocalUriHandler.current
-    CardBox(
-        Modifier.padding(horizontal = 16.dp).padding(top = 16.dp)
-            .clickable(enabled = f.link.isNotBlank()) { runCatching { uri.openUri(f.link) } },
-    ) {
-        Column(Modifier.padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(
-                listOf(f.competitionAr, f.roundAr).filter { it.isNotBlank() }.joinToString(" • "),
-                color = NassrColors.Muted, fontSize = 13.sp, textAlign = TextAlign.Center,
-            )
-            Spacer(Modifier.height(14.dp))
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                HeroTeam(f.home, Modifier.weight(1f))
-                Box(Modifier.weight(1.1f), contentAlignment = Alignment.Center) { HeroCenter(f, phase, now) }
-                HeroTeam(f.away, Modifier.weight(1f))
-            }
-            Spacer(Modifier.height(16.dp))
-            when (phase) {
-                Phase.LIVE -> {
-                    LiveBadge("مباشر  ${f.approxMinute(now)}")
-                    Spacer(Modifier.height(8.dp))
-                    Text("النتيجة النهائية تظهر هنا بعد صافرة النهاية", color = NassrColors.Muted, fontSize = 12.sp)
-                }
-                Phase.HALFTIME -> {
-                    LiveBadge("استراحة بين الشوطين")
-                }
-                Phase.UPCOMING -> if (f.timeTbd) Pill("موعد الانطلاق لم يُعلن بعد") else Countdown(f.kickoffMs - now)
-                Phase.FINISHED -> {
-                    val r = resultFor(f, myTeamId)
-                    Pill("انتهت${if (r.isNotEmpty()) " • $r" else ""}")
-                }
-                Phase.PENDING -> Pill("بانتظار النتيجة النهائية")
-                Phase.OFF -> Pill(statusText(f.status), fg = NassrColors.Live)
-            }
-            if (f.venue.isNotBlank()) {
-                Spacer(Modifier.height(10.dp))
-                Text("🏟️ ${f.venue}", color = NassrColors.Muted, fontSize = 12.sp)
-            }
-        }
-    }
-}
-
-@Composable
-private fun HeroTeam(t: Team, modifier: Modifier) {
-    Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
-        TeamLogo(t.logo, 60, t.nameAr)
+    Column(Modifier.fillMaxWidth().padding(vertical = 28.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        Emblem(22.dp, shimmer = false, modifier = Modifier.alpha(0.6f))
         Spacer(Modifier.height(8.dp))
-        Text(
-            t.nameAr, fontWeight = FontWeight.Bold, color = NassrColors.Text, fontSize = 15.sp,
-            textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis,
-        )
+        Text("تطوير AFTMALD 🤎", color = Lux.Muted, fontSize = 12.sp)
+        Text("تطبيق جماهيري غير رسمي", color = Lux.Muted.copy(alpha = 0.6f), fontSize = 10.sp)
     }
 }
 
 @Composable
-private fun HeroCenter(f: Fixture, phase: Phase, now: Long) {
-    val hasScore = f.goalsHome != null && f.goalsAway != null
-    when {
-        phase == Phase.UPCOMING -> Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(
-                if (f.timeTbd) "—" else timeText(f.kickoffMs),
-                fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, color = NassrColors.Navy,
-            )
-            Text(dayText(f.kickoffMs), color = NassrColors.Muted, fontSize = 12.sp, textAlign = TextAlign.Center)
-        }
-        hasScore -> Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text("${f.goalsHome}  -  ${f.goalsAway}", fontWeight = FontWeight.ExtraBold, fontSize = 34.sp, color = NassrColors.Navy)
-            if (phase == Phase.FINISHED && f.htHome != null && f.htAway != null) {
-                Text("الشوط الأول ${f.htHome} - ${f.htAway}", color = NassrColors.Muted, fontSize = 12.sp)
-            }
-        }
-        else -> Text("–  :  –", fontWeight = FontWeight.ExtraBold, fontSize = 30.sp, color = NassrColors.Navy)
-    }
-}
-
-@Composable
-private fun Countdown(leftMs: Long) {
-    val s = (leftMs / 1000).coerceAtLeast(0)
-    val d = s / 86400
-    val h = (s % 86400) / 3600
-    val m = (s % 3600) / 60
-    val sec = s % 60
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        if (d > 0) CountBox(d, "يوم")
-        CountBox(h, "ساعة")
-        CountBox(m, "دقيقة")
-        if (d == 0L) CountBox(sec, "ثانية")
-    }
-}
-
-@Composable
-private fun CountBox(v: Long, label: String) {
-    Column(
-        Modifier.clip(RoundedCornerShape(14.dp)).background(NassrColors.Navy).padding(horizontal = 14.dp, vertical = 8.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Text("%02d".format(Locale.ENGLISH, v), color = NassrColors.Yellow, fontWeight = FontWeight.ExtraBold, fontSize = 20.sp)
-        Text(label, color = Color.White.copy(alpha = 0.8f), fontSize = 11.sp)
-    }
-}
-
-@Composable
-fun MatchRow(f: Fixture, now: Long) {
-    val phase = f.phase(now)
-    val uri = LocalUriHandler.current
-    CardBox(
-        Modifier.padding(horizontal = 16.dp, vertical = 5.dp)
-            .clickable(enabled = f.link.isNotBlank()) { runCatching { uri.openUri(f.link) } },
-    ) {
-        Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
-            Text(
-                "${dayText(f.kickoffMs)} • ${f.competitionAr}",
-                color = NassrColors.Muted, fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis,
-            )
-            Spacer(Modifier.height(8.dp))
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
-                    TeamLogo(f.home.logo, 26, f.home.nameAr)
-                    Spacer(Modifier.width(8.dp))
-                    Text(f.home.nameAr, fontWeight = FontWeight.SemiBold, fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                }
-                val center = when {
-                    phase == Phase.UPCOMING -> if (f.timeTbd) "—" else timeText(f.kickoffMs)
-                    f.goalsHome != null && f.goalsAway != null -> "${f.goalsHome} - ${f.goalsAway}"
-                    phase == Phase.OFF -> statusText(f.status)
-                    else -> "–"
-                }
-                Text(
-                    center, fontWeight = FontWeight.ExtraBold, color = NassrColors.Navy, fontSize = 15.sp,
-                    modifier = Modifier.padding(horizontal = 10.dp),
-                )
-                Row(Modifier.weight(1f), horizontalArrangement = Arrangement.End, verticalAlignment = Alignment.CenterVertically) {
-                    Text(f.away.nameAr, fontWeight = FontWeight.SemiBold, fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    Spacer(Modifier.width(8.dp))
-                    TeamLogo(f.away.logo, 26, f.away.nameAr)
-                }
-            }
-        }
-    }
-}
-
-private fun resultFor(f: Fixture, myTeamId: Int?): String {
-    val h = f.goalsHome ?: return ""
-    val a = f.goalsAway ?: return ""
-    if (myTeamId == null) return ""
-    val mine = if (f.home.id == myTeamId) h else if (f.away.id == myTeamId) a else return ""
-    val other = if (f.home.id == myTeamId) a else h
-    return when {
-        mine > other -> "فوز 💛"
-        mine < other -> "خسارة"
-        else -> "تعادل"
-    }
-}
-
-private fun statusText(s: String) = when (s) {
-    "PST" -> "مؤجلة"
-    "CANC" -> "ملغاة"
-    "ABD" -> "متوقفة"
-    "AWD", "WO" -> "قرار إداري"
-    else -> s
-}
-
-// ===================== الأخبار =====================
-
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-fun NewsScreen(state: UiState<List<NewsItem>>, now: Long, onRefresh: () -> Unit) {
-    val uri = LocalUriHandler.current
-    val list = state.data.orEmpty()
-    PullToRefreshBox(isRefreshing = state.loading, onRefresh = onRefresh, modifier = Modifier.fillMaxSize()) {
-        LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 8.dp)) {
-            item { Header("أخبار النصر", "آخر الأخبار من المواقع الرياضية", dark = false) }
-            item { OfflineNote(state.failed && state.data != null) }
-            if (list.isEmpty()) {
-                item {
-                    if (state.loading) EmptyState("جاري التحميل…", "")
-                    else EmptyState("ما فيه أخبار حالياً", "اسحب للتحديث")
-                }
-            } else {
-                item { Spacer(Modifier.height(8.dp)) }
-                items(list, key = { it.id }) { n ->
-                    CardBox(
-                        Modifier.padding(horizontal = 16.dp, vertical = 5.dp)
-                            .clickable { runCatching { uri.openUri(n.link) } },
-                    ) {
-                        Column(Modifier.padding(16.dp)) {
-                            Text(n.title, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = NassrColors.Text, lineHeight = 24.sp)
-                            Spacer(Modifier.height(10.dp))
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Pill(n.source, bg = NassrColors.HighlightRow)
-                                Spacer(Modifier.weight(1f))
-                                Text(agoText(n.publishedMs, now), color = NassrColors.Muted, fontSize = 12.sp)
-                            }
-                        }
-                    }
-                }
-            }
-            item { Footer() }
-        }
-    }
-}
-
-// ===================== الترتيب =====================
-
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-fun StandingsScreen(state: UiState<List<StandingTable>>, onRefresh: () -> Unit) {
-    val tables = state.data.orEmpty()
-    val uri = LocalUriHandler.current
-    PullToRefreshBox(isRefreshing = state.loading, onRefresh = onRefresh, modifier = Modifier.fillMaxSize()) {
-        LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 8.dp)) {
-            item { Header("الترتيب", "البطولات اللي يشارك فيها النصر") }
-            item { OfflineNote(state.failed && state.data != null) }
-            if (tables.isEmpty()) {
-                item {
-                    if (state.loading) EmptyState("جاري التحميل…", "")
-                    else EmptyState("الترتيب غير متوفر حالياً", "اسحب للتحديث")
-                }
-            } else {
-                tables.forEach { t ->
-                    item(key = t.titleAr) { Column {
-                        SectionTitle(t.titleAr)
-                        CardBox(Modifier.padding(horizontal = 16.dp)) {
-                            Column(Modifier.padding(vertical = 8.dp)) {
-                                StandingLine("#", null, "النادي", "لعب", "+/-", "نقاط", header = true, highlight = false)
-                                t.rows.forEach { r ->
-                                    StandingLine(
-                                        "${r.rank}", "", r.nameAr, "${r.played}",
-                                        if (r.gd > 0) "+${r.gd}" else "${r.gd}", "${r.points}",
-                                        header = false, highlight = r.isNassr,
-                                    )
-                                }
-                            }
-                        }
-                        if (t.source.isNotBlank()) {
-                            Text(
-                                "المصدر: ${t.source}", color = NassrColors.Muted, fontSize = 11.sp,
-                                modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp)
-                                    .clickable(enabled = t.sourceUrl.isNotBlank()) { runCatching { uri.openUri(t.sourceUrl) } },
-                            )
-                        }
-                    } }
-                }
-                item {
-                    Text(
-                        "كأس الملك والسوبر بنظام خروج المغلوب، فما لها جدول ترتيب",
-                        color = NassrColors.Muted, fontSize = 12.sp, textAlign = TextAlign.Center,
-                        modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 12.dp),
-                    )
-                }
-            }
-            item { Footer() }
-        }
-    }
-}
-
-@Composable
-private fun StandingLine(
-    rank: String, logo: String?, name: String, played: String, gd: String, pts: String,
-    header: Boolean, highlight: Boolean,
-) {
-    val color = if (header) NassrColors.Muted else NassrColors.Text
-    val weight = if (header || highlight) FontWeight.Bold else FontWeight.Normal
-    Row(
-        Modifier.fillMaxWidth()
-            .background(if (highlight) NassrColors.HighlightRow else Color.Transparent)
-            .padding(horizontal = 14.dp, vertical = 9.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Text(rank, Modifier.width(28.dp), color = color, fontWeight = weight, fontSize = 13.sp)
-        if (logo != null) {
-            TeamLogo(logo, 22, name)
-            Spacer(Modifier.width(8.dp))
-        }
-        Text(name, Modifier.weight(1f), color = color, fontWeight = weight, fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-        Text(played, Modifier.width(36.dp), color = color, fontWeight = weight, fontSize = 13.sp, textAlign = TextAlign.Center)
-        Text(gd, Modifier.width(40.dp), color = color, fontWeight = weight, fontSize = 13.sp, textAlign = TextAlign.Center)
-        Text(pts, Modifier.width(40.dp), color = if (header) color else NassrColors.Navy, fontWeight = FontWeight.Bold, fontSize = 14.sp, textAlign = TextAlign.Center)
-    }
+fun FullScreenCenter(content: @Composable () -> Unit) {
+    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { content() }
 }
