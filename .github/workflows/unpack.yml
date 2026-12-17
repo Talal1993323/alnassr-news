@@ -1,0 +1,33 @@
+name: فك حزمة الملفات
+
+on:
+  push:
+    branches: [main]
+    paths: ["bundle.zip"]
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: فك الحزمة
+        run: |
+          unzip -o bundle.zip
+          git rm -q bundle.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "تحديث ملفات التطبيق"
+          git pull --rebase
+          git push
+
+      - name: تشغيل البناء
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run android.yml --ref main || echo "ملف البناء غير موجود بعد"
