@@ -1,14 +1,28 @@
 {
-  "updated_at": "2026-12-17T22:23:58Z",
+  "updated_at": "2026-12-18T05:28:00Z",
   "tables": [
     {
       "title_ar": "دوري روشن السعودي",
       "source": "ويكيبيديا",
       "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Saudi_Pro_League",
-      "revid": 1391998389,
+      "revid": 1392157440,
       "rows": [
         {
           "rank": 1,
+          "name": "Al-Hilal",
+          "name_ar": "الهلال",
+          "is_nassr": false,
+          "played": 15,
+          "win": 13,
+          "draw": 1,
+          "lose": 1,
+          "gf": 41,
+          "ga": 12,
+          "gd": 29,
+          "points": 40
+        },
+        {
+          "rank": 2,
           "name": "Al-Nassr",
           "name_ar": "النصر",
           "is_nassr": true,
@@ -20,20 +34,6 @@
           "ga": 17,
           "gd": 20,
           "points": 40
-        },
-        {
-          "rank": 2,
-          "name": "Al-Hilal",
-          "name_ar": "الهلال",
-          "is_nassr": false,
-          "played": 14,
-          "win": 12,
-          "draw": 1,
-          "lose": 1,
-          "gf": 40,
-          "ga": 12,
-          "gd": 28,
-          "points": 37
         },
         {
           "rank": 3,
@@ -68,14 +68,14 @@
           "name": "Al-Ittihad",
           "name_ar": "الاتحاد",
           "is_nassr": false,
-          "played": 14,
-          "win": 8,
+          "played": 15,
+          "win": 9,
           "draw": 5,
           "lose": 1,
-          "gf": 25,
+          "gf": 27,
           "ga": 14,
-          "gd": 11,
-          "points": 29
+          "gd": 13,
+          "points": 32
         },
         {
           "rank": 6,
@@ -208,13 +208,13 @@
           "name": "Al-Riyadh",
           "name_ar": "الرياض",
           "is_nassr": false,
-          "played": 14,
+          "played": 15,
           "win": 3,
           "draw": 4,
-          "lose": 7,
+          "lose": 8,
           "gf": 13,
-          "ga": 32,
-          "gd": -19,
+          "ga": 34,
+          "gd": -21,
           "points": 13
         },
         {
@@ -250,13 +250,13 @@
           "name": "Abha",
           "name_ar": "أبها",
           "is_nassr": false,
-          "played": 15,
+          "played": 16,
           "win": 0,
           "draw": 5,
-          "lose": 10,
+          "lose": 11,
           "gf": 9,
-          "ga": 23,
-          "gd": -14,
+          "ga": 24,
+          "gd": -15,
           "points": 5
         }
       ]
