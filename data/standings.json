@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21T00:24:57Z",
+  "updated_at": "2026-12-22T19:23:03Z",
   "tables": [
     {
       "title_ar": "دوري روشن السعودي",
       "source": "ويكيبيديا",
       "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Saudi_Pro_League",
-      "revid": 1392595926,
+      "revid": 1392827057,
       "rows": [
         {
           "rank": 1,
           "name": "Al-Hilal",
           "name_ar": "الهلال",
           "is_nassr": false,
-          "played": 15,
-          "win": 13,
+          "played": 16,
+          "win": 14,
           "draw": 1,
           "lose": 1,
-          "gf": 41,
+          "gf": 45,
           "ga": 12,
-          "gd": 29,
-          "points": 40
+          "gd": 33,
+          "points": 43
         },
         {
           "rank": 2,
@@ -68,28 +68,28 @@
           "name": "Al-Ittihad",
           "name_ar": "الاتحاد",
           "is_nassr": false,
-          "played": 15,
+          "played": 16,
           "win": 9,
-          "draw": 5,
+          "draw": 6,
           "lose": 1,
-          "gf": 27,
-          "ga": 14,
+          "gf": 31,
+          "ga": 18,
           "gd": 13,
-          "points": 32
+          "points": 33
         },
         {
           "rank": 6,
           "name": "Al-Shabab",
           "name_ar": "الشباب",
           "is_nassr": false,
-          "played": 15,
+          "played": 16,
           "win": 6,
-          "draw": 5,
+          "draw": 6,
           "lose": 4,
-          "gf": 27,
-          "ga": 19,
+          "gf": 31,
+          "ga": 23,
           "gd": 8,
-          "points": 23
+          "points": 24
         },
         {
           "rank": 7,
@@ -208,13 +208,13 @@
           "name": "Al-Riyadh",
           "name_ar": "الرياض",
           "is_nassr": false,
-          "played": 15,
+          "played": 16,
           "win": 3,
           "draw": 4,
-          "lose": 8,
+          "lose": 9,
           "gf": 13,
-          "ga": 34,
-          "gd": -21,
+          "ga": 38,
+          "gd": -25,
           "points": 13
         },
         {
