@@ -1,7 +1,743 @@
 {
-  "updated_at": "2026-12-23T07:33:18Z",
+  "updated_at": "2026-12-23T15:26:05Z",
   "count": 300,
   "items": [
+    {
+      "id": "870f1520a8c0e55e",
+      "title": "سيماكان يقود الدفاع وثلاثة مهاجمين في تشكيل النصر الأساسي ضد الأهلي",
+      "source": "الشرق رياضة",
+      "source_url": "https://sports.asharq.com",
+      "link": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNQUVqMjJnRUJIZmgzSmdTQTV2LU5PTEQ2ejhESHZ2US00X3I2M0xIUWhHTlgzWjZXWi00NHo1NUVNMFBxb1NGWDFfdVZqWXh5a05KRlVnU0lfZDc3bVNSSGk0OHlKd3NyZHdUelRYYUFTWTR0bUhmZ3hLbHVWNXJvQUtTTUpxQXhrY2hIQVZ1bXRoRWFsTXV6MDdERXRTWlF0a2dZUzRSYWRNb0RoNHJLa2V2UE9LQTN6bEZ0OXhHOVFLLWliejYwZHBKTFZSNTBRcHNrQnRuWXVKbFFkbER6Q2Nnd0RNSWdodkhKelFjY3k0a2F1a3l6NlE5SFhEenI4a2g2RHE4Y3NqV0JUUUNGZHROdDZ0SWpUWlY2aFZrNktFcGJPbTB3WDlSbUtGWDVLbTNnSmRUdGdoS0I1NkZTVFF0TkphTW9pRWpDc3N6d0tfSVBWY19ockdZaGJTb3FicGhEcTR2V1lOcGl0dXNqeU1zdGVfeWhsX3RmcUM1S0dOb1gwa21fN0JOUjVUTzJZa1lrV2hOd2N2cGt0RWtxTXBCQVJUeEhjNHhSZ01VQkFiSE96VjBoVFVQZ2F6cUFab0pDOUxaWEFKYUZ2SGQ2bGI4OHhKOE5EdllWUFdjdkxrclkwaVZkLTBzYWMxWUFldHc?oc=5",
+      "published": "2026-12-23T15:22:30Z"
+    },
+    {
+      "id": "accfa2163298d659",
+      "title": "السوبر السعودي.. بوسيتش يُعلن تشكيل الأهلي لمواجهة النصر",
+      "source": "أخبار 24",
+      "source_url": "https://www.akhbaar24.com",
+      "link": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxNeUVVN2hIRGhIanN3QWptLWlMLURLblo2ampwWHFocGNnWGwweDlPWUl3Tzc0YVN5NlF5MWhTU2FQVWsxSU9EeXJXTWVWRFlqUzFCQVJLTG12c0RvQ1h4UkJ2Zm9IdHd6MHRkd0htcXZHY1BuNWxKSDVYUlZHdXhJX2xhaW1zUkRMTTZwS2xXaldycmJNZzhEbEQxcGVZeE1pM3I4ajh5M0tmam11eHJwd3BkcHZaeWNCaUNGNmdmVHFRbjNHT2k5ZDItV3AweUZORTNzb29lMmI4NHBpSHNFUUdjeWNiZmhFNFZNM2ZJeFNXTFRJMmlPeE80LXZjdkExVDk5VEVkb2VJUXNtUl9qLWhhQ1hRUGxMZWpBd2ZBWkNIWThTWWUwVWx0bDMtNkJMbDFsT3NjLWlMNkVmbmFZV25NOXBZVkgxcDBBbVdjV053OHdsV245NlliTXc3UFlhSkszbU1TZkh2WXVDbGdsMy1jaU90NEtqNzZnWlM2T2tRTmJtM3dZbFFjWDlyZFgxcGE4M3Y3ZklmRlpBLTVkUUtrOS1DTVhPLWJyQVdrdmtiQlJVUk02RU1YZHNvcWNieHlfZVc0VXBwTEhNWGFwa3BwWG9LOUZyQUxEcUROZzllbU1aeF9OS0ZXSDdidWo3YU1qWEo4czhvOWRaQTlTMjZxSzl3NHk1eWFJZ2RDeTVuMi1vbUVDckJKcXZTcW12X0JfZUFTcElVX2ZicTlWb3lhZjA5eVlnb3F0NXdGSmxGd3NsaGVyNVdGbTlUSFIyMzZqT1BDSG9WZw?oc=5",
+      "published": "2026-12-23T15:13:05Z"
+    },
+    {
+      "id": "a4c8910011b25124",
+      "title": "تشكيل النصر.. كريستيانو رونالدو يقود الهجوم أمام أهلي جدة في كأس السوبر السعودي",
+      "source": "يلاكورة",
+      "source_url": "https://www.yallakora.com",
+      "link": "https://news.google.com/rss/articles/CBMihAVBVV95cUxQTVdvVlk3Ry1zT0QxMnl3TUpfNVg3Y3I5NERLZHRPTFFITUFSWGo2NUZ2Rl9wTmRnNlVTZFh0QkI1V19MWFJ0ZmFWQW9WYzdMWDZoLTJkYzA5Z2hBa0ZXNmFLY0NESlkxNW4yWWZDU2Z3bWdha3c2MGo1RFZNOGNsRFN2MngzbXRJTmFxSFh0MVo1OHprcEl3b3FTTEZTajlDTU0xS193RzZOQU52R2tSQlktTXhvTnVVOVEwUHpZUU1tYzI4bXJTMVlEbE9yU0ZYSmRsaHZidXdNQV9LekVHODYwYVdmZ1dEdW0wT1pESkRtcFlreGNTcUt4NllpN0k1UVZKSmZZLU9fSG1HSUhORVpudVhWWFc4eDV2WHZiUnlsN3NjWnFiNVRURmJKZlVUOXhXZlgxeUFtUldXOVZkaERZYWdqRW5DZ0JLRjM5ZlgzNnE4R1JGd1hKY2cyZmtrOWVCUzI2WDVlWE5lX3E0Zy1zbG90SHkzMXoxR041UXBYTElMNUJRTGdTVlM1QzBSNmVCSnJaUWZPQUtBTXk3TG1oYXBLblJSek1mcUR5bGdxN1lxUmRJSUtsdVU3VEFISjREVTRRZVBhTW1RLUxTWmdpYWZkbkcwOTJ1MmpUbGFGa0VMUks0cUVKNmZWWmZEanpKbFhTM2ZZZ1MyNHBHc1RHRGs4WGg3dTNodVdHNGQ5cXU0dnp0YnpJSWJHYVktQlBlTWNseklaQVdXRFdqRk1FZjVoMlpoY0Rpc2JLWmFaMEg5YjFCZWE1OVExYXdydTRLNXRUM0dtNmg1Ql9yamJQSlVLdmU2QUVWaXY0WXdlUXR2LVJpR2pUUWtJQk5WcXl0QtIBigVBVV95cUxOa0c0SlFGdzVWaWJMYU54VVU4dHhScFVXZ0pveDVhNFN0ODZ1QjVBZURKd2pYbkMyVGdiUE9WT09TSzZZZXNSd0RHS3FBSmpWclF3c0pWd2JFUDZCYjlmWGRBTERUejNTOU5OdXU2LVhaWXZKTXp0V25ySndOME04NVZ6d2ZUT29kRXNGYjgyRjdOT3JDNGNwS19NdTg5RkxjRW1seGNJbGVfNmVjVXhTbUc2LWtWS0M3eVYzVHV3dm5qMU85YlFGZUhwQVlVbXNocFdwQW9RcEJxOUlINmhOanN2M0VSWERRT0VCWlRxdWF0cmxfOWRqOVJrRnlta1NFVFhCeVdkc2dXZkR1dlJmVW1Icm9ZWWlhcUk1ZlhVRUFZS0EwWFJ5UHZKWDExaXNZb19Od0hKSklrSUQyY04wUFR6b0xPdkNCR1RZQVpubXplU0JUSlc5bTRZbjdueF9IMWJjX1RwUHpKdk1LYW9QT1Q0M2RDeWlxaWdGMGh1cURXWUZiYkJoSFBsSjBYalFTSFd3UnBIZk1TcG5QdXZsSmcya3BKNjgzSm1oQVhzWS1MakNwMmxNMFRWVUN2ZXhmX2tsTXhsNFBfTGRGUHdDVzN3VXhqZkd0NUtvNnEyQ0xvLUNrMjYtQjhWZ0lfTzN3djVSeWZTczFmU0U4Ql9sa2VSb0Fnc1g0MjVfVEVYNERmOUFGTXRoNzBHTG15NHIzVlYtU0t4eC1vN0tDX0wtdEYzeVFadlV4MVNPTnE1a2VGZVRBbl82OTN2LUloUFh5ODFFdXZQZVRWcm5qNWJpTFM3OS1LVDNHZWk5eFR3UUYzSDJ0dUFRZHNQNzJsOUNPWGtLbVF3bnNNdw?oc=5",
+      "published": "2026-12-23T15:10:00Z"
+    },
+    {
+      "id": "c5a5e62703254545",
+      "title": "مباشر الآن.. مباراة الأهلي ضد النصر (0-0) في نهائي السوبر السعودي (لحظة بلحظة)",
+      "source": "المصري اليوم",
+      "source_url": "https://www.almasryalyoum.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ybkRWUXdWV3l2SUIzeHYtTGtMbERwcWFtamRCd2Z3ZWtqZkxKUlRHVUdyWGNLTG5HRTA4VDQ0WkVUZy1rT1RRV1JnaUdhYXRlZ2tfMktlUWtwM0R4X3Vv?oc=5",
+      "published": "2026-12-23T15:09:00Z"
+    },
+    {
+      "id": "0eacbd0d36c08eac",
+      "title": "تشكيل الأهلي الرسمي لمواجهة النصر في نهائي كأس السوبر السعودي",
+      "source": "المصري اليوم",
+      "source_url": "https://www.almasryalyoum.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0XzY1Yjc4UnZyZFU5ZlB3ci1aemZ6d3MzYnZnQUpOUGl3NDJmN0JYbjFWWFNidkJzSHBoNFlqRkUxa2tsYXh3ZVl3NHZpekY3ME16UXJtekVJOHdxUmdN?oc=5",
+      "published": "2026-12-23T15:08:00Z"
+    },
+    {
+      "id": "22fd3e4726d7cfa3",
+      "title": "كريستيانو رونالدو يقود تشكيل النصر لمواجهة الأهلي في نهائي السوبر السعودي",
+      "source": "المصري اليوم",
+      "source_url": "https://www.almasryalyoum.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Hd0s1N29oZWtzSm5zVmVGSEF3RTZEZmdidFc0Nno3cDNMT3hfUDA1c2NNSmRtTWxaWnBEV29Uc3hJTXh2bHY4RHdPRXB0WjlHNnhrR3Z1TkdQZ1VoNGZZ?oc=5",
+      "published": "2026-12-23T15:05:00Z"
+    },
+    {
+      "id": "03b9cfa448cc372e",
+      "title": "مشاهدة مباراة الأهلي والنصر في نهائي كأس السوبر السعودي 2026..الموعد والقنوات الناقلة",
+      "source": "صحيفة الخليج",
+      "source_url": "https://www.alkhaleej.ae",
+      "link": "https://news.google.com/rss/articles/CBMi_AVBVV95cUxONUNsTVJwTzlWdG9vUEdaQk5MQ08yVmViN25MN01RXzBxLTJuMzdGRUFPS3dFSGVaX1pIZEx6U1R5Y3JJNWVZS1pjVzJOUmFxWmFubHFQRmRNQ1RCZERiSk1PcDd2c0hnWW90SkJ4VVRmM1ZKcjJ2c0ZyTjRUMkQ5aWFsSW5RLU94OUZfWVFuSk14TW1nbmFrdDhHajQ5RUdmcEdvWUkwaXAwdzd6MG9veVZVaFY0RUx0UVRndUpuQ2lNMDlaVVZxVTBUMzBPQlNRUFRscThIVE44aEs0YWl4dlhSbVRFblVTS0ZEUDN2NHE4RDd5Uk5JeG1KaE5JakF1MVhXR0p0bVV2ckRKdm4xa1N4dFBEM2lhcFItWV9sN2gtYllPWjMwTDZSemhQZzIyRkplY3ktZFd1cjdNMWt6VG5MRm5QeVRTRU5NQjNUYjRfZ2lzVGN6U29ablVCUUZXSHpfS2ZlMzZUNXF5UVZGZlQ5NVc3amFzYTFxbFNYdnFTMktCc2tJY0FYeUlWaFpCVlZXbklMakhiRC0wSmN0UVl2aGJIUXZMdDF1Mm81dl93WENjNFZ5QXVLYlV6dzFaNndvQmhOSENMcDdDcnhVVnJidXA3OUdONy1WUEJ4STg0cnVaZHItRVluSTJ0M3lLSnFtQzREemQ0S1J0ZDFpNlRpaU9VbDRPeGQyNzcxNS1Fb1pETE5Ca3VFMUwzMVZIOEp3ZkZRTXpMeDc2anFPemc1WG42QnVWNUVvd2RKaS1LckhoYzhlZDQ1aG03TnZaNl9oNHBIN3dSQ2VuOXl3MVYwRncyLTFHS0lPRU5CdlpGTmlvZWZaZFQ3N1YydzJteGE0U0s1VXZYR2hvX1dqcjlrS0RQODBhQ0w5bzZNalliMjJPajVNeElrY245ekh6SzVjLUZzemw5SjdEalk2TjdvMFZzQTlJbG16ZEhvZmZZSDNiV1RjazhZanpfSG91dWRrRmpOMUxSRWJxMVRsX0ZIX2E5RUNoZ2NhTg?oc=5",
+      "published": "2026-12-23T15:03:04Z"
+    },
+    {
+      "id": "1cc869217ff1b8ce",
+      "title": "السوبر السعودي.. بوستيكوجلو يُعلن تشكيل النصر لمواجهة الأهلي",
+      "source": "أخبار 24",
+      "source_url": "https://www.akhbaar24.com",
+      "link": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxOQk9kQlk3ZUQ4cW9hSWI3dXRqYmVLR1hJZlBCN3FuenBKcGo3S1ZmZ0dqWnpkaWpJbHBMMldGZXdNRE15ZGgwalU0RUNqN0c1QzNJeGhnTWNNZU1tdTA2eDM2X2NNMVlnV0U1bU43X1hqUnFVSGVVeHl2RVNsUkhkSHgtWktoTUN2N2lzamJ0YlF3eXlXRnhMS0UycFQweVVlNmRrcmZEbXM2TFl2SlRFbWZDMFB2M2RjYVdVOUNiRVJJZndmOGFHSXlQYXNOaWFVcFlVRGtZejhSbFdvbldZUzdkT3g2WXA0Qk1GNDZoeHhhY3RxVW44SVZhb2RHRUxKUjZnbl9jTFctTy10TGFsMnhEQThQd0Vka3paM2tQbkNCRzUzSy1YQkJETTZBUUM5Q0Fxa1pYY0c4bmVJSDdPcFczODRuLVJNUS1TbFpLV1ZTcm03R2trb2VJLUd5UlZQUk9JWDlBTTJPbm1RbktEbjFPUTBBQmxBamQ4bmVsSFpfcXp6d1JnUnU0TExCei13VUtPUWlkdUZSN2NCODlVNnEzb3R5UDR2R0J5U0MtdkRzZHVMUVplRWI3bnlXaWhhT0VPdTJUZS1GcGJ1VVpMTUMwQ2lFa3pJT1hkMUx5NTdzcUJKVUtxeFZidXVXd1duekFaX0ItbFc1dTFVWUYzTm5kcS05TDBCMFVtakIzYU50bFJuOGJ5VmNaVWhOdlFrSzVIWDMxSHU2aC00X1hJN2dYZDVqRDZCS2Q1SVZ0WnlyekZnbkpHczJvVVQxWFktcHhIVGZ5V05adW1HeDNZQzRFNTJ3TlJOdkxTX3RTbDA4Tk5jZDktUHpR?oc=5",
+      "published": "2026-12-23T15:00:35Z"
+    },
+    {
+      "id": "a72a3aae51f6eae8",
+      "title": "خطوة أخيرة على الذهب.. الأهلي والنصر يشعلان أجواء نهائي السوبر",
+      "source": "Howl.link",
+      "source_url": "https://t.co",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lSWdCY0hQSEhwUGZvT09MbzBCczg4MUc4YldQbjhpaG5KVlk2N3JZTFZYUmNCNW1RLUlN?oc=5",
+      "published": "2026-12-23T14:54:52Z"
+    },
+    {
+      "id": "06f38c81ec8c5f3b",
+      "title": "مباشر مباراة الأهلي ضد النصر في نهائي كأس السوبر السعودي 2026",
+      "source": "365Scores",
+      "source_url": "https://www.365scores.com",
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNMVFUdDB0T01LT3p1X1V2bjFQb1RTUUlNcnpEcy1XVzJ5b0xzN0drMl9qbWlrb2FaQ1ZjaGl1RV81RzZTSlI2OEFkdWUzVlpoY3B6dUZ3MHlYWmw5M0h4REpZaW51R1Y3VXJIWjNrMEJlWTdEaG1VOUV1R2F6MTF2R3hWeFdveWNSbi1JNkxpdERzdDRSUVR4VElYUnprMDBWM0xfUUE0LU93NmZaVTVJdGVwNlJFbFcxWnEwN2d2NGszeC1XU1ROM09iUlhfX28wZ215ZFpWbXBVZm82ZnhEZ0VydUtLQVVYaU9mUGdHVTctc3l4SThCajZCSUExR2ljZEtkWGFNQ3ZzVUFsQ1V2ZmRfSm5WdXE1TUxZejlpcFRnQWYySTd5dENmZzhMbUlPNFdGelJ2djF1LUtDY1g2RnRaYW1TY3ZzN2FISnBPTDZyNEZuSVZLZ1hjSnl0MmZV?oc=5",
+      "published": "2026-12-23T14:47:55Z"
+    },
+    {
+      "id": "1bc3f1d4ca946c07",
+      "title": "حكم هولندي يكشف حقيقة استبعاده من نهائي السوبر السعودي بين الأهلي والنصر",
+      "source": "إرم نيوز",
+      "source_url": "https://www.eremnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aaVNkNXIyQjI0cFFYOUxUSTl5M19vWjdxaDl0NFZOSE5FTDVaOU92djkwMFVRTWI2VDhqNUxZck11TXdNT0Uybmp4SDROVGZJ?oc=5",
+      "published": "2026-12-23T14:36:56Z"
+    },
+    {
+      "id": "e435d5b988f7c1bf",
+      "title": "بعد 11 عامًا.. الكويت تعيد مدرب النصر السعودي إلى ذكرى لا تُنسى",
+      "source": "winwin",
+      "source_url": "https://www.winwin.com",
+      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNSzU5YXBFTU9LN3lzbFRTelZhNFNMc2lrWWNKQ1R0d1ExLWFrY2R2ZmQyUW1WSGd0cGk5cV9fWE51eGFTZXlrWDA5NHhTLVFubTZJejlzSGhNQm5CY3E5V2J6N0E1ZWxVdFBBOHdhSEtqQnpVc3k4ZkZKUlpOV1h1Tm1QT05XR08zYnc3dHZqQVFCVjVmOXEyZkk4V0xDR3N3dVlkcHh4UDlyTm9vRjhUYmQtRnIwNjNEd2RHVVA5TmxTNGlfdmh0a21LemtiYTIxOGpJbTI3bzN3d3NsQ1oxYUdHODlTZkpraUtsT0haN18wWTJnLW1adjFYM3lyLWpyVnRGeGdCU2k0SC1WLTZmSmVZR1VIbXc4SXBwZkU5ci1sdnE1SDdkNDlqVHNjT3lBWlB2anFaUmhhelhYRWg4SUF3UDFmSmQxdUxWVFVWeHFsVDNMbkdfV283MTN4cV9wMzB4QmVBZ2dIa19uZWJvbWs5Smc3MkRfQzJsaFBQUGh4bUtneWtsTzNLT0Rkb05wSHNXczJGTWhlQW1talI3MFR4RkhuR2xWTU9leGhlSDU4Q0VzRjJkd1FZa3c3Vk0?oc=5",
+      "published": "2026-12-23T14:34:02Z"
+    },
+    {
+      "id": "423fec0e4ea328cc",
+      "title": "هل يندم؟ .. قرار مفاجئ من إدوارد ميندي قبل كلاسيكو نهائي السوبر بين الأهلي والنصر",
+      "source": "Goal.com",
+      "source_url": "http://www.goal.com",
+      "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxNRVZ4VjRuenBJeVBud252Q2JYaWluUWdmTlREZm0tZEFER2NtaEJEdGhiTUJYejZheVBDUXpFeHZDNi1TT0RlVm1vTUVyYlcyazFQZnBHNEkwV2wtaFZYMlhsRVN2dFRXZDdhbGQzVFNGd3ZPVVF2SEdtMm42ajg0MGhQeFhGTkdjWS1LRUdBY3VSbWJJSFFPZl9RejBGaW5aM2kwLTUxNG9XenJTVUZ0c1ZUbmEycldOaFhzT2lmS0dtSmhXMEk4amV6RnZySW5fS3lFV1hWNEMxNWpaMTRHS3otZGFhVnVaM1dzVGo5VTJhbDdOWkJQaGk3OVhESWtIS3JzYnR5TG9oWWhyZUtrRkQ2cl9aUVlJbFdfdGJ5elQ3Zzc4Wnpma2RVS3E1dlZkNEtYdEJ2MUdsXzZRVF96MFVMMDA5elNaLUFBY0lzT2VCWGFVcUlpQjg3RU05OVNqLVJ3SHVDY2Q5RW80cHpvUnpnLXdTQlZPZTBZa1lvZGV3NVZIZ2VqdXFORzY4ZWVZaGlPSkYxdTY4TUNWaV9Fa3M1VXNGUlVvOXZIUmhFX0hnVzNpejFWRWdsTG1fdXBKLWMyMG9Makw4a3FkTFVwcnJ1ZnU0cTV5TmwyVFdVeGdXWFU?oc=5",
+      "published": "2026-12-23T14:31:50Z"
+    },
+    {
+      "id": "2d17c749c30c404d",
+      "title": "بعد الحديث عن صلاة كريستيانو رونالدو مع مسلمي النصر .. \"لا تستبعدوا أن يكتب خطبة الجمعة قريبًا\"!",
+      "source": "Goal.com",
+      "source_url": "https://www.goal.com",
+      "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOMHZoRXJYOC15bjVDQ0tpdndOSEVlUDdOWWYwU3U5RXZxc01EamUzajVpSG95SF9UWWcwTGgtNXZobW5SWUFhdml5SmRFMTFlb3ZxdkVibHBoTmlKenBYd0dBckZaOHdpeUk2SEs5MDhmMUZXNDd0UlZ0cE81UkxwY3l6cllzU1RGUXZhUEZnbGxqcDB3Vm1YSk9qTmFldTZnel81U09lT0M0ZWhjenNlTnZFckNlMjBSR1ZqV00yT2JKYzk3OVIwY3djRFFJQVdiazJzcVZmTG1VWk5UWEhObDB4c1h0MEtYb0xIaXo2aVRMbjVlWVVmWVVFNC1ZSzlpb0VCeE9lYWJIQm1peVgwVDJRb2VTbl9QbThNbU00b0xwNVloVjZkVUM0UE1iVjhCR19LbU40QWlEak1aYWNpeThfT0dkRnNkUkhmdUFyX292RFFhNjJMcVp0ZENYREtIclFpMmhPRHQ5RVY4YkhONXd5MkJXTk1maDUzUVVxRFFoMVJEMi1mX0dMS3kweEI4NGIwbkNTZXVnZGMzcmR5WmlTZjMtbDNiYXFxcnFBcGF6MlMxWXZPU0VpZWM2ejNzU0ljcHJfR2VJOE9PTmR0bXhfUUdZRURYVkRxSA?oc=5",
+      "published": "2026-12-23T14:17:00Z"
+    },
+    {
+      "id": "74ed748d584046c0",
+      "title": "الإنفلونزا تهدد مشاركة لاعب النصر ضد الأهلي في نهائي السوبر السعودي",
+      "source": "365Scores",
+      "source_url": "https://www.365scores.com",
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOczB3SGpmcDdlZ0dNMjBOUGVPMUVMZUNOVlhSYkVTazFHSXJ4amZKY3hLSWJpVjd1ejdKZmR6T3A0R1ROenpLaHBVSWdNbGJGQU9ZWEJPYjRIR28tU0piNWYwYlpCZDh2a0p3aGhUaWtSU2NWZXl4UE1DSkdlV3J1NVA5Vjk0Ty1SY3ZwZnIxMmtLX1luS0xFSmZNZ2xWdmZMSm1NMHdKOGY3Qmh1YUtTc0pPb3dnckhmTDduNllkY3ZzLU1BWmVHQTAtVFZjMmxaVkpraHU0NFp4Skl5UmQ1QW0zMkJ0bmE5d3B2dHBEdU1sOEdlYld6VktpZ1VDT2t4MnZLSFl2cC1sVC1BVkxicnk1aWM3U0ltRlpIX0loV2pubS00eGpjalJyaFRfdU90NDQteTFZU3RUcWhsTEpDczdNT2Uwa2RCX0dGQU4wS3ZFVFB2ZzQ4dFBkOEcxdEU?oc=5",
+      "published": "2026-12-23T14:16:01Z"
+    },
+    {
+      "id": "5acb02d67048b726",
+      "title": "إنتر يتحرك لضم سيماكان من النصر",
+      "source": "أخبار 24",
+      "source_url": "https://www.akhbaar24.com",
+      "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNemkyVjdyakp4OWgzSjlVQjlCOGJWSHpWdVZzb1JhdXdqQnp2UGhYeHpTbm1WQXdmUC1RYWFKWjhjX0VMZmIzcnR5OGp5YnRHanU3cHBhSWV1NV9xcUNnb1RMMUxoXzJDaEZVZHVyMXJsMFJKR01PODJReTVGc1hVcTFZbDZXVk1tVGV0UGtNWDc0WURDZnBwdXFJYnhkVG1sTkVpZ1VrNDJEWGZ6QXQ1eE9mV2FqYzVrbXdjU2xuQUNLdkdUN0xnUlBCMmltcjI2Z3c3bk1Za2llZDRuWElqbWFzN3BJTng1M0tCbi1sblFOSTY2YldKWkVQV2E4S1pMNFZzMEJ5dlFNTnEwSXV1SW9ZSFhnNnZyUUFqSTRRc2FSeTdraEo2R3hvQUIxQVRqZ3NvMjh5UGNpaHRTN2JBR29HU1FNcWZFaDZ1ZlgtRWEtWk9nNlY1NGZSelhDQTRfdkhnejcwMXNWYURQYTd4U0ppVnhzSXdCOG5NZmlUdVpEUjdQSUxIa1hNRXRnN0dBZUpJTkRVQjRVUThTejdjV2lJeTM1dzQ1NzNBcXdzT0pqMS00WVZv?oc=5",
+      "published": "2026-12-23T14:04:22Z"
+    },
+    {
+      "id": "bbca7f789093c404",
+      "title": "رونالدو ضد توني.. صراع الهدافين يشعل نهائي السوبر السعودي",
+      "source": "إرم نيوز",
+      "source_url": "https://www.eremnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCR2VOZm80NV9zTmhQNTNuc3JjU05yMFB4V1FuVDNtUDlLWE41SFVFcFFyb0c4U2Q2c05oN1RhSXF6eDhZQ2gzLTgyaWlMWVRr?oc=5",
+      "published": "2026-12-23T13:46:24Z"
+    },
+    {
+      "id": "e2338efd0f3424ca",
+      "title": "بعد أنباء شراء النادي.. خولة الحساوي تستقبل أسطورة النصر السعودي",
+      "source": "إرم نيوز",
+      "source_url": "https://www.eremnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jU2N5WTQ3MTZKemFSZ1FIbDlsUTNhMnRLeXllZEZ4eGwtbGQ3a3lreXZGdm9weDU0UWxOdkozMmhCMFAxd0ZTNTliWkpJOUxZ?oc=5",
+      "published": "2026-12-23T12:59:54Z"
+    },
+    {
+      "id": "8e23b3a963f98775",
+      "title": "الأهلي يتلقى دفعة هائلة قبل موقعة النصر في نهائي السوبر السعودي",
+      "source": "إرم نيوز",
+      "source_url": "https://www.eremnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwWmk4ejNoOUdqM1lmNEw4aUhILUlCYkZMb1ZKX3VSbTMtMHEySS1SaGxmQXA1d1RPY3prWHlzajBtaHpMeEowaVkwVXBCY1NT?oc=5",
+      "published": "2026-12-23T12:54:30Z"
+    },
+    {
+      "id": "d0ca899dc253c343",
+      "title": "السوبر السعودي بين طموح النصر وخبرة الأهلي في النهائيات",
+      "source": "صحيفة الخليج",
+      "source_url": "https://www.alkhaleej.ae",
+      "link": "https://news.google.com/rss/articles/CBMiywRBVV95cUxQS08xY0pmdHZiSDZfRnRHbFZxMWN6OTQwRzlwMmcweXN5RGZiODV1ZVFjM2VwbE1qVzl0eGpBakV0aUdXYVpjT2ZRSmREMENBWmMwWExZLXZGU1ZROVZuOUtCVkp5WlNfeEt6VUtVbURtOEdlbU01X0doamVYTUN4b2lCcVNnX2JRWV9fR0FuRUdmeXVDUjRXRjdfbk5ad0thaGdOTUFHdU50eDRlckxRb1pwckIwYkJoZkN2aEZ1LTB3a2Y4cEs1eUdaSWRObjVHN0Q0UEg0WDZmX0JMY0F3R1FFbUg2MUtvZ1R5SmVDXzVpbWJfSlJkRm9HZHAtTnp2YXkyZXVZU3F3YTJUZnNJcVhIQjFueUR2blh0Q1RnNFJpMzVXWmtvYU9Qd3AxeS1Nc2RYZ1NMbEdOZVdJbF9GOWdEdHg3OTd1ZkRvaC1VNUNVUVE1cDYxMld5ZC1BX253aXdad0Q1MW44c0ljNFkzdUhNb0dfNXc4dnBUTlFMakpSTVp2RFdnaW9RZVBrMmtVai1IaXdXYkhlUFgtdHozX3hzbkNzbFZINFhsdGJLMmgwOTN2aldlNy1zLXNvV0ExVUQ4N1BJaGE1cHpqZzRIc1puMmpidDBDbE9MZDFiOHAyekUydmRveXZ1aVRLTnFaNmhaUWFFOHhaMHh1ODM1N2VCSW82T1NlSm1RS25tZzVmWUZ3bEVDdUNTTDBqcE5VeUxrZ3dZREcwYTktUjFqUGhDenROSnhGTFpJVXQ0M1dvSXNoUDN5SXJyUQ?oc=5",
+      "published": "2026-12-23T12:51:06Z"
+    },
+    {
+      "id": "b4b03c91563b5a24",
+      "title": "قبل نهائي السوبر السعودي... أرقام رونالدو أمام الأهلي",
+      "source": "أخبار 24",
+      "source_url": "https://www.akhbaar24.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPTHBvX3g0S0hBU1NKak9tV2xEYlRUOEFHdkFMU0ZFOXhlUnhJeW5jUzNQMURNZW1hemtXS0hJdHlnMG9XWG1DOGtyMHlHQXdXWm5qSDBKaTNFNjE0TkNwdVl4WHlqbzV6ek5PYTlFMGx2OFAtcmhtcUlYN21yMlkxUnozMDJJbktuMzFTS0Q3bTZmMHZGVldsaVlreXpuV0RLdFZ3U2ozeUJXbU5nX2dIeS1RRnVtM21scEJVTlh4OUtWcnNsWHUzdjdNNTE2bjNjVlBxM3d1aURMcGQzU3FEdERiT29uUXNHTDMwSWVpekVHeUVCd1kzdWdWWXlYc3ZlcU0ybHAyX2c0RmxYNXYzbHJwS3dzUEhsenpBcGdzLVJUOEhqWi1XNFNsbF9NRDBGTEd1Q1MyX3MwQlFPUG5qZFEwanEwQ1N6WnZPVjlFTk5ld2J4NHdoOGRVOHkweGE4UWVMLUEtTTZCRWdSN1RBSHJuaUZsUU1nT2szWVZmX2hKS1EyeUNLMlQzY2R5b2M0YUk2eDhEcmlQNXB4RWJURUlYVTFFcS1VS2ZnUVV3WmNsODRHMlpWY2JvU2ttcHlYdC03UW5OQXlndVpkcmJacEJaM09abmxrdGlHQ0xfMlFuRzBZUHBlamc5blNTT3FrOTdyVDA4NzRnVTBFLWR3NjgtcE1kOVM1YWdVd1Q2U3E4MFJqOHVMM2ZkZ3pPcG5sUWdEQWE0dlZiYnRFRFJBa1pZb0FCWFpmX1pUQUVveWVkZw?oc=5",
+      "published": "2026-12-23T12:50:43Z"
+    },
+    {
+      "id": "12d52c609c75906c",
+      "title": "النصر خارج السعودية.. 3 انتصارات و3 خسارات قبل نهائي الأهلي",
+      "source": "winwin",
+      "source_url": "https://www.winwin.com",
+      "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPNVFZclJzT18xcllScEZwbjA5cDhpUUxnOGQ4Vm1naUhlN1ItNWk0N2E4ZGY1LTVudDdidDRGZGtLb1UtWGg0YlJDVTRNSGkzb2ZkWTRXZTZoUE92elgtbUxEa0JkQzZLdVQwZ01DUzJGM2dQckVMSXByUEJPWExCWk56UDRfSG92NFhVX0pIN0t2VmUwU3RheDFBX0Y2N1pFbHFLN2ItWkowamJXZWdJUXZGTmJPcDFZZFZ1Tzk0am5ZNVdvWmk4VjN0MFNMWG9Vbk1OT0NBcGY4X2thTHNObkpJYVpRX1hlRm5RVzk2cklRcGZGcnhXQnIxTnJUM05MSXVneExMMXQ3TGs4QTROWks5NFdOMmwxa25fcWNmaUI2MWN1Yko2UHUyTzVRM3k5NjlNSmg3blpnNjVyaW5uNlFBeHNkSXp0bmRRTXdOUTNPckpidGNwY0ZtWXhiaTZubjN3UFVBQlpPUl81Q19wR1lKajY0QWRQalJPQ3Qxa0podTQ3WnVPbkc0bHpOdldBR3ZLeTBoQ2sydksyZkQ4dVctZ2Q0cFljTl9Tb3ZFVEw1NmotaGxXVVMxRkRRd2FKZzU5Qy0wZGJtN3ZkZ1RrX3hWNjRfdmg2NDQwS0k4ZjBWYWxGczc2X3lzenlaS1d0X0FN?oc=5",
+      "published": "2026-12-23T12:50:15Z"
+    },
+    {
+      "id": "23d399820aada8fd",
+      "title": "النصر والهلال يضربان موعداً في نهائي غرب آسيا",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPblRMVXNlUDVXd0JNaGVjeThZSWZTY0N3RXBPRjhLb1JsS2FKdllaRjZZUzZVTWd1TXZSYUR2ZEhYT2xRcVY4dk5xem1QRUxIRVdfcGEzTnRGcjJxWkxqdWZDYzdfbGtzSGdlTjFwckI4WktJOGFLdTRDazN3d2kzaVRBenVWZm82WDQ1UjA0ckU0M1UwN05NTnc2Ykhnc3hDaURoNkJFMGVYU05yanNGMHlYM0V0bnJneUpYYlcyY0VxZUM2anNNeVJ0TzlabklxYUZBcEU0R3hrMjFhc0FLRTBzYVR1d3g3U3kzTDBLanFDVXV0b0YyMlpFa2tKazh0TkN3VXp3bG5JU1M4QTdRb2R3Mk1xRDNLTHV6SnBmWlNhUHp2TVdGdmRCeGlqR0lvMTYyUGp4YXYtVEo4aGtjaEVpRURydDdhNjZqd2QyLUt2RVZhRWYxSWJhTzllYlBxNURUVEd0aUVhUlNkY01KV01zaEhLUm9aSUxGREZDTmdtSlg5NzNiR0dBQ0ZHMnM0VFBoelB0emdsaTBlMmpSWktxNE1BenZfY24td2pfTWN3Rl9vZFJEbVdURDNpNHBKaGFhSDNkc2xURnJ5NFcteVlUOEktaFoxRnl0NTFPNUFreE80QnBtQm5HVGhBVW45bWZZUkVPeXlsNC1sNHJHenltTmZwRk1UQ3NEd213?oc=5",
+      "published": "2026-12-23T12:43:41Z"
+    },
+    {
+      "id": "29e758dc2def57ab",
+      "title": "بعد عام ونصف من نهاية تجربته مع النصر .. فرناندو هييرو: أشعر بالسعادة في قطر لكنني سأعود قريبًا لعالم كرة القدم",
+      "source": "Goal.com",
+      "source_url": "https://www.goal.com",
+      "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxNZHYxdXZXWDBLLVByRnRXazlpNDY4UTRZczliRktTdE5xT3RmUHYwQmV0MVV2MUw2ek1VNmFxMEZPRkFJRGpTb2VmNjFwczhzZEhTeW1ObWU0MWJyZTVmdjVjeENTTlh1RUNFOTBoSk9jRHgyNHE0TVI2MENHSzdwZ3BKV2M2Y2tPMHNraDU1bGphOC1XTzd6UjNsMzFYQ1pCQkduMWxKV1VKcnotMnN5Sl9BaWxqWk1ZaGc4YVVCS1hRbG16NTNjWG42azZGVDdOcVgzU2pxY3pORlVoS29XMjRDcDZ3OGYzS1N2ZnZleDdBYkJWbVZSa0trMGV3MjNqX3Z2ZWY4bzJYeU0taGlOVjR0T1FXaDBGNFNxNFpHNnprU2NuWlgwUDNzeXpULU15NE16YmRpS1ZQblI1VlBaVVlsaVFndEg3d0VrUjhLaWpqSS02OFZBZGJiaXlrSGFCX2JFdUZFVXNhUkdrSTAxamYzOVlfRzMxV3FXMjk0NmFZZjU4c1ZiTGx5d1ltc3g2Ni1pQlh6S1dzU0xyNzI1MldFSVpyTTZFMTFuZS1Bd2ZtM3NDb21zT0RBN3g2WkkzVjUzcTFUaGhCUDg5REdsQ1NyWldETlVuYXN0ZzR2a1JyeEx2al9zNDBWeVhvYUxaTmhKUFJPbDZDckh0VTg1TW12VklzV1M2VGE3OGxWRUhmaGNITDdYWGVfV1lva3BHWWN2VGFDVjQ3ODNIbVpNaVF0QWNINXZCWVBOal9NaFhpdENQ?oc=5",
+      "published": "2026-12-23T12:38:17Z"
+    },
+    {
+      "id": "7ee71caafca1cd71",
+      "title": "الأهلي يدافع عن لقبه والنصر يطلب الثأر.. موعد نهائي السوبر السعودي والقنوات الناقلة",
+      "source": "آخر خبر",
+      "source_url": "https://a5r5br.net",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YZGZYVUJSLW14SmthVVJabVlMLWd0WGNTNjFpNzNqbTVKQWpCOW0tT3BqRTNQclc2c1RsekFvZDBSeFNfbDlmTWx3?oc=5",
+      "published": "2026-12-23T12:33:09Z"
+    },
+    {
+      "id": "0b5ad113d7862168",
+      "title": "موعد مباراة النصر اليوم ضد الأهلي والقنوات الناقلة في نهائي كأس السوبر السعودي",
+      "source": "365Scores",
+      "source_url": "https://www.365scores.com",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOX3dMZV9jaWMzbzB4X2ZTWUJFNkROdVdjOHE0TVQtT3gzV3hqaVlzT2M2SDQ5NHdsbnJIM3Y5di1idm9VbC1oVm94ZUhTZ3BIdEkwZUc1YmRSUjFZU1NtdmVxWVkzMDFDaERZTkd6ck5ER1pvN2RPUVBsRDNMN21TbDIwU3M0OGxxTFF4OERMNV9ZdExaZGRCdEMyVU9iNF80ekFXekYzUnloTVo3NmxDc21kdnpKY2NYWlNHSHdIMi1Ma3VDdUhZeVY1Y18zV29OMzVyd0VvTzBTT2JfOTZ1cUswNXlFMThhcUJ0Q0hNcENmUWhZbktsbmlROG5QZ2dXZUF2eTMwZ1E2TkdJZEh4WFJLWDhLNC1mLTluOQ?oc=5",
+      "published": "2026-12-23T12:23:43Z"
+    },
+    {
+      "id": "698d4e8867971f08",
+      "title": "قبل نهائي السوبر.. أرقام توني أمام النصر",
+      "source": "أخبار 24",
+      "source_url": "https://www.akhbaar24.com",
+      "link": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNeDNuejM4SnNucHZrX3VKbmlORkpOcllkQmpZSGQzal9XTmFudWFtUkUwWGpTcHNpdkVVSW92S0dTb2VWcDZ2MEhjNk1tWnJyRUJ2RWlleVFFc1p1QWNxZDJxVkFYc280MjQtRkZQcnliazk2ZGtLQ19OM3N0V0RyOW1FcmY2TDJDcG9XRmM3MEgwSUdYcG1nQVVBVE1SaDhTMFN2SHBBM0UzcjJwb21MeGY1bHppU3lnU2pZSlBWRk9yNlcwQU5OWWNRQTV0S1hQLXlUTGdBMWJxM3NndUZhSmlJamtORE5TTTQ3b3U4UkxOYVlHQlp2YUNTMndfUGdNNWFSaC02U1B4Q3IwbWhiMmVQalNGZWNiOTIxa08tV3pxRnFzdEhRbExfTGt0NmVWMW13QXZ1N1drX25tVkpwb0tlUjFwN0t5M0VadUNCY1dvQTlubzN3QlpaT1pYTEZPaU1GY0lYNW80eFlnY3BMV0k2bDFhdTJUZ205LVdKRFlHTzZiSTdHaU5DLWFOOUQ4SlktWUJlWFEyNXNNaTc5b0VrSEVRUUktV1NQWGFLc2JuVnZ0dzVXSXl4YWJLRGpVQ0F6Zkp0Qy0yT1lHa3Bad3B1SjVVLWRkeEVrcHRvallvcXlSNkg3NA?oc=5",
+      "published": "2026-12-23T12:19:10Z"
+    },
+    {
+      "id": "924efa615eb04fa9",
+      "title": "الأهلي يهدد كريستيانو رونالدو بسيناريو لم يعرفه في أوروبا",
+      "source": "winwin",
+      "source_url": "https://www.winwin.com",
+      "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQNkhqOWFPMVN5NUhTSmZkakpSbHZoMHFJcmxEWDNWWkRXVXlGVzg3a2E0OFV0N2cyeFROSk1jY1V0VHhkMm5GQWpkZXBkT0o1cG9TZUxFTW01MHZSY0MyWE5YWEE4MDdPM2FzaVl1T2dxVEw2N0hzdDRsd3VqM0tXY1p5UnpXN1l3RVhkN2lCODJGdXJOckhwNnBxWXNNQVU2YlhuRHZEdWw2b0hnbmRGS3piQkVnMl83WW1sYW8wdDdDMHItQUtWdmJCbGMwTUZfTlBfY0RaYXlISHlrMG95Z1hDSmQzV2tSeXR2YVQ1bDRHN3daekpiSnpieDBES3pMbVNNclpKMzlpYm1ZMTVXLUdWWDhueThzLU9OOUNCc2dONXNXTThiSGxlYjhfWXdnWTdra1MyRThLamFtY2VkSy1pMTR1S09rMVRxekZ0SDN4bmtEaHUycHdEc1FuWllURGVxb1hlMHBBMklXX3djejI2N2FsbkFVSnVjTW9aVVVCenhQMW9iQzVZWUpxSkR6QjZFWXRCQV9mVy01U1A5SGotSzF5ZFNPRFV0UlQtZ1h1T1J1NTU2dlpVSVR1YjQxTGk5eFV5QlNxZVJ5QVVlQUJZX3dJYWZIRmxMeGhHWUN5ZWJvd3dxcjFlT3h1SjV5WnBVWmowcno4c0p5Z2RzeV9PTmQzTjg?oc=5",
+      "published": "2026-12-23T12:17:57Z"
+    },
+    {
+      "id": "de19f2a985b7abc2",
+      "title": "50 عاماً من دون لقب أمام الأهلي... هل يفعلها النصر بالكويت؟",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxNemxrb0lVcl9lN0VmOEdFSzZ6NDVZZDJQZzFzeEd6NjdYejlpdDlyenBUNkVHRUhORWhDWkhMblQwRXNkMUdHRndnQUN0QmN6X19qZk14NC05akJocXBmYjUxOUlsOE1sSHdZczByN3MzNWdYOERiejRNR1hJNi1Id0dKWUpKajZ4dlpYUGR0SmJvNlktUUFtT2l2YlVRZzlYcWVXT0tUUDVzM01ZX3VwRVIxV3A4cEJxQTdzWUJuTUJVT2lmeU1OV0pCYkJ1TUFwY2Y3RmwyNzZ6ZE55TVd2UUtVOW5YYUZtWkdXdG9jVF9sdWtzc3l3N1FzcWJZaGNsa0lBUmU4eXlBNXRjV29CMC1VaGtUS0NNWmJVWk4yT1AyZnBpdHowRnBwc0JJMjBuczV3R1BQX2dEdEhmbVM4NXNGQldBNlk5ZldFbTV4OURrc1BUUUxvLXJSbkhXVnpCZ2QwWVZNYkFVWmNKRm4wTVlScEhqTFp4VjFnWXZ0ZDRYQzA4WWdPRjRaYnRYSTFyNkZHN29nS1FDM0ZwS1l0eFg5N1ozYXQyaTVyODRtT3JndlhQRzBJanJEdDZoeHlicGhPUHJiZGUyZ1NxTjBfT1dwYlEySjJ1NE03dEVqTXphOGVkR3RFTFpuYkV4TGFETHV0V19UdDV1dG1QdW55QkRLLWxSYzFDc25NQ2tCNlc4eHpzaTFjRkFGWmNSQlFmODNpLW9OMVdQTGNoN2R2MXNRN1FjNFJzeUg1eEtjWVVUa2JG?oc=5",
+      "published": "2026-12-23T12:13:57Z"
+    },
+    {
+      "id": "52804b40a1b7fe12",
+      "title": "السوبر السعودي: النصر لإنهاء انتظار دام 50 عاما.. والأهلي لتكرار إنجاز هونج كونج",
+      "source": "المصري اليوم",
+      "source_url": "https://www.almasryalyoum.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80M1BqNlJQai10M3lidW1oVDREOUpyRllocTM1aGM5TERGNTRVbnNzQlF6anRUeUFFb1dnaVhCV3MxeG9LS0E3Y1NTQ0pLRXBSRE9OZWpzNHZrbmlpLUNJ?oc=5",
+      "published": "2026-12-23T11:55:00Z"
+    },
+    {
+      "id": "62a020f5ad60e2c3",
+      "title": "النصر ينتظر انتصاراً غائباً منذ 50 عاماً في نهائي السوبر",
+      "source": "أخبار 24",
+      "source_url": "https://www.akhbaar24.com",
+      "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxQc0RfNWYyN0pzMDlLNkJHbHBLTmJyaWxocDhpUXktVXQ4MTNzOF8zdEJ2SmE2RzBmWG1rTjJGZWh5TDRGaXRSZHZOdmJ1NlI4UlphNjFOS2FhT2lMaktmdU1mdWkyb1dDOHVXLThuOVJBUUVmZmw0RXdmbGxfMmNYUzBiVjdNemk0aWpnZDRQazFYLUlWXzhHX1VzU2dKMHd1UEc0a3NZUFA1cG1ibFBsbGJubFRwUml5bXJJR3A0dkIxeHlIYlAxclNmcGo5ZExaSGRFSUVfQ1hrMFJ2VWp4ZGtLNzBtUnJBYmNNOTlmeVVtNGI3U3BXT29PSTJOamw3Tjl2TVlMdTRSc0dBQnpJaFlhZ0tRWWFVaXhXNjJqeFJzQTVFTmtzd1p4amxnbVNwNnR6RWREQkFMSjJuSW9abFpKdkc4UVd0Q3d0eHJYWHRpdS0wLXlzdmsxQ1hjeXd3c1lMSmxnSzM4bmRab3gtUV9EUl9HdXdGdWNScmdwQVBDRFNqak5XMHlWQXFDZ1JRaE11UlRmMlNlU01pTGEtdmdtZFVVU1lRRUsyR2FIV3hEOXpxT01YWHdRZy0tQmhtc2plUWRhc0FUWEtKOHNRd3RmN1lMUUUyTmtzVzNkNV93WE9HWnE2MFZnZDJKZjF5NmlBN3c2M2tTY083bG0xeUJTbkVvenZQajN5czl5Rm1fSFV0eDR0MXE4REl0dTZnUGk3NHJDa3FtY0dKVEpjR0RCcnNodVN2QlFmRUNUWQ?oc=5",
+      "published": "2026-12-23T11:35:11Z"
+    },
+    {
+      "id": "f3b8a574c95409d9",
+      "title": "نشرة الهلال: رعاية ديل ماركت والعقيدي وديربي النصر",
+      "source": "سعودي سبورت",
+      "source_url": "https://www.so3ody.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOVzRGdVpYV1RTWXNEWnRQVjhDSDB4cXBsQWQwMTlaTE9jdnl1NFM4Vmt2SmYxT2VKUHFXZFdFVTI2TFBuWDNhZ0hHUk9JZnJVSzZjeHpDUENoQ0QwNXdJdEhQb3pJRXZ0MC1xVVE0bk9JaTZTQ3VPM3dtckZ3TkVlbnYxRy1rSTlBVlFELU92ckk2ZHhhbU0zWGZTbHFqU2luMDc0b1VjU3FZYWMxcndGaTJoMlpsSkhYT0dDUE1jc3pnaHRNVnAwbFRJSVZ3eVI5aS1Ma0pmcl91MUJlTG5JUlJ5TmxfcUxjZXE3WmpwRXNFS01Mb1BLcG1MdlBacnJyWHBkRlVoQUx3R19CUG1rLTBMRm9UZnZkbzJTTFA4ak1KRUdjZ2dVRDZzSDlEQTNZWmo3a0laNnBLZWI1LXBzSWhrbVg3T3VwLVNIeTRMMVhGWGFLeTRnZEkwNWZrYi1mcG5wQXp4S0p4ZUx5ZG82eHVHMnFLM2JDeXo3X3pUdmdGMFJ5cmN5cWREdkZyYWNqdzlfdnJLZmxZNmpuMS1WVGc5OHpMVklveFFubzJUSUp1d09XeUVoejBFQ2x1aUdtNllj?oc=5",
+      "published": "2026-12-23T10:58:00Z"
+    },
+    {
+      "id": "d270e0dcb40c2362",
+      "title": "تواجد رونالدو.. النصر في نهائي ثأري أمام أهلي جدة بكأس السوبر السعودي",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "source_url": "https://akhbarelyom.com",
+      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOUDJ4SXVESVoyb19kVllSLXNaTE5ia3JlMTNURVdoN2JxSVAwUXhRd3k0al9XMmtCQmRfc1hlV1BwWmItRUVRY1hNS2gzakNDUFVORUdGTVBibmZWZXFEbDZVRW1OdnkwTy13NjlhcnhpeUNldk9mZUNPRDlYaWx3WHMzMmxpYXNCZHJ5amkyaEtTM0R6cjdyU0dWZF9NQ1F2QzFJZExhZUFaN3VoSWVTdnVCWkJqNExWcUs3NERlaUNpaDU2OXB0SGZmNUtySU9RS21TNnhDWTRsZGM2VW15ZmkzLWgzaDJWeWlGQzFSSFZTd3E5TWcwRGU0U0RfUUowWUFvcEg5ZDI0Y3JfY3VXaXJDcjY1QVJ0ZUxlU1MzVWpsSTg3OEt4QUhnQmFkOXhvZUVlTmp1MFNnTER0SloyLWNBVE5QOU5zMHRvWjFKWXJYMjJwU29kRDJyTm5NRW9BMFZIY0VxaGRzSk1tczBaOQ?oc=5",
+      "published": "2026-12-23T10:55:19Z"
+    },
+    {
+      "id": "9ee32cf8758c216f",
+      "title": "ترينكاو الأغلى.. الأهلي يتفوق على النصر بـ44 مليون يورو قبل نهائي السوبر",
+      "source": "إرم نيوز",
+      "source_url": "https://www.eremnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4dzZzYTBoOG5WRTFXX3dkdk9TcUlSLVk3T2tBNHlXdDB0bDByd2tXVXF1N0p0a1dpaWxJaTNBWXFzUEdoTF81RkVGcWM0UW10?oc=5",
+      "published": "2026-12-23T10:54:52Z"
+    },
+    {
+      "id": "df82713177a53867",
+      "title": "لا رحيل عن النصر.. رونالدو يستهدف إنجازات جديدة ويحلم بنجله",
+      "source": "winwin",
+      "source_url": "https://www.winwin.com",
+      "link": "https://news.google.com/rss/articles/CBMigARBVV95cUxNY2V2bWh3N3hPODJnX1RCeWdWaDFpSWVCX1NMME5LRG9URVBPQkVZT25QWW9Ta3RuWk1EZ0NybHpQdE9rSlgwWWRsVnZvN25GNE8yZFc2S0lXUnlObmlLOExRMmZHUHdvVVVvbk1qTHNTZF94eU85WWFicXhyNjNTX19FalcwYi1hRm9Xdk5udHlyVEt5TkpjR0lad2ZCM3BnVVpOWkdlSmVaTDVOQ1dabHA4VEVLeXJoT3BUZk5fSFBfbjJONlFrV2NERXZVc0VOVkRuQmdIaVBNbUNoQkxtWHBwMUNITzFUZEtfUUQzd3JUdVU4QjhKUkJNSnZuTDE1eGJhMGt5OWR1eU1PQ3hjVE9vR2Fuc3ZKVkpTNkZvbGxFUVRsTWg3TEM4NlpTVjlsOWltbzRZX2NiVG1uSVowSjVxWVhWaDVYS0tiY2FLMXFqTV9wT2tuV3VYSXhhOUUzR29EdE9LdFZacEdlYjN5cGZSM1J4aS0xREV6M1pfcXBXcWhFZGdvWDBvZFZ4UTNmbG43aVBldFR5QXdlX1FjNTlkbE1JZ3pRTE5RWk81YkNVVkZwLTBNU0RsLU5jTlE2R2YyYk94Rm44VlVHTEoyTHY0S1B5ODlPM29vY2pwZ1pSanJMdHljZl9SMTczSFVHbUJRbjNBUzUxVVp6OFFFVg?oc=5",
+      "published": "2026-12-23T10:51:40Z"
+    },
+    {
+      "id": "cbe15318e29a18ae",
+      "title": "نتيجة مباراة الأهلي ضد النصر.. الذكاء الاصطناعي يتوقع الفائز في نهائي السوبر السعودي",
+      "source": "365Scores",
+      "source_url": "https://www.365scores.com",
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQTlNzSDhXYl9ZX1o3ZEIxQkxFNkNqZWFQOE1VeE12M1V1UUFvMVFqUTBtdVFRN0hQeUZjWEtzaU1VdVJ0V0dVdnp0R1JoTVpDUEVUQ2Zqb21ETVVGVFQ3OVhaaTZIa0FUSDZRa1FrbjJ3QXdvWjR0Wl9BU2M4M0ExQ29qbGFKMUlxWlQ2OU1vaGJvOU5Ya214V05WbHVZNy1mczlZUUV5Ti02REJLQ2tOSXhlY1Q0U1pua0ZSOGt5UzRFcnV0ZEVpUVhIcng1WUExbkJYdGoxTnZIaGIwSTdMN0tRNkdleEFzQW5DdTRUQmdzWEs2WEF3ZWpCUFVIdmhkOXhZMjM5d0hQNFlSUXNIZFA3QnJTa2pSWE1YTVlHc2dBMEZOSHpGU1c5bFlMVkxqbHlGbFdlTlZMSEFrY0VJSXRWTVNCdU9xNk1oalR4RlZhdE5veGZiYmhONXRSSnM?oc=5",
+      "published": "2026-12-23T10:49:00Z"
+    },
+    {
+      "id": "b3bf959b6b5336e0",
+      "title": "«أبطال آسيا للسيدات»: النصر يبحث عن فوزه الأول أمام بام خاتون الإيراني",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMiowVBVV95cUxNTWJHS0w4bkc0cHZnR1FKa3dRTzhiLU1ZS21FOWZMYTlzZzdPdHhZbG5nVU1SNmhFRDI1Z0pybkJ4T3FuRW90SzcySWM0N180X1c4SHRjWVQ3RWRkd2xyOE1lNjkxME1zYVJvaWRrQk4tRXRuYTRPQktvV2FxbUtadFJPNzdqaDh4NnhiUUZNSV9CYzhXZm9jUVp4M2VzYzM4SGdSV2pGbVFUdWlERkRiMzIyVmZtbUNBaHlmeE9jX0l1MUF6QldzUmh5czNIX1d6WldrZ3Fwd0libUo4T2p4THpsRHMxQlF4UFFyVWhhTDVoQV9XNmFxdTlKdmhUbUZLMFRuRkF0TWxIcGotWXdHaEF4LUlLOWw3ZUE4LVQ3aW93RWdJbVFpR3JqLTJPME5WRkd1b3N3VjFNWFNNQzlsVHdVY2Z6NHNfTnNZZUxjTUZGaWdMdTJkcXlUdG1yRUxvc1hXOWtwU3YwamlEU3hwazhMUVBPSlR3c3VVSmFVR1o4M2JjZTRrdExjcDRqRUN1ZUZEdkVSeTlVbVU1SEREbEswdDdHRzY0dzIwYXRaRlRFd1VZemNwN0MyYXA4TWlrWTZQS3o5VjJ6Z0ZXejhtYWU3UXo4NFhubi1zN2RNaEFrMElRS0lLWEROUXZ1amdvWW1kdElsbWpxVzJyUGZPNEZiZWFkTVZ0cUVsRVY3OHVNVFZSa1FzRUZiZUsyX3d3VnM1a2ZJbGRHQkJKVUtsZlFqUWZ6ajhrUTN4V0Z4UlktXzlaSWlpcjh1aVlOeDJMcDN2SExZcVQwY3RqQ1dkQXk4UllSRFdUWHNrUTlIT0prSDl4MG1QbjBCSkpkYVQwU0RkNl9TblhKNi1RdXFvdXY0TGdEc2FBSXExUV9nVTRzNXc?oc=5",
+      "published": "2026-12-23T10:40:26Z"
+    },
+    {
+      "id": "d275b776a54e7fcd",
+      "title": "2.7 مليون يورو تقرّب رونالدو «جونيور» من تحقيق حلم تاريخي مع النصر",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxQbUdWUWdQdWdLWFBLdjdsTW40dWo4X1hLNm83VTVzNE5nV0I2Y1g3bUEzeXhGUi1jSXZ2cGJ4OVc0TmtTVVNrUTVzRU1HZlh1LUVlUnZ1dVA2aC1OcDJOSlQwcTJwWW0tMTdIcU9HVjNrTEJyNnRmSnowdE14Q0FVTlZkckdzTGZLdXMwYUNIVjQzVW5qNEJCMHVvYmZDS1ZaQTJVQVJETzBOcVh3MVlJU1NQbWdrSXh5bTlDeEpfYy1Hc09lclNLdXBlaW5ZQnpQSTNpOXJCcTREejZMUUMzNmplTUpEYmJVdHlkaG9nekZkXzF0T0xlZGIwQkF6ZzFHYlEtRXlkNXBJV0xwMlVyLTdON0RqODlFS0V1SktxVHYtYmlrQXRjWndfVTRkb2hBTkFBN2FYMVh2dS1RQmV4S0QtYXR1bUxQaVFRUTJELTU3NkR2MHFqMFFfc3Y3RXBLaEZ5b2V3T09JcF91X2poMk9seEpzbnFVODBxYmU5dDNBZlRta0wtZXV1NVNYb29PMVh2Ymhmb3BrQXgxd0hidjdoeDhrZ05FQ2ltUS1jRFh4eWNjQWFnVW15cm5OSGJtc1ZWZ1BzVFQ1cS1wLXh5VFJJd3E5UThFUDdONnYydGRocVh0YjN6S0REVzhZZ3FzX3F6dEpuSVRWeVl2Vl9rLVQ5X0pDcm9PSXVBNGJ4bXhoN0M5YTNKSzF5MFhyaXpSS19ySXkwazZGOVpMalVjVE0td2xveVU3Sl9yNzJxbmZkTXBHQmJ0dHpoUFhWV1g0N1RaU3Q5aXYxYkF6dTdtSUFyR0ZOUmg0a3VpSTZKNmdLaHp0b0E?oc=5",
+      "published": "2026-12-23T10:40:15Z"
+    },
+    {
+      "id": "fa9ba64c9ed0d82a",
+      "title": "«أبطال آسيا للنخبة»: النصر يكسب الغرافة بثلاثية",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMijARBVV95cUxOSVRHLXhzM0lJMnlpeHRFSzZrOGotc0JQcWNGZzlRd1VWVjRGSFRLRVh1VUhodE52T3hnZmxnOHZjbVVSZXctNzNZREFoOENlcWZGVk93cnJSYnkxSmVsYWZmNmVnLU02aFFDX28zb1lFUlF1ay1CQklaNlV3OVVRQ1M0Z0xxc0paN21lYmM0blRjLU1aVHVjSmZRRFl4dEk0c1ZRcnRESER0UUdteXZ4VEpqNDZaemdFOHgwYlFxendFS3VsWmZjT2VKdlZEVmRaVmI0QUVyTWdTdFZFcktoR3h3WnJyS2k4N0o3TkJWTUVyQy1DSmlMbTM3ZGhvSmNZNFQyWVc0SDRnanYyazhfRkM0YlA2cldXRDEyeVVkdlhBbjUxbEdEcXctOTFNQmFBcDdxR1lKYnpnVHVJRld3M21KTVI2YU00d09SdEJNOWNMX01zVWFrRDVldFJRRFFUeHJmQWxDMzduZWhvalZNNlR6OXNRdUxBbTJVMFI2R1hMeno4MUJESkY3SHVmLWxBenhlaS1iRjB0bThTdHJrVUI3NV9mZHJwSTYzZGlLQzBsQlhEQ2drVnc3OThWaXhCS1AtVHJVcFhub3ViYVR1QnNOa3FZbkxIV2xkMzZMRG5CTjB3ODAxOHJxZHFsNUM2RWFrSUFhV0xKQk5uSDZUNnNSMExKX0ZNb3QyMQ?oc=5",
+      "published": "2026-12-23T10:38:25Z"
+    },
+    {
+      "id": "70012209fa962bf9",
+      "title": "أجانب النصر ضد الأهلي في نهائي كأس السوبر السعودي 2026/2027",
+      "source": "365Scores",
+      "source_url": "https://www.365scores.com",
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOT0dfMTFBS0dBUG5SSFc3dkFhd3BpaXFRUnJ3Q01LbzdIVGdpUzdqcVRlMmxVZXZYNXF5SWJ6WWdCckRJRnlOQVltWXZjN3lLbGhmWG9Dck42c2JWN05wbDZTTXhLMVg3d1NhRGhscFlXd2ZtbzM5ejBaOThrMG9BamVhTktPcXAzbUZHQUVBTTBqWjZwZEhNOF9FX1diYU00R2JmWXhSSnhra1I1YVdKd2ZGWC01dVUyQXNqNWpRd28wNEVLLU9OVDBZMmdiaWw1MGVxUFM4U0VVM280d2tvclpEdUt0WmNRLUlWRzQwWFhKQ0RpZUZNLXg1NU9LZExUNk1xcTNKVVdueGxtUUFVT3lmWnVRcUJvaUhPWXR3RENMNnpmeGRYWTNWME92ejZVZDN1MTh2ZElDaHZWdG56OEs2cE9YU0pPYVhOb3BOaHpjWlRDNU4zbEExSXpZcjRT?oc=5",
+      "published": "2026-12-23T10:36:25Z"
+    },
+    {
+      "id": "a935d46a0cbbf853",
+      "title": "غيابات النصر ضد الأهلي في نهائي كأس السوبر السعودي 2026/2027",
+      "source": "365Scores",
+      "source_url": "https://www.365scores.com",
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNSjJ3WmZQbHhLNDdNSTI1MU9kLTVhb1o5b1RvYjVuWFB2T3dVZE16dHoxTTMxT2V2ejlaMW5zU1p6WWE5TWhDWTRDcDI4S0ljRl9rUGtXX3I4TWJRTGpvam9wRWhta05Qb0tWcWVpV1RSbWVDY05uOXpfaWtwS3d0dENOLVdnUkNlQzVuQklHbkJLV2VzbHZrNUoyZHNmNllEc3lVeFlZNmFfdmFLelJkLXdoaWxxaXFWZlNFY1JFRFowWk9KSGQwQWJoVHdQNzl6SzhHZzhFUE03d0x4VGpMR0VJdF95X0hicmp2dk1nQTl5R3YwNHo1NE5ZSnltaUZVZE1GblliWWVnN2JnVDZqRmdFNXg1WTZVNmlYMXVCTEV0S3RFeEFWQnZnd0lWSlJfMFhjeTlMcnRnMnRla0tDekdpN2dodmt0bHZISmJkX0FJU0pOaVZwTlJ4STR1S3NE?oc=5",
+      "published": "2026-12-23T10:33:47Z"
+    },
+    {
+      "id": "c7dc8afa284bdea1",
+      "title": "بعثة النصر تعود إلى الرياض الأربعاء… ومصير كوستا معلق",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMiywRBVV95cUxQYVdEWXVCSUN1eDYyR0xGMFc0dG12aWQ0Wk1IR29tWC1EMlBDVklLOTQ2OHFuNEt4R3JUVzlUQXpNZ1M4WUY4YTVkbUNFVGxSYWk4YkFkSjRVRWdMV0Y0anRoNE03M1h6MHFGR2tyd2RYdFV5a2hCdkdXZGhKOWthOXBYZ0d2Y2gwYU1VRlBWck5VdzJoVG1nbnNNcmk3V2hHMU1jLWUzUWpIbFh1Mk5tSl9QczdVaXp1SERpSmMzekI3N3pNUzJla2c2T0JsWk9WTThFY0ZxcXVsSVoyQ0pEQTQwUkRyZUVYVTNsRFFZR192WjFrYmpDMWtBQWZHQzNfd1JZZnhMSlF0R0hkYUs3OVlMN0dHN29ManNDRzZxSkgxNzlERGE3X2gwNFh1ZzBPa0t4WXJDZV82a1JMVmc4M09iaXpRakprRGJFX0ZJR1l1ZW1SOGEydlczYTc5d1pLWW1Hb29qd1ZUUTh1V0ZaZFdSX3VpcXE4bV9RSjgycUpsWmpUV3N0anNibkhzZlJxU0dFX3I5X2J5ckh5WjB0SzVXVXJ1c1doRkRQU3U4NVJIa1d1VEZyejNvcGR6ZUpDX0NIYTUzeDRxQWRfM2NVbW03Ni1Pb1BFQlpFX3AyeWhtM1RNQUVOamFUTGIwNXlZNVZNVVZkUHJiZXpFYnZ0Zk5Sc2FCanBrcThpZDB6UlJaeTBnNC1GUGZ1Rnl1bHdwQVctWUdXeVVyZ1BMeGtKMWVVLU5pU0lQakhOdkh1NnA0bDN0UUdrYnM1RQ?oc=5",
+      "published": "2026-12-23T10:28:41Z"
+    },
+    {
+      "id": "3f88a05b1bf0fdc9",
+      "title": "7 أرقام تشعل نهائي السوبر السعودي بين النصر والأهلي",
+      "source": "إرم نيوز",
+      "source_url": "https://www.eremnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mZllfYmVobjlMdUk2d1ludDJFY1ZtamRYcjVMOEhCckYxcmUyTld0UzJ0UGNpc0pFTkhnNGwzYU9XUlRWYndpbGhpbE8wOWFF?oc=5",
+      "published": "2026-12-23T10:16:44Z"
+    },
+    {
+      "id": "d264cfea26cfbdce",
+      "title": "يصلي ويستمع للقرآن.. إعلامى سعودى يكشف جوانب خفية من حياة رونالدو (فيديو)",
+      "source": "اليوم السابع",
+      "source_url": "https://www.youm7.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNMlQxQ0RJejdJX1c2V0Fxb0pUZmhHTHV2dUVoel8wcGtjSjdJZkRib21yUTZrRnE0TWN3S1ltUlE5UkZmMDVvZW1EdFNZYVhnY0RZRWhZTnhjbWFBSF9EQ3l6bGZSVkp1T19sOUNnZjBkQ1NJQkNtQnFLUFAwSllwODlYV0t4TUpKRnhPVjFhcW1GLVFzS1FfdVpxWmI0UGRpOFV2RjNPcS1OZjNZYVVYXzMwOFNycDUwaDVYYzRjY28zTG1CODVyZ0hpSWpNTDBTSHdJRHZfOHFnZEE5RHBHcVpMWjNEZElwUkpPT3MyUlUtNTRHX09nOEplT2xlNVJkTHdaQng0Nm1rbGVNY1Y5TFlEV3A5R2x3SkROdEJqeWFmOFVlSnJUcERaVmg3Q3N4OHVmZlU3Qkdyclg4TU1HT0J5eEhiaF9rRy1TRjFremIxYWREODlSOWJGamFfTFZDRHlDU3RLT1JnMWREVHRONDhKX2lJMU5vU19iWkZYOVFiS3g0VUMzUTJuc3dCMjg5dVdQdXdHaFBnczFza01xWlNxZjJQQnlGdTB2aS1lckVJWEN6dEVuTWwwR0gxWnVjUmJFbS1Zd0VWeDNTMTJzLUs3NGFNSDDSAdIDQVVfeXFMTTFZeVB0OUtSTTN3c210elNyMFZHa3Z3NlBHTGdqV0xUa1NRdERkaEJLLVFtVVZKa0U3bm1jMVloTWRHMFg0SVBSdnJqcTk3X1JLV3B1a1NkaDY1YTBHanRfSmhhLV9RVkFsNmd4U1Y3MzB6cEU0UC00NkNOUkRjWmxvX3IyRUdMVkUzZ3lTcFRxZ28yRm13bVBNM3R6YXhyUVdDM2I1cDhLdTRDTWxEQlJvZGNxRldkbnpaYU41Q2ZvVGZvUGJpckFLMDJjYzFUZWY0V1BYNTdnMVRBbV8tR0hBdExQazNjdUpVSkdWcVZPOHNPTGY2RHFKRjBJV2RsNHhYUTZuWmtacThJRmNEZklOQmtyZVNtNEMxOGN0cWlHaHJQTV81SlBUNzk4TDhpRXF3UHRHV2puT2k4LWpKdmd5UG4xUlotVEdJRHVfd0w0ZnpZTThjRnN6dm11dWlzVnl1OGRTa0FoWExsNzVOV1MyeHVFWm9PWFZtdkVlZzMtWG15My1vc3RRNTJ2VXNnVFYxQUpXNVB3Y0UxTEtodzl0QnhZeGx4VUFsVTd3ZVhud3hFQ1lLcnhNb0ItSnVNX2pEUUlMWGhidHJvMUx0Rks3dw?oc=5",
+      "published": "2026-12-23T10:10:00Z"
+    },
+    {
+      "id": "cd58a2d3b8605bcf",
+      "title": "محادثات بين مارتينيز مدرب البرتغال والنصر لخلافة خيسوس",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxQbl9XQUJLWC1lVUdlMGlPSGp4OHZQYlFkTW1Bbnh1eG43RDI0eXd0am03TThteUJTMlUwejJ3aDhuR0FOOXc4dzVNTWRQTlhLd21OVzJSXzRNM3dIMFgxR2ZMWmVCQkpuYnV0d3M2VXRvQVRlSk40aXZ1M1B2MTBsb21EYWRiQUE0bHRQRm1kZksySWp0X25LY09RZHJDak1tZ085bE1Rc1dtQm9mVVIzdHBLRG5FYW1vcTR1Mjk5RGhXcE5FWDRzQTlFNG5aM2hCeEtrNEFjRWFaUHBCR0tPelZveXIxVDJ1SlEtbFA0ZTdYakk3Y2x0QUFxbnZCQkt4YWFNNVhBM2szVEw2UzdneFpGLTg5U3JaV0V5Q3hIandoUW5qSHVqR0hYejBfd2FLZDZJZ2paR0c5Q2RLVGM0TGFOa3hmZzB0RExzWVh5WmNjT0NRTUhhX1JTRVRFX1NKUWFxRXRmLTlLUVdpTmZUa05zbWRWMGRBMktiUWZ5MU9LNllfWUg4dUxXYWVmelFUek5wenJqemtZek9tejRDMFJsSTg2bG54UG9VV2kwbHV4aEFlOXNncFRZQ25oLTlKRXgzVHJ6bENuY1RoR2o5N3d5RjlzaElHOVRXa1R0bmtIQTJSVnF5M0pkWnFqQkZCS3FMb0hzcUl1WVFMYnR5Yjd4QkxYa3RDbTFfallCcjFzekdkZXJDSE9YcEJ5czBPMFg1YlhIQm5kU3p2em5JUkkwVG92VWNPMWg2SmZWcGRlZkZyenU5cmhTZGRLQno4OHlKeXpn?oc=5",
+      "published": "2026-12-23T10:08:17Z"
+    },
+    {
+      "id": "6b6193586595728a",
+      "title": "مصادر لـ«الشرق الأوسط»: النصر يدفع بمستندات لـ«فك القيود المالية»",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxQUU9vQy0yc29rWVotdlI3MjVkNnNweXNGRkR3ZFlJWXk4Qmw2VWZ4YkwxbVk0R3ZsZFc4NW1DOVdFbFY3MG9TSUhJcmx0ckZVY29rb3BjQVoyTHBmX2JvSlpOOTZHbDF6RC0xU2JhWWxVOVRhbjVGcVBnaHdXMC1iU0ZLUDBfNHdfUW5uUXZLMGNaczBpSE4xUkRfMl9GRDhGVjFydVF4MHZ4UGJEdHdyNWJIZklmdkNiRm5yd1diRkNDd0t2TF9qSGNrQWp6eWZfcFlBWUZMUEpQZFcxTVE0REFmTzNhUHZBOXdQWEhxTkhFZVdHbVpESW9TMGc0a0gyX25UOENFdGh2c1AwT0hhaVBoMTZ5cmxtc2JEVS1GbGgwZl9qQ3hvV1p1RWRvYVZ5XzYxWTdvV05VSHpoUlg0Z2tSeFNmMjEyTUtUVExzb0VzdWF0SUZ1aVBfcmJScFNjR3V6VDJqd3p6WnUxWGFvYUo0ZUxTM2UxaUhTMDYtZTBaVDRlRTZkX0FtWlhGbUtBb0F5N3ZKOG81SDIxZUMwMENiY3ZfUFlVUzgzajhJcHRpUm5uaXUwLXRjN3A5LXFBV09ZNG9RRTdlcXJlSWpsc2E0OXBBZEJ3Nk1udENtQ1Mwekx5T3lBVVNBN3BpVG4wVFpYVFRrNDlMczZ1V0RjZS1aZmVEUzIxdC1fMkFLVmtZcmQ5RGpTbWNuZHBEeUVic29SZFZPS09zRnF4aVQxd0lWTmZTajBuV0lmU2d5X0NnX1lzTTI0czczcl8tckpzNWhNUUVadUwwOXpRb1ZwWnJzMDJJRnF0aEVsRGxBNnFhUkZEM3pud09FVGtFQ2M?oc=5",
+      "published": "2026-12-23T10:01:47Z"
+    },
+    {
+      "id": "81759148eefd5f69",
+      "title": "النصر ينفرد بـ «الوصل» في توقيت غير مرغوب «خليجيا»",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQMmd0aEFoYnFFS01meVZzWXMxV2RERDl6ZU9Sc0xMVXA0MkRpRWFsYzdYSjFaaFRjdTBSZTJSQ29RRkQ5dXhnSTJ1ZXJqdVU1X2xUaV9yYXJlMlpuVkJDcWVSUnBqakMyWWFPamhqSUtNV0pzN0JyNmUxOXR5OFluRWFsOXBQbFZISTBxYnlpM3M0cmtoV3NFTGxnVGFUSmNNa3ZwVHNNUlJpOG9YLWFtQl9kdko5WXFMNWpOY282UTlWako0SkdoOW82RmdOUnJ1LS03Y2hLelhqSDNoV0ZheU42aWxJTkYwSU56RFZGOW5WX2l0U2VYQ1c0MlhSYlg4THpuQ240cmVXWWNQcWZ0QWlOUE05RmdTdl9CSDNtTHdKZ1VqaDNuQWZBbzY4ZVlHSmtkd296UzlXdnE4d0Q3LU9HbEdFMnZqQnZzY1lLdHh2M2pBVzI4YUJON1JlRUtTcVRrVm10M2piYlJfTmh3Vm5YSVIwRU9TWk5qeEtrWUg0RjVjSkRwWmc5RWNsWWVEWURocG90LTZmWFNqakxfT0g3WHRyS0FYMm85emNUalJDbGo2aTA4?oc=5",
+      "published": "2026-12-23T10:00:17Z"
+    },
+    {
+      "id": "76b905aeaa81fd01",
+      "title": "«الفيحاء» يواجه «النصر» بغياب 3 من مدافعيه",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxOdzdRSDRjUUdoMHF4N0VHWlUteklCWnM4a0FlY25uc3NnLUNFWENQQThFVTYzdlAwX2twYVd2bWpJT3NEeDF1X1NCa3czREdsdUkwaWpiRHpzT1c2ZU9YUkZya0EzZnNaM3VnbmU4VUU0bURxUi14REY0QUpIRjE1MTlsa1JKR3FwdVpmT1RlSXBIaDg1aG1jT0IyZlhiOUFPSmNPY29yVVl0eGFTTXR1SzdJZ1hBWklybVVEbl85QUwtbzhpOW5UOXVudVo1THJUM3YxXzR1OG1WNmhxYkREbEduU1ZMQkk4V2pMZG1mTmYtbFdfc1o2aWxfX1pQV01jbmZySXlzUThOMHlXTG90N0hvc216S3l0TnBzLVp5ckZMSk1HMGxJbUVPd0JNYTRwZHFZeDloUVVaZHo5YXpFUWxULWhQVmZwck9fd0N0ay1ESXFmYU9qX2ZPOVpyLWhscWV0NDZwS0YyZml4NTRJSHdRZzcwMFdvaVBzazFFX0t1STRtX1lxTFdXNVhaX3AxcWdDZlVJZm9yak8yUFZPWjBBN090Uy1XR2xZdE5RN2RWRlNFRFhCMWU5N25PQWNjUHFZT2ZPTkFpRTFKaFd3cXpEM18zZw?oc=5",
+      "published": "2026-12-23T09:57:44Z"
+    },
+    {
+      "id": "728b807df4f03e03",
+      "title": "النصر .. يسبح",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1NQT1htSjNNX18wZ1psNUxjTU9hTl8yT1hicFQ0akdkMFhudll2N3g4dDNROVFVZnpmVGJBTktTWG83bUhsRzNBNjktUTFSWjQ0SURpckRZYVdUdExsODhOcVhmQnozV3dtNUdFRkt1dlRicnRfVFEtNVVBZUZBVkJXUGRYSXVRNnhvTlVFeDVkMFlZU29lVXBoQmJzZlZlVkk5NGVLYlcxTW0zcHhGV2VFTFlubnZVb3E3ZjduaER6djdfSHhR?oc=5",
+      "published": "2026-12-23T09:56:18Z"
+    },
+    {
+      "id": "8fac8962aaf84a48",
+      "title": "3 أيام تجهز ليوناردو لـ «النصر»",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORXRQLUJlbS1vbFJwWmRDcEdGVGd1dWRJQVh5TDJ5b1BLSnp3SVBWZlltdUhNb0RJWEQ3OS00bFFOMGVkMERVbjd2OFByVVVrbDg2ai1pVUtPM05iaElOZWY3dzBQQlRhblF0aHhTNW9sRDV0am52WXpueTlkSkZnUDgwMTBhaENaV3BtQWlCR0w4R3VDQlNFbzcwWHVxbkk3aXFRLXRJOFR1NmVaWGdJTndhaVlwQmZwUDJyUUhiYjZ5WDhPWGVzdTl3ODlnWkR1RkJCQWhXTS1mUmpra0ZTRHltRjh5RUZ1VFg2b056V1k1WTd3blppUWVlQjRIczNyWjByOGhuMkNPRFA1TDVGYkZXcm5YUmdfWW9IV0cxWjBNM0lmZlNMUGJadUlvcHpONk9yYjVGa29tZE0yTlE?oc=5",
+      "published": "2026-12-23T09:55:14Z"
+    },
+    {
+      "id": "8b556f731bfc65c5",
+      "title": "نخبة آسيا: النصر صابته «عين»",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOTmFtS3o4dVFoWG16MkFSOEV1bnVwblUtanFaaTB1U3pSdDB4MjNpTjFQODZPV0RQcFh1US13dTYxNG9FTzNEMUN5bXBqUnB0emtsdnpVZ1hLb1VvWVYyX1Z4eGphVW1hWkYxb3dVZkJybGdBU2UtLTAtTm1BdUw0aGt0ZWtxa3Z4a2JvbW9HbDcyaEN5MU5WT2Y2RlBFRzAyV2E1cnB6QVljdUlRV3o3QkVobDB4Y0NVOGExb211bmpmNnVfVmZ5NGVja01aakdtdzNCYTdMZWo0Q2M4MHhvZWttTEVGd1lLVEZzaXZtYy1LOTZnWHdvWFB0dXJsLS14OXdPTGI5VGpDUUFhUDFSTnU2azAwOEFoY0J5N1FXT1B6Y3dzQ1dLclJWb0Y5Z1d3RkhIU3YwVllycG01NjRfSDNjSy1JMzlJSGttc2JxdGxBVVhCRUdIWUlkc2FqNkZBODg2amRNdmhOdHVtcF9jWmhfcUU5ZW5Pci1MWXE4WGgzUQ?oc=5",
+      "published": "2026-12-23T09:53:57Z"
+    },
+    {
+      "id": "515aae62f4480158",
+      "title": "قائمة انتظار مليونية على تذاكر النصر وضمك وقفزة 400% في الأسعار",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxOWktvVUlwcmYzLXRYM2Vtb3NkUzJtTV85QnBNOUNNN0pTOWJzYWFnV20wbFhkTkQyTTBWWDRvSFA3NW16Y3J4cTItUWo5X0RmZjRyel9MVWdGeHRwczZaVUEtRVJXMVdVSmpGaWk0Tk5WNjdzUFdjLUlnMDExZEN3VFBBaUdwdVpqcjE0LUNjUk5aM1N6MTBnVHYzODlyZlFLMG5qOGs1NUtVTGJYMG85MUVTWE14cEIyT2NyNTFuVXlRWUVSeno0Y3NDcWtSQkl2bVB4SkxBTThEVThGZzU3VElrT0ZOU090WERXNEluNENsUXg2Z0RRWkxJWURUVnFzZktOTHhFRzZHUGJFWlpsYmJLa05sVVY1RUg5TTF6S3BxbDZ2WC1mTHhPemlHRHB5dFUxY1FRQ19tSXFzYTFSNXNONVVBbThZQ3B4d1hlX2tTNjdtNXFOVFlRVkdYRnZ0aWpBVEZKcWdCLXROUlBmbzcwWURVRVltTDBsX2ZKNkdHSm9EdWplSjJSWVNTaUpMTmhMbkhucmhaQUZCVnM2T0VxeW1RaEJaMjAwVXBPd0w3LVgtTlh6X1JtWjBnRFUxaHlHTWoySHBmdS1VTFR5WnZJaXIxWUVIVVBQZjJhOUl6R21nNU9RdDVmMUhCcXFkNFFMQjJxSE5GVHpFQWlQOWlKVVZSSWh6Z0JzVEpaLTBXTndyMlZ3?oc=5",
+      "published": "2026-12-23T09:51:56Z"
+    },
+    {
+      "id": "48ea80f7908895cc",
+      "title": "النصر يرفض الاحتجاج ضد إيلتون.. وميرزا يؤكد: ننتظر شكواه",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQTEFDWkgyYV9ZMVpOM0xULTAyOUFVODAtSTNnWV9SQWhnM1lLNlVuQ09LcWNEeEhWem1TdjRLcnBfZUJhZDIzRUhmdU9mN3JPZURsWmdBN3BDWnczTi14S3lQaVBPeDBhMUVhRXloWEVYb1UwSTRFX2FMT1Y1bFVjNzBjaVpsWWhBWVZ4QXBXUk1ydDR1QWpnamh0RFN4SVA2NDY1TWpxYm9vVDE4d2dFNUlEbXkzbXE4bDRQYWQycURFbzktZlV2RUlmVkF2bUpjWHF6TXZfMEhXUmNnX3ZBcTQ4NmZpOFdfYjkwLXNFX0lkVmNIR2twajc3WWpCYm93aFhhMUFpRzN1VTc1X0ZobXRhRDAyUFVDTDVzTmRUdWdWZVB4cEQxd2x0SEZmTXhpVEduWW1URzllR1BxMHJPS0ZYUFctamVVak9IeGdjM1hyT3gzaHpWRXozdkJxdUU0TWkzSzdhU1hzeFgwSHJNdzUxNENCcUxwN3JhOGdXWkdiNk5UM0ExeGFTQVpjSGZYU1pMZlZHUDRkMXBLUFBqSXJoeHBsX2c2U1Z4M1JQalh6d1NxLVBNeXp5QmJBNXdHdjBkOFR1NVZqSmRyNzNVbU14eVBYTFQxUDlPMFV4T0VnNEp4Q2psYmtWZzZXQ28?oc=5",
+      "published": "2026-12-23T09:51:13Z"
+    },
+    {
+      "id": "6d42bf6a2bbf150e",
+      "title": "الأهلي والنصر في نهائي ناري لحسم لقب السوبر السعودي",
+      "source": "الهيئة الوطنية للإعلام",
+      "source_url": "https://www.maspero.eg",
+      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPVjl5cTM4N2N1TndvSTk4b3Z0MVpZUVhEWlFoem9WZFQ5Q2Nnb1pCeThrLXVZaG9jc0NXcGt5bUJ2dlpqczhpdlZ4ZWZwNVp1b21iQW9ZekZvUC1yM2dSZ1pJQmpIdXZJb0VuUXZQekNaeXkya2x0ZUxHV2c1d0ZiLUgtUTh2NzJkWnFsdml0YTIwc3ExWk56SzAycjhXXzNlV25PVVRlNjB1QVNhQmdiRldLVEYxakhSZTJhb0E4UUNoTFc2cDlqcXpMVUVtcG10VEc0dGF0c0VKMnlfMkNyRmVKd0tneWNIcFNHaXdRN0FCbWtSekRXWUhUSDloVGdjdk1VM1pYbjhUbEpkWXg2b3JBNk0zRXBxMGRUT0Q1N00wSVFLa3lSTGNpS2xNY3ZpYkl3MGR2NGhRd2RmbTYwNVdTdk00b24ybHhEYXJ2RExBT19qNVNFcURUZ1JPenlOTDJ1QkIwcTFfSXVEZWk5MF80bzByY2RGdlBiZkRlYTh5eEVTbE1mQ1hYVlkzVTctdHdjcnpFQ1l5VDNwNkVEVTlDQ3g3UEpuUk85VWtBbERMc0t4VExUd2tnS3lRelk?oc=5",
+      "published": "2026-12-23T09:48:00Z"
+    },
+    {
+      "id": "21455720882c4977",
+      "title": "الأخضر يوقف مفاوضات النصر مع القحطاني",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPMFplZjhPc0dpb0tvc2pjNnJKdWtxMGthUWdacVZLMzU2dTFMTnFLNVVXZGN2M1hVNm9zQlVvUVhQZ2lXaFBpakw4UDkzRmRsSTRWTWRYeGRtbjZpVlVqYUFqSUpOM1R1R0tfbVVBRjJhVGtGNlY4OGh2U3NZa3FYZlJVdTNxYjQ0eW8tT1o2dGFCY0dldkhKV2p2WGRRbi05MGRLVWxuQ0JpQ3VDWXR2cDhKMWFTMGZMUFVYckIzOVdvdG1BeDVYNEY1VlNzR216dWhWMXZ6NEdqRllSZWNzWDNNOWEzNlZmaTNrcnNSa0lyc2I0Nmtka0lHajAtcDZpTEFJQmtvb1I3RkNlaVJkc1VZNFU5LWdUX3k0ay1Oa3VRNVNLamxqSGxidUJ4QnplY19qR1BaZmJGVWR6aFF1cW9xOG9tYVJRSjNnZElMcmNOclhoeEpVaFdlNmwzclphV0FSQUVfdU1DdG43dERKU3Y1eDZQa1J5LWRLSVc5VVZEb00?oc=5",
+      "published": "2026-12-23T09:47:49Z"
+    },
+    {
+      "id": "1b7a298221b8690a",
+      "title": "بعد رباعية النصر... لاعبو الفيحاء يتسابقون لالتقاط الصور مع رونالدو",
+      "source": "الشرق الأوسط",
+      "source_url": "http://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMihAZBVV95cUxQRGVuSy00VVQtNk9zSUFMUldxWXNoRHNLYktjanc0QkVmZ1ZqV0VYbS11QmtfYnd1endmNDRTZHFOaGM4Q3V6THNzWXhyOXJfNHpwdnZscmFwZXR6bmJmaHZWZkRjR3BuTW9EU21JRl9mbXRWV01wSXk3a2FFOV9yOGVKSk9pZF9VX0pJQnZXNHF0UjdDelRYMTFEUkhrbkV5ZlV3WmYzS3VDOWhvb0JNQWwtQmJLcWZ1SVNPWFBLVUhMZ3BHd0dyMFdwUzJvcW5wRUl4cDlFTGdsRWFHWXFhOFhoX291Vm9UU19OOURXcjlDd1l3el9QTDdpcV82MV83c2tLMDBOemNKa3RqbFZmamZQalZ3UjJ1cmI4VlJ1ZU1DR0lYbm00Qm1ZUWctT21obEFEdlg5MENQb042TzV4ZTlnR2txR1BqNTFMOG0zb0JNZHhWMTNyT0VXRXBLNzZJZDY0OW9jQjk3eVVBSzVnNUN5VzFxT3JoTUQ4UnAzekIyM1hfOUpjY1NPWGsyWThZTTRqRkJ1TC12Q1dCYWJpbEZWbEFRMmJjU2x0QUpkaWtqWE5ObXU2emR6YWNPOTNOdTZCZTlhWjR4a242QTZBS0hwekFCRkJHM2lkbnJpWG13MFNTQlU0cm9qN0hYM05uSUJ3Ym1XRERvQlg4NWZBa3NzNGJEVUpTcml5bDVqQXZ1M3hDTG5sLVZUZ3FRMGpwN1FkZ002UGpkQkxyNnVlYVJVaVlZRVdiaHZvSDcxUG9kcFhkdHdIelZPUXl0cXVDQTBOZE9tY3RUczg1S1lJd1F0dlVzTlp0ODQ4OVFFQVk0cXYtdzVLYndBRnBiOC01VXFLVDM2VXVteS1UYlpQRERfM21tWEhpUGE4NzQ2ZmJ1MUJhNTc3RFRpSmJITW92ZGlnRkVTbk5JRWt6cHNNRmlfbmZCZE9pN1lqaUhaVmdMQ2kxd19Od05UREJTT0VyaHpZV0FaaHFUbzJ3d1VUWXhYaDhaSFZrSW5qVnRMa1RSekQ4?oc=5",
+      "published": "2026-12-23T09:44:45Z"
+    },
+    {
+      "id": "c0a9eb23cfcbc914",
+      "title": "كأس «السوبر السعودي»... الأهلي للدفاع عن لقبه والنصر لرد الاعتبار",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxPdzZkNGZrQzRIZ2MtZG53RVAyYzVSRGVCVC1fTGZPQVFleW1kVzdJYW56WW9kVmVWWWhHVTl0U3ZaZEdHZm9ObWlEaEdoRGJRUnpJQUpIUGNlUl93bGloOFNXMy05cmVVVG5DaVc5VTdBalpGYlJVRTlaWFVhSXdEOUdUVXgxZmtkTlN4Z1FZMk5CVktEMHpLQkhHdm5iakk1RkROel9ZREpJUjRIcUE0VlRMVHhQM1VpbUtncVF5NFVFRm42X29oemJUTENGeHpXS1UyMGU0TWlDcXpNb2p2V3JDX2NneXViNFRBU3pQTHM5RXFOMzBiMTVKT3JOTG4yZTJiWnQwLU1tZjFyVUQ0VmpSWGFKaFFhMEMzdlpzMTBVNzk1Nm15OGxjVG1SRU5ma3lpZ2VReVhkVEw5eUdZTVNJUk1NVXdONnQ0RlVfSU52UnZnRlJUc0t5VDk5NWROSUpiMDhKdi1pcUkwZG9fNmYyQ2pSbi1YUDFHemE0Q3BVeDlia1lwTHJwODNXSzRIaFY3NEs0XzI1eXJUdUFQTExKTXZtYXRtWFNrZmxRM0o4RFNUbGVTVUVwbWh6QmdaNldVaEVldVl1VENoTU12U3dlMjU4M1BSUjBKcUw1VnZpcDY5anpVengxSjEtdHllZU1SZVpJQ2MzYWJfWkNXOWVoWFR4SEhaRVBZM0w5RktvVEFBUFJmNjdKMG9qSEV2U2tBYWRvNTVueVlrQ041MVk0ZF9ObkZRX3pVOGdPTDVMblpQRGlDLVA5SXpqY0hsblR4MXRSdUVtLUtkczJQSXphakJQSzIyMF9xT1lqMDdGMlJ4SzM5YQ?oc=5",
+      "published": "2026-12-23T09:44:37Z"
+    },
+    {
+      "id": "c5bbbb09111cacc8",
+      "title": "النصر يكتب التاريخ بـ100 مباراة تهديفية متتالية… ورونالدو يحتفل بالإنجاز",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMihwVBVV95cUxOX1dlMl9STnBSeU81UnB3T19JaVV2Z2lmcGxKcTFaM2ZnVjZRaWxYTUZ4eFFhQTVSX0RiYlFmSnI2MTF2c3R0a2kyMkM0MXoyNzdfbHZZQzc3TEwtSDYyalVSd01RSUZZVWhfbk5UMFA4TGVkX2FqUVFfbmh1TUlSMnlBQUYwb0lid1JteDJNTmNCUEdpUHZ3elQ5RjhoY0s5R190QWZsZzdGRGVib1NYOWtaX2RGbEt2Q3dMSnBpMHp2MjVyYS1yTVB3MnA2NWpwWktkdHFFTXdUZmh1eWNCeXo3OHdGN01RbFpkTG1kRHFBM2w4QkdNLU9MUmVFMzJYSk5kTWt4TVVfU1lnVXVmUExLLU9yaVJ5Y2NQYWhSamlzZWdSQWdTeEdWOFYzN09hUGppeW9wcmJHb3pQME1kMHAtaS14LUpoSFZtNnRpSmNCci14djY3dXZsQ0d3RUhlbjhZakZtRUE2eXFEdXNtTUtTVlVjdnJSSXdvN0xMMVFoclZiMVhpU2d1OC1DTWtZNmwyRkFXb2I0ZnhqOXFEUkJTalBRODRyTGFEVzJNUGZ0OUhBQmNlV3ZoQUY0WE0yelBBZmxyN2dWQ3VKVnh2OHRVOFhmUHVqTm03LVRyUXdHVG9pa2dlS2NoSENmMzVEV0w0SHRER0VfbUprRC1mNVRSZEYtQmdhMkxMRXJEWmZPV0JMLVNncXBobWFYXzNUZG5OOVlzdDVWWGk2Y05leWtFQzlXOTlxN216dUNKZ3ZEa0p4LV9kdTFoVHpkWi1fZ0NBYTFWRFVzM05PTG5TZGItbElHenpCeXpOcW0zMTNHUHZ0YmRlSEdjNW0yUHlJczBYcFNERQ?oc=5",
+      "published": "2026-12-23T09:44:04Z"
+    },
+    {
+      "id": "2caa74914a624385",
+      "title": "قائد النصر يعود إلى التدريبات استعداداً لمواجهة الفتح",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOZF9QT29aVEE0TjA0VTZtYllVRGVBSVBPSm9rOFFxdXFiYnJnbEs2dERCTGJZN2c5dHc0VUY5cW9kdnZIWnRhSlZoWkJRaV9PUWpBbDdzQkJXMDZQNC14dzMzNWgyQnk4V05rS3ViTEp6bXhkcVRnb0s4Yk11NWN1YW9Kb0tiVlhTUy1WNFhMbDBXU3R1aDVNVkNXUVVFNWlqUzF1ZGJVOXJtd2ZzdExteEJmYUMwWXQ4WHZRZTZGa1pacXY0TG1IcFBqb0NCWjRxVVgzSUlYcFdYeURPeHhlSlJ5Mm1RU0JBUU5YS3hPZ1lITk12QXMwVExkN1ctbVA4a0VjM0FJbnNMck5ZR1U2WVdHRnV0UFdlTnpiTFByWXZYdWZpNkg0b2NGWEN5eFZTcG1lZlBZRWE3Y2dCS280c2kzTEswS05CaUxvZkFxMjE1UmVFNjhNNGRhMmlNY0JLUWNuaGtZSV8xSDJQVE13bmxxOEh0X1pNVTZtcEJmaEVGZDcxakRocVZYOGtBSjJFSUhSSm5tMUEzd0hVVnlzTFQ4a29NZEhEeU5CT3RFZ3lsZmxxTWRieHptM2lkMmtpR1R5c1BjanlEcXFxX0xDVjZGYjNxNVY3Z3BkWW53M1ZzN2xvNHd6OEhEOFZBc2xPZ2xqNjk2RmtzQXlOQVhjelNjRk9ZZ2tSNDFWRHgyNG5Kd3NnT0RPWUxFazVDUmhyanFtUzFZT195Q3JzcTQ2N1JlV1g2cmN0VUs1SWlOalU3YXpSbGRnYVlTVEdWZw?oc=5",
+      "published": "2026-12-23T09:43:55Z"
+    },
+    {
+      "id": "c7afac2d7c67179a",
+      "title": "القنوات الناقلة لمباراة النصر ضد الأهلي اليوم في نهائي السوبر السعودي مع الموعد",
+      "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
+      "source_url": "https://www.almashhad.com",
+      "link": "https://news.google.com/rss/articles/CBMipwVBVV95cUxOVU1aU0xadmN4Sms3RWpnalFwY2xyejh4aDZaSXhsVTR3aXgwVWV5UDRkbU9HN2NzM2VrcXZrNnAtQy1yODRzNXRHUF93Q3l2T1hURE9Uel8xejFlUVZxZDNjQjlYMEJzc1FYc2twekRHSXhCZk0zVFZ6dE93eVVkMWw1Mm5YSnJ3Tm9kUHRUQmRyNE9RN09PMUs3WEhxek5GM0MyWVIteHFNLTNJNG5XT1JrZWhIMkg2NzJfNkdod3c1bzBYcWJ0NjN0eS0wZlh0N1pwV1RCZkQwdnNQSlQ0d3lrdzdhZDRIeGdwN2JuTmdpTExzbW1oUUhUdllvYmE4ZnpWSXdNSXJ1bmVJVV90ajdYOVRPTWhyMzB0ZlV0RldTLWd1WUk1TmNJa3pnT0xVR0ljNkFXUlFmOTNyVUxqcl85Rk85QWljYkE3VjFYb01VdGZGV0ZDTktvR3pLNGZfNlhvcmZzWDFPb3ZQLUVfRTl3cnFBdk9HYmJqc2tzOXVXMGJhcVFMVmZFMERpckpXQm9nQkt4UzRrTloyenhpa0ttVmtWclZlcjRuSVR0QVBrNEsxTFJUSzhDdGhJeF9BQTQySlJJWXdfLWtsTVhrdWtGWGlBWkZPTWJIM3VLNWhNVVcwYTlxTVdWS25iRGlUazFUdEM3WWdHdFpCa01FOHl3MEx1b0xGOUtrbkVsVXgzaTVLOFhKSlFXRkdobGIwZXIxOEdmX0RPVXV6ZTUxaE0za1dOWGZWeEptYUM5YndHdmpMNGl1ZVpPT3RwRkhucjlqdDNpak5nQVI4elhLYlFIQnVvaU5uMTFobngxSmpxRGtTeWNJcmRmbW9nQ2tXU2hUN3BqSmpyN1RrNVY0cGcyWWlDTWxzUmNmeHd5TnZSRVZlWl9J0gGsBUFVX3lxTE16RXdGYVpzTWdoakp2Wi1HbnNoRDBVSXZIaTFzeHJkd0lma2NGY1UwSG1HUmdBcnFOUWptdVFteHJFTW0xVDhyOWpoeTR4NFJBdlZLbHRWMUczY3hxdHN3MldkSk5sUjF0UC1PU1owbDQ3cHE2ZFdEQ1FwSHE2dURMQ2prbDdKVVhVUHNGalpDUzZrUy1HUm9aMkh6V3VNTkFNY1dxeWtJMHZ6Wm5wcFgtT25GWGhiUkR3WVNSNGVhUXBsS25LaW9FUDZJbE1iWVdILXlpZHJ4eGkxQlJjUXJvSzdDV0ZPYTZ1dTRhNVdhQzFhSmo4azgtWUwtTjUtdjAzbW52cEdRYnJqWEpMVEE5MzA2bmRvU000RXlSVVI4TVo3YmphWU96SjFMeW1CRF9pQ3g4aVc3ckNvVExrZ2MzYU94NUlBalhXNjlYd3AtWXh5a3lOUGd2ZC1yRzZlVlVFWVduVFRoUGJINjdzQk5YMTg3d052ZHMtLWJSR3FDN3R3YnFLNDV6aWp2NzF3M3M4eVdXZ04xWk92MnpXd0M3XzI5SDZIZm9iNUg4LTlfSFZ3dVBVZXRoOWQ2M0s0a0tSbEZ2SDdBdHdIUWRVdW1YUTQ4WkZVRU5JY2JOY2k1WFE5WHlTNVFGbVdTMjVnOGdsc2Q1eXZLcGpzMkxsZ1NIMUtPMTJUR3d3Y1NydFp2WTZJTW5QWUYxV3Q1YXhiOFdydWcxNzM3T19HYUo3cHo4WWVfemlZNkxoWTdla2NBeUswX0pvTDVxRzRaMmNuRDNvbTRGYndhaEp1bEp6RjVrZVFDVjV0dEE3UG1Sb0JtU0FoWUZuWUJXVU5GTGdZX1FsaHJ6c1FaR3FyMzBhNFA2TGxOcXktUTZUSDdJdGVQTWlwVjJfNVRxY2xpOA?oc=5",
+      "published": "2026-12-23T09:39:53Z"
+    },
+    {
+      "id": "6170a65148f069d4",
+      "title": "ارتفاع القيمة السوقية لنادي النصر السعودي إلى 140 مليون يورو بعد ضم فيليكس",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxPRUxHdXp1aTBlWXZ6NEVHYXdiOXB4TVJHMVJyZTZvS2xBTENva2EyUjgxeU1sNmk4SE00V3I2cTBheU1peHNEeTFJNW1FQW9tZEJxVzJJOW5VcFg5YkJoenktX0h4XzNQdnJyT0NkRUxwREl4Qi1UbXJPTFJOTFVCRjN5ZUtWdTVNSFdFYXR5UUFmMTRHMmZKMHdSRG1Fbl93T040LUtxZG91ak0zRlNxaEJWbkQxb1lJRmdSU0ZJV3N5SjdNN1A2bWIyYmNTaXpyeThBNjVGXzRKZDdjRFBtTFA3WmJJSDRpTlRsUUZkYWIwNEFoQmFLVVJJU0tlTndFb1BadDBtNnVORmU1RVM0dU1Od1RNM0xicmVtbDFXbjg4b1VNdUg1a2dackZIbGJkQV9QVzJRZy13ZTJFY0Y5ZjhsNGFwMm9PUHF0MTdkSC1YZ3YwcW5va3RMRFljanY4NUExYmgwNUpLeUsyZkJEalIyd2NRWm5md18tU2EwNzVhQk9TYXdRZXVOVm1XSzQ1MXU2aW5vMlNQaFRubTl3Ynd0ckVLM0dGOGZYYTRJQWZSRV96emI4Z2Y3V2RzMl9ZWVoycE1YUXJWMDdraWc3LWxDU1puRFVLamdqSDhqTjQ4LVROVURSM080SFFaZVlyNjlsM05ScEFTa0I0R3RPTFZSYnpoRkN5STRXWWRtenY2SXB3LWZpcmlZTWszekNydjlVcXhtNU16dDNESHBzbjRKdUV2eTYxcGkzTTZzLUNPZF9jLWlRZEpXblV2RnEzR3N1SS1fNWVCb0xZLTlqOHMxTUROZW9iUGc?oc=5",
+      "published": "2026-12-23T09:37:47Z"
+    },
+    {
+      "id": "e4c1dd6802a23ba1",
+      "title": "النصر قد يعود لـ «السامبا» بعد 10 سنوات",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPUVptNjlkelU1R1NHd1NDczFWOGV1bDd3bDVQZkhzVk5FWGtnNERjUmMxWG8yemk5WDF3clNiUU1tUHU4ZUVxb0JRbXR1RnA5dm5kd196cXZ6RGstdXE5RmVZYThSWUZpS0ZSRUk1TzRGa3BPcXJ1ZXdHSEJ2b3ppeTVtYVRHYzJfdlZXODBDNm94aERnUlNhOTI1eWI2SWZtcms5TUZ1NXZXeFJDZnZFOW9nM1BqZHh3T1pMY2NDeTRqYXpPbWlmSzE1clZPVHNpaWxDRWl3YmtjUFdfTVlfdWZteUJwRk9VX0RwUUZLYXRiQU9adm1ZdURPZzhORFlwNHBENXlqUzFFUG4zc052SmdrSC1vLXVqalJFTjhNVTZvM21JUy14dl9VN3ZxSl9FdVVfT0t1bGdlbmo0QkdNMmhRTE52cWV5ZnA1VEtxODcxdXl5Y1A3REhnWnZ6NzhkaGEySmtnWnU?oc=5",
+      "published": "2026-12-23T09:37:40Z"
+    },
+    {
+      "id": "4aa558cc08960198",
+      "title": "مدرب النصر يجهز الحارثي لـ «زين» بكأس فيصل",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOUnNTNTloUTI3YzlIVG1oTHp4WGpxa1Rmb2xOXy1sdnRrZkc5dmNBQ2hmTjZQRWozY1I4RTkxaHV6R3RkTHl4X1BiTDBQdXFqVllVODhoWXR3b0NoSmZ0WUxDMWZSaXNwVlRFWkR2aWhTVkx5SHVYMmg4QjBMZTEtRDVfUVpjSG9mekRTY3pDamNNQWNKZEVxTG1BaUVVX3hYWEhqeUV1SHZEdk9vWFFseW8xVzBFZl9ZaDYxdUJXV3BfMnZtR0VnX2U5V2Mtam5fWGtNQ19SSGg1bGJQTnhMbm5OSGVQN1VpRE8zdWRlbmd5bEhkVXprWGpUVjdNU2lGQ1hkbXVOQm1ZNUllTkZvRWdVXzk5OUhudXJhSWg4UVVMQ0wzLW9aa0RxTVluVjdyMWc0ZVA1NnREVWphVllOa3FWMmpfYVpiZXJWSVptbXZxa1hPSGZGWGlTYXE0Q3dVMTZydUx3V1hXS01uckg0MGJVYjlyMW9oQW05LVBFU2IyUlRxT2MzYnVEMXp4QQ?oc=5",
+      "published": "2026-12-23T09:33:20Z"
+    },
+    {
+      "id": "82d2e71fa9e9d5a4",
+      "title": "السهلاوي بيد طبيب النصر",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONlU3Ql9icUNQVmFmY3p6SmNlcHlzRllWZEZjN1RlSVpIZXl3UVF3RmFmbGtoR2lIcUFuN3ZkMWozMFZ6TW9qeGdIZXViU2MwRU1meE8yelNrNXlyd3N5cVdRa1FDMWtMRV8yc08zakdZMzFNd1A0cWNFLWN3akw1VWp0SF82TXlQYkRXVFFqaF9kUTBPUS1aTkhGaU9JOUJfZW9Zb21BSGlONVo0YXc0Qi1fZUdmM3JwaGJZZlVYbVF1Rm1LTG9nV2QwTnVtWWw4anh6TXluUkFVaGRqR3N0TFQ1bTVsTzFadG9WRmkyQlJ0dzFrNUpCYmlzaFM4WHpZZzFCWk9lV1JwYXFWcFVlakJBNnBqRGxJdXV2emlLWUpPZw?oc=5",
+      "published": "2026-12-23T09:32:33Z"
+    },
+    {
+      "id": "5874ccb914c5baa1",
+      "title": "رونالدو يتقاضى 6.78 دولار في الثانية مع النصر .. هل سيعود إلى لشبونة؟",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxNa3REbWE0cWNhcjhQeEo0d054d2NmR0xIcVRtVXBSbnVmbGtBRDRrYVU5UUEzelZXY2xvTy1QbHhhSjlfZmc3WURNY1paN2hSYjliZElGajZjdEROTm1VWFE1T2hiQUZVWHBIQ0w4VUl1aDdJZUlTbElEWnVhZmNkVWFvSWJBY0J1U2NpSnZnNTJ1VmJoUlR0WVhXWElGNzh4STF1bUVNbkRQSDlrTEZWcW1jTHNsSFhCM0xDVkV3SlMtckxGZjN4cVJ4MDlNZTFuV2V4QllEX21teDl0UFAwSnBwUllSZVBsSm5EVl9oNXRiYlRoUHRoQVlUckcySjV1NmZMUFhUdExaMG8xWGZKcVprU1lLOU9SNlhsVnU3TlBRcDRBWDZNY1RnWkpTazh6SmZBcG5Bek8zcDZFYmpVeXdtWW1TSEIyRzhDeVdvR2ltRzZjUFMyWXVSYUVfX1I4NzZnUmVZMHFmUWxvaG1PVmRhM3VVR0E2TWkyM3FEVWxCU2EwZjFBaDRlVzJjOEI3MVRMNGpHLTR3aXowLTlnYVVIZXJWenhsSHZKVTdIejBMODd0VWd3cXN0UlRWTzRUMlZOU08zUlA5Qkh0SnMxX29ZV1ZOd0hubGl1djl4bUJxT2c5aXRid1loSmxUNkI3bC03MXRXODZtSmlBazVkWmliTGtjS1ZWdHZtT3pwRkdQODZ6TXY2Rl9Sa1BNeTZlc1VBSUVQX2g?oc=5",
+      "published": "2026-12-23T09:31:52Z"
+    },
+    {
+      "id": "891b69d97192a2b9",
+      "title": "تشكيل النصر المتوقع لمباراة الأهلي في نهائي كأس السوبر السعودي",
+      "source": "Howl.link",
+      "source_url": "https://t.co",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45ZjVNbGpDS21vMVpkNkhfa3B3SHZQZ1Iza1Bvb3BYT3NERkE3UjZSOW14MzdFdDR4c0JB?oc=5",
+      "published": "2026-12-23T09:28:00Z"
+    },
+    {
+      "id": "d40e3d0c731509df",
+      "title": "رئيس النصر يحسم موقفه من تجديد عقد كريستيانو رونالدو",
+      "source": "كورة بريك",
+      "source_url": "https://koorabreak.com",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Vam13Szg5cUlYOG9iSmVfaWVhYkw4LUdCb2lXYjJWN0ZnSlJMQWNwVXhlSnBNbDJwWENEQXl5WFVNVmJNaWYzOQ?oc=5",
+      "published": "2026-12-23T09:25:58Z"
+    },
+    {
+      "id": "13796207bd4e5f86",
+      "title": "نهائي السوبر.. 5 أسلحة ترعب النصر قبل مواجهة الأهلي السعودي",
+      "source": "إرم نيوز",
+      "source_url": "https://www.eremnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtRU04R3JZd0dvVUcxbUt6VzlhU1JLbG1HVldqVThlbFItSjk5TElzejR3Vk0wdU1vdVctcll1WXRqY2NlZ0ppUk02LS1DWlZx?oc=5",
+      "published": "2026-12-23T09:25:54Z"
+    },
+    {
+      "id": "f1c16aa48ea35c79",
+      "title": "النصر في بيان: يا رئيس الهلال زيارتنا للفريدي تمثل أخلاقياتنا",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxON1hZVEgtTzFENEh3Sjhna1FYY0R5QVhTT0VLVENoOXctSEJIMGFxWnBZT3BXUV9taUtwUk9OTXozaEZQSDlqdTJjVGljQnp0T0hESDdNS05tWmVMWUdGc0hkU2NYN1BzVERkMmJIQm10bXpLUXJIVGR2NGowRVZJYnNrR0xHMXZXa3RJSFJ3RDFyOHkwV0hwN3pORVd6R3JNdTZ1MkFjc0swR2Y4Y0xZVjVtSUN0T1ZHS1p4c3RqbUg2bDRvbnhqX0x6bUVpRmVZTXV2ZldZaFdaYWs5Qmt3S3BOcXdWUkNKMjVoMUpXb0xJYm93b3c4bnBWLVl0dXJEQWtObmowbklGOTVkdUhoTnkxM2gxaWg2MjVVSmJfZkxSQUZncnl0UUUwVFZBOUhJVmJoanBJRk9FSHhoSVVjbkZZWVdtY21LR0dQX2IxYU1jNnZfd3NvQmtMMm5wYS0xYzBIMVRZMGttcDRqZUZCb2xtVTdGQkxTRVdtaERIbktkaWtUbnBmeDBmeUs0ZzJHZFZoTGlCb0NmWVo4VVdnNHNKR0VEcUx1aklLd004VHYxbjNGUWxBaDRQWTFRbVk4NEtkcUVyRGRFZ2p3WWxJYjFvTWwzeGwtcVlZZUxGTnE3UlB5WHNjNXhzVHI0UGo1Mmhjd2tSRGIxUXQxWUxUM3VpNTlkS1dVODdMbUc0a1AtVHpra2o4NExmeFlKLU1j?oc=5",
+      "published": "2026-12-23T09:25:22Z"
+    },
+    {
+      "id": "14676a85a2c3c593",
+      "title": "النصر والاتحاد .. متناقضان",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPenVhZmQ4Y0RPemFJZ3l5RVpUSkxjVUNzVi14TktVS3RZOHV5Q1B5YS1nNWhmMEFkNU5YZXM0NTBpVlpLS2RmdndaRGNrMk43Q1BkZ3RMRU9MVDRHMVVqbkt3aGdWZlZIc1hrWEhfblpXeVA2amI4ZkxYUnozbmotRXdQR05xbmJheVY3MnJ1VEdLU2lBV2tLaXVWekl5bnFPMVBPYUs1cUQxalFLLUtkR2Z6MHFCRWVzUF9MZXAtMWY1WTFTTFY5OGRWbWdkQnRhblNWXzByV0IwUnByUVJCZGZVRDNUUENrNUlxR005VnNPX2VRVUtGcDM2T0d1SUpWMldubjJWOGFSX1NhQVVObDV4RHVTSDJpUDctUVkySWpmTnlkbEM4OA?oc=5",
+      "published": "2026-12-23T09:21:45Z"
+    },
+    {
+      "id": "ec862ce2951b0114",
+      "title": "نجوم النصر: «حافلة برودباند » جسدت وطنية stc",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPODF0X2hoTFJYU2FPU2RHWUwyMi1lNDNoLWZiOC1oSFoxMnUwR1JzXzQ2cnRiSnd1OU51RWk2a082UHh1S0h6TnpZM3dBNEN0eWptSzNWTkVfN3BRWUMzeklDMWhXTlFBMEJTRGNER3hnRDN4WnF0M1M3OHJrYURtZzNtdklwZTdUcVh3U3dvV0J5Q2dKdm5sQkprWWI1eHY5ODZ2SWFVNjktT1NGNmRBUE9QWkFXZnFITEFYcU5aaVlmb2NReHFZdHZQOHdFbFM2MDY4ckFUSEVTNHFtM0FGN2cyX3F6ZzBEdVpxYnhENmg2cnkyWm45Z1BTVF9rMDN3MmVhbWhjRmdDS1Vkbjl5YlBuWWV2U3Z5dnVfWjR6eTNBaVR1QjhURXBRa2xWMWFTOTdDQXJpazF4WjJpUnFDVmZISzM3WWg0aWs2bGlrS0MwOFc0Sm1iZHRmOWZyaW93WS1nS3NsOExYQVFwbVJqTWJINlBoenBsem81Z0RNWE0?oc=5",
+      "published": "2026-12-23T09:21:29Z"
+    },
+    {
+      "id": "ec0da262094f71f6",
+      "title": "القادسية يشحذ أسلحته الهجومية لموقعة النصر",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMigwRBVV95cUxOSXJYU0xVX2plMF9BRXVxSllqZFdBQUtneVRlU0FOdExWSDYtaGVZdFgxTkV4WkxJeDdxdEFQY1Babl9xMnI0WGFyb0tNMl9RWURhN1dVWU9MaVVXQ0trcVRjNWpBTTlDWVNxSWx5Z3A4eWtqd2dYanNKTGY0V0U0bXVzZ2tmU01PclM1V0dLMkxPeDJKRHJUUjNSWHhPUjFUZmp5Rm9PV1B1WDM2Tm1aSmI2RzN3dW1RQ3djN3BVV2JOTXUyeC1IZ0tXVG16OXEyRzhDd2gybDFmc1ZDbzVOZmVoYU16WlhiVGw5TUVHVzJzZVMxX3F4SEoxQ3N3ZXV1dGZOUWFwSHlvOGFiYy13SWx2TEs4eXlSeFQ4NzVFYVNsalVfZzNCc3Zfb3FqaFNxUnJISWwtNVF0YTJfMTBSdldGLUtXNkhYTWZZVmx4MWg4T1M1Q1VaS0tRdEhBaDJPX1hLTFdrVnpDbUhfRWphTkRxdWFMQWhseTZ5RTVLcjg5dWpVUk5WSkVvSVdBQ2xHdGJCc0o2R3RTS2JBRllhNlRDcFJmQXRwZTY1UmtnYnNnemVnWjZBMjM4ODZxakJKSlJUSEV3Z2xoT2dZWWl1eXBTVEtaemZwWXZIakJWZEZkX0YzVGliWGVMMlJ1T2dvcmNhak1QTXB6MDc2aUc2VmdfMA?oc=5",
+      "published": "2026-12-23T09:11:59Z"
+    },
+    {
+      "id": "d00c12b86c8d6e89",
+      "title": "الموعد والقناة الناقلة لمباراة الأهلي والنصر في السوبر السعودي",
+      "source": "Masrawy",
+      "source_url": "https://www.masrawy.com",
+      "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNNVBMYlIxelFPOXhmTVljTU5EalZsNVc1NFNYaTNiVXk2cXBHZjZsNktvTE8tekFQLWRmOTg1TUUwNW9vSGVNSEc2TzFGeWtEODhBdmpXTnRTUDEtUDNZVkd1czZSWEVvb25QdDZUTEJWRnF6RmFCZVJkQnJoZXpOVmM4RmlfeXN4d0dJenY4QWtSanA1YWhucjl0bzBhcDA1UUlMaHNhNFJNdkk0blEtcTNJMkVkRmJJRFhfaWFMTG9uRTE1ejNjSFUzN3RoeVNJc2lxY3BBWDRaN1RacEdVWkl5Tnp6bzlNUGVRWUVwelA3TlVHeXJMcUVCb2VlSUhZcTI1RXNrNC11cThYcDVnYzhFNUZoYzk1YjRsTjRFM1FZUS1iT0tSSEFsN3FUcm5MOVg3d1VxbnY4SjdLUnU2RldURUNSSmJHQWRVbjhGelNvVVNOY21MMTZGOXc1SC1vb2c3S2MxbGtwOHdNUzBQcFJHbHpGdFc3YzYwaDJPOFFFSTRyOHRJMi1mRFF2dlgtaTItS2JmNDVFVWZVa2xSOVU3RzRFY25JUE0xMlpwSlZmam5senROSzduclFmamNfU19YcTBSWXdtVkZIWThBeXF3a3gzcEh4ZlZuajl1elR0OXJIMVpaakhDSG9CcXVYOEFQa2hVb0J6bXkzZDdZcWVEa25yTjFqQWxOVk8yLWcwYU5ZMDQ3Q3NjY21CSlhabW1VUU9faXNpWVpOUHRkM2xnc2NkRzR6anlZYTRhRUhhMlBqMlFB0gHMBEFVX3lxTFAzS3c2RFJwVGtBdWVxQ0ZoUDJ0MEk1WHpMcTRzQ2dna2NNellxdWRQUzAtVi04OTF3NkdZQzAwOUZ4WE1iTGVUc0RGMlFRQTdmMGgxN2ZwOGZEbUVfeG80MzRlY1pscWtVaWFERzhKS3pzQzJRNzJoTWJybVlvTmZTV1JVZDN3QkI5OXdPT05tMmR4bXdBRkF5Q0xPdzRZWVF6dFNmX0xUWWdod18tbHdObmhNSldEei14ck42eEtuSTQ3MHFKZXBiZm1lUEtsc2FDT182c3M3UzZvamJwUkZRTy1vZ2poU3phUV9QY2VvRWxuTHRDRTZtc3VNX2poQVBJUVIyVnZ4VFVpQXV4ODVnV09za3l6Ukp2QjlMY09rejZ3MzBMdkE3RVYzTk1VakFFY2duUmc0V3lobUQtRWwxS0JaWkJoXzVmYzJ2dnJac3JnUWw5ZG9kdWFmemFhRFZkRVFWMHFaNlQtQS0ydE83amRPYUJtOTVqc2F1a3ctVmdzdXlFSkp5MFZNSFVKTnY1b2tUVklnaUR5RmxCci1jYW9jOXd3NHh2emdyYlBQMVVtb21qOXZwRi01MDcyRDlIUEtsY2VfT0lKM0JfdHJqUVpvZDdwMUdYeXFnTGp0bUlnTFdSNW5mOGFZOGIzQUdGa1lXQlhYWDdVT2JWQVhZQnRYYlZ1V1dNSGNwcnZkVXlQQl9EN201b05aM0lpSklPRmdJUVVGSUhQSHdpODRfYzVfM2xJYmlCNUY0X2FOVmF5b3NGME13dDFfdg?oc=5",
+      "published": "2026-12-23T09:05:29Z"
+    },
+    {
+      "id": "cc3d8e97804e6f6c",
+      "title": "قبل مليون النصر.. حمالي الرياض يستقيل",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOeXJDenk1c2pXOFk0bnpfVUI4T1YzUUdaQ0dpTXZYWHlCbVROc2JQVk5OSU5rUGZFSVh0N2V5eEhEdGVCSG56Sk5mY2N1S0VCRFppelEySG1oNkxUb01sNFg2LVUxU1FOUGpkNTZSTUJwcUNVR1Y3anRmTk5sQjhqYVNkWnoxUE52NGd2MVFNSkdSX3lQOXgtOXNjaUdrYUdVOVJJMXJ1MTdqOXhPMUxMekhyNHJySFBFM2RVWjVBTjdDcE16UzhOU3BKN1dzTm5OWlE0N2tfZFpBbFVzdHVKQV83YUF4dEFuVl96V0tWTDNsTHJuNUo1TGd5NXozYlVud1FXOUUtcXlNd0ZmbXlHNUNuRmNaUDdGa0s0ZnppNG0zRmR0cDZwUXRxZUNvMTFHNHFXclk5YkhmUC0td0d2RnlhSjlKVHU0ZXJ3Y1J5dDRpbzZsdFEwZEk3LVYxb3ptUEM0WXNHdFNGbjdrZFI3WDl6SQ?oc=5",
+      "published": "2026-12-23T08:59:22Z"
+    },
+    {
+      "id": "3cc001f03fc81849",
+      "title": "النصر السعودي يقتحم قائمة أكثر 10 أندية مبيعا للقمصان في العالم",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNVEFsaVRoNXVtWnk5UWktM0U5RHFQUV9zSXdCRllaTEU3UXlCazR0WmExa21lVzRDNlFvTWc0QkVxUjNfb1dpZkg4Zm9jR1h6YjZNanNVcXJldmpjcnl6YkFFOHgyVEFJMkN3Tlhpd0RPRHFUNXM5Mno1dk1CRldEQnNYQnJEMHVhTk5tUGk5VzhDWFRfTXhoUVVsazlkUXBVX1RHWklqa0lQdVMyX3FIcUNRa3FqR3ZmVE9tZTlwSTktcDF0VmNzVzZ0ams3UDEwU0tOeGRWSEcyQU9vQjM5QkJKTTZyWUZLeDRvTlBER0prRzNZWDgtTlN4MElfTl92LU5RcG5XRVYxemlHUDFINEg5czU1a2F5TjFaWWFHVWdpaElYUTREQ0lncnRxNTZKS3p1WFE4c3c4V0JQTU1URU16ZkVSNGRCNkhKQUFobzlYZlJKamNuY2pIQkZobXpReWRfdTJJNHBKajRhVG40RUZHUHROTDR5T1ZQeDJ5d3g0N3JzQk9pQi1EeS0tU0d4b2FjTW1RYlJKT0VXbmZUeFNfZE9lc2VXNlUtNEd1aEE5emZYQktXR054UmZYYlVCYjJNU3pVNnBjX3hJZlZQeHc0b2JmMTIzYWNTeUFVdTQ4a3hYbU43Uy1IZmtlX2o0SDN5Wl9tVlVpd3hSVzNpSVktQlZSOGJMNnZpZ1NIWkxHNUVuWUJJM0VwbmJqdWF6TFFiclJn?oc=5",
+      "published": "2026-12-23T08:57:37Z"
+    },
+    {
+      "id": "e675c7c5604e2ec2",
+      "title": "إنتر ميلان يقتحم سباق التعاقد مع نجم النصر السعودي",
+      "source": "المصري اليوم",
+      "source_url": "https://www.almasryalyoum.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94U0dUSy1YZnZuQm1QeUgwSHdCc1VXbTQwTE5uU21KbE90cmhSNXhfZk9DaXNzWFR1NmthNUdNdmZqVkNxTjZyTkVrZFRXRnV4NEpkMy1Zbi12YmJfbVo0?oc=5",
+      "published": "2026-12-23T08:53:00Z"
+    },
+    {
+      "id": "7bb2782b29bf04a9",
+      "title": "النصر بين مسقط ودبي",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQd3BlV3RRWlhPV3JVeVMtQWJ1bFBKQUs4cGRITEtwb0FaUFpFN09ObXlMaEN5aW9xNExDaURHTVJBN2NPV2MwUFJ6c2tueEJIdnhLSGtVUUEwaS1CX3lKM2lnd0JsbDNiTjVNVjZyTTF0Vl9RTUhXVHdPTFlid25qOS0zMERMekJoRC1xU3Y5dEVMc0V5Ml9qcS1Yc3pzYzlJVVVRTlRFOFc3WkNKSDlpZE91SFdzU1VHbllUaWViVjE5R0p3alFsWkRoRmlQUG95RFhKSEJPNGw1MVVISGw3Z015aEp2QWI4Q21UUExqQXVmZFZfbjRhVTVNX2hobXp4RVE?oc=5",
+      "published": "2026-12-23T08:36:10Z"
+    },
+    {
+      "id": "830bcde035a7a04e",
+      "title": "سر الـ50 عامًا.. لماذا يرتجف النصر أمام الأهلي؟",
+      "source": "إرم نيوز",
+      "source_url": "https://www.eremnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hMk1rX1VWX19zSHJWZ0lndnZVR3UyRmt6QzdXZl9lamRUZDVrM1lPVmM2XzFJRDk1NHFUU29rZ0JFZ0RQU2tZWFRoalNpYlk2?oc=5",
+      "published": "2026-12-23T08:36:01Z"
+    },
+    {
+      "id": "ae8759513923c4af",
+      "title": "انتقال القرني إلى النصر .. معلق",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPUzY1a1ZNUTF0dDVYVno2WTR5ZS1WUkpwZDdEb3FDcmYyUUVfVVBNQ1QzMGJIN2p4RlEzVlVfMWJ0aVJzaDNlQS1NZHJCcnRJSjBzanUyY2kwbDg2UkE3UUhFOE15SmNWa3JGODRMOWJ3d0hGMUplSFE2UU1xbmViNGVITzJsaXYwX3RtYktxZ3dORnRRSWx1OW5CVkNTSURqSmlBaWQ2cDVTS2J5Yk45VVo5U1g0ZldncVZKX2hpR1dOUDNiNXJXM0JDTm5TSjBNMVU0a2V4eDhwcXFzaE5qNnhaWWhOUW1seTFHZHFraHRPYWwxLXFWSlFfUFJmdm1yM2hPazltS1pkcnNtQVFKRVFBR3daVU85QW5wTXRSaThET25LZ0lQaWlwX2VCTlczdk5fY3lmOEVtYzF4N0puUlBR?oc=5",
+      "published": "2026-12-23T08:33:51Z"
+    },
+    {
+      "id": "939815f1f1e5ec94",
+      "title": "\"الأول بارك\" يحذر من استغلال حقوق تذاكر مباريات النصر ويتوعد المخالفين",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxPUGwtT05saTVQMjVDTUZubXhCaXlJdVhDOTJQNjMtR2hBc01QU1UwYmhuVmNTTXp0dy00Um1ZMUp2bXpxOXlnTHYtUnBkM3pwaFhCcFluTUJuczBMUWViRnN1R010T2lPaHkzQUpyT2NjSTF5YWQ3X004SUVLd3FiSW5KZWpDdHRZU2sxZVB1S1M3UlhmUHU5SFBtX3VGOUJULVh4bHlIdlFKLUZOTEVCSGplYlZqeWpQX3FKTXM1RzVZMm9FZTd4R2hfcURXMWp0Sm5PdWtHRGd3QTJTUkZpTFI1R01HTVlUVHM1bTh5OHp3TkRQRlROVzBDUGt2MUkxNTFYVGxRbHRsemdsTXJLbjFNLXJWZm91aDhrWkc3Z1hTWmw1bG5raXhUaFFYOVc1WG9QekNUYnBYZmY0bTRkVlNHdDNLeHVjOUdpbGFhNVFORjZ2UDNWZloxY3UxanIyQnBxZmpyWlc0MVV6TDR5TXZmMXg4Smk5Tk9ndk1tOHAtUXhJRWNyQ245NlFxeFJpQkhoS1daempHdzgtYVZlbWYwTVpuM2VtNWtoZ01aamtlZlRvM214N3JnNXdfMzBiYlU5NC1RMWFQUkVVWEJNS29HMm1iM1JqRGU5QWFVUmc4Z3FfUHhJdkluVUdhRTFodzFQUTdLLW1mRjNwZFZCWGdZaHlxcS1pM3N4UnFnYXg2dkxnRW1XbEw5WS05SkFXZkx0THdiYlprRF9YNzZZTThfSmRYcFZkeG5KNlhmU2RmNnNtS2RIMDZrX2thbmFNcmNfSjhPOHk5WnM?oc=5",
+      "published": "2026-12-23T08:29:52Z"
+    },
+    {
+      "id": "c44ec6a89931f1a0",
+      "title": "معلق مباراة النصر والأهلي في كأس السوبر السعودي.. من يلهب النهائي الناري؟",
+      "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
+      "source_url": "https://www.almashhad.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxQUmdOclVjM1dycDZsZzFjYkxwNEpIQ1hzazZ4ZVFqN3ZieXl4eW5ELUdLREh1UnFDSE1zUDZtS1FQU0F2NWxMOTlNUjY2TlF5Sk84NzVCUmh6YkNENGl4TDlabG1xQmRtUUN6dGZjdTJtcjhtMTJsanQtdXIxTnBVZlQwRDRodlNyYmg3TTlLR3pPV1E5X3dmcDRSNWRXcUhLdkdwQ0VJNWRERzRxUEVFVWhVdFhXYUtwUzFhb0l3T1I5eUdhTk5hZUlnZkFsUmE2TEZESWZISEliRU12elBLOXFCY3EwWnI3VjdqOVE2VWpTUDlmYVFyUk9Eclp2anFuOTYtU05YVUx1LXhkcWdCTUJ0YS1abDdZNV8xeHBPTG9MbHpiZmpyMEN0dnBZanliNlB5YUZBdVJ4a2Vmd1cyUmxpRWFnNWdsd0dpb3dFWGFxWUQ4WTZaeDZtX1V6WWRpMkdxQ2twd0lpM2JERFUtQUJnNE82dTM2bUJuRXotQ0xtd3VGc2tVdEo5SlQyTnlzQldob1QwSkhkdndhaERCREV1NXJVbDNZYnJiUUlRdk1WekRqTTNvZXVLZk5ranlLTHNSRmFSQzFFZkZwOE5iRThGdWhKM0JzX1o0OXR0dGVwemQ1cVJVQ1ZrblcxanVsM2FNUUJYN1laVi0zQW83UFppSEFnTGI2VDNTSFprRVFCUXI5d3pldGdWZHFBRzZ5NWl3QVFHNnFxRUlrbi05VF9vcGphUnRPVE96cWlvdXdYNDZQSG1Icml4WTNzTXNOY2V5ZkxrYlRoMGRZZVRVUDdWZ2hsd9IB6wRBVV95cUxQS1JHZnExQTF1QmU0X01OVWllNVloamI3emN2ZVVaQ0RzNkFTWldiY2xxU090S0ZEZEpNRG5iQUxJdmV5TVhJb1VJbm5CU3JWWERfYzlPQ2lBc3BhR1ZINE44OWRjLWppSHNLZENJUkIzaldDd3piRVJyTjRYWE1GSENOamhxd1N1T0F3LU9qenA1ekNic1dFMWpXRURoRnlaSDFXT2lXU1V3VzFSWGZybEljeEZMT1l4WWszd2pabHoySm4wT0I2ZlhnSHJxd0xxUFV3ZWZfOXk1R0RfakZ6WjNVWVp1dnFxbnBBdUE2cmNYcnpxRlE5dnpUNUJScXpGMkd4MXhsUlBfYmpmQkZOTkI2bDRSUHE5enR4MXFHWExXUVliTmRlMEFydXpVdExha2NFbUl1T1dSYmdJUHR4bEpFcm5za01NUGFkTjJ0Q2h4ajVyWEVLVGU2cDYzT2VOWHZWWHVHM2xvRnRCR2ZMOEtGdU5DSTYzbU5FeE91UzhsX1BQbmlCbDFsMXFwSjhlNE40X3VnSTNhclVKTTcxcmgwcnFocmxTckRlSmVOejRjV2U5blJwZEN3R05vTERoTTNOZ29wdGszb0JYVlZHSWc4MjNucFAxUUVqTU1MRDYxbFgtcWx6Q0ZKZlA3MTVlbGNqV19FVDNqZkVZSUdKcjhTQXZlaV9NYjBURXh4WTNGek00ZzNaU0JlSEVEX3ZjeWowVGlSR0hVeEc1SEVZVExtVlpMMGx0aFVuRjZFNS05MVVycGJENXozQ3p2NUoyTnU5dkQxeElyX3owRkhzbXEzV09Wc2MtRFZJ?oc=5",
+      "published": "2026-12-23T08:24:46Z"
+    },
+    {
+      "id": "4988764f30b615dd",
+      "title": "القنوات الناقلة لمباراة الأهلي والنصر في نهائي كأس السوبر السعودي",
+      "source": "شبكة رؤية الإخبارية",
+      "source_url": "https://roayahnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxObGpQMzBCcDBQNkRMWFFQbVlZN1BZenF1VXNTcVJtZzM2anlJcE44dVJiTTJUZ0NfcDVuUGVHNHVFU3pyN1Utalg0RDdVRnEwQ1Eya3h6Z1VGTkpFanROOGtVZkh6OHJvSVBPdHUxdV96WEduaTZ5UnFneVE3ZFJHRFViNnUxaTdJdUswcWVFRWNIMTFMSFJ0VGZXREpGcG9seGZ3ZHlXYV9UTjhtaGgxRWlLc2t2eXRyWjBsMk1Xc1FiLW1MSmtyREpIOWVBb2VoWGExLVRDdzlPVkJmSXF5alkxSEpNczc1STV0TXlfYU1qQkVLUzVOb1MtazdLa1l1TVdQV0pHNzFfdzNzenBaeGRGdVo4MmxpZXJ1TE41UEhkSTNkYVdaYy1xdlY1cTM3R0hjX1Jnc0dTUWt1NHhCOTFR?oc=5",
+      "published": "2026-12-23T08:22:36Z"
+    },
+    {
+      "id": "08036eadb28ec58e",
+      "title": "إنتر يسعى لضم مدافع النصر السعودي",
+      "source": "يلاكورة",
+      "source_url": "https://www.yallakora.com",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQR0wxc0FWeFlId0g0MWI1LWd0ejgzbC13ZXJuR3EtN05kUklNTmZ6cF9mV1Rjd1NpMkhmS1hoM3FWR0c5dWpJMzVCWnNXa2w1aUxnMlZrcXVDZk9QbzhnTTJ5eWV4S016WkpXN01nRmJrcVpGM0Q2YlY2clR5bE5CbkJVREs5dzVoellqejFEdDBlYTVuV2haSTJKdXJiVTBCRUpiZ2VKNlNYZkk4TExWUnNmaEdIbGRpUDBmZEJRNVVTaENOMFlKNnJfLVVIZUtwUUFTaWoyQ2xkX0s3by1aN0ZhUFhlbnRvdk1VZFBPOGFmcl93RXRTc2d6aXo2ZlozcnBVYkcxVEdPcTJTZmthempEc2VPOWZhcmxxNElwMkN5dDVKTXJXVkMyTTQ4aXlJTHVhLXN5NGwxeExLeHdZbEJ0NW5qWUZFSEFZ0gHQAkFVX3lxTE01QXo4SUh0b0hTeWZHelFaZXFjLS1sQ21scF9TQi1PbExybkVLZUllTWxmUS1UQTE5ZVFpNmFmTmJ2TTJxalVaZUJUYlhiMElmd1MtTWdhUUE3WnNEM3JVMFpsTW9oZl9VUVM4aFNXMGF0a3lOT29PajVCQURtdWtQVjl3SVdtdUhJdThCWUZfR0R1XzZaRUdQcGhjbmN3OTNXRE9qUHJRZ0xydHR6aWpBWWFxQzBxOHhqT2djSEh6ZENCZjByS3ptdXlhUFJuQW5nMFJELUd6UTV5aUVKRmdpMTkwa2NpZ2w2YUgxUERUeThLMVBfTTd5RS02dEpRdjcyRGFwNEF6RGgtWktxWlBLLVJxSHQ3WWRpd09McDlRUTJQdkI0UkYzbHlUV2w1SjFfRmpsbmJGYjV4eHVIUDR1enJRRGU3UTQzRVBERjU1ZA?oc=5",
+      "published": "2026-12-23T08:18:00Z"
+    },
+    {
+      "id": "98f1093b42013d77",
+      "title": "القنوات الناقلة لمباراة النصر والأهلي في نهائي السوبر السعودي",
+      "source": "annahar.com",
+      "source_url": "https://www.annahar.com",
+      "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxOdnR1QVQzejloazVwZ1FxRkpwQkRjVEpCY2lKWmVXWjlOMk00RGQ5UEdWd0NqdHV2RjJzbGY1S3RTWWFuazNLb3B6QmtQNENfNG9QZU53X2thQWx6dFVyTW1Xa3pERktqUVJsekVwRDBSWVBxVVh2ME04blB1NTE5aW5rSldoSUUzdmJiRjVENzV4WUktUm5hTjNfRjNvQWxBVHpWQmVNZXJEYlNTYnhzanRqaUhkOUFkOE9iNG9jS1Y2MWVwZUNYeDQzOFJiRS1idTNwekVSLS1UNzJhczI1enEwemtRVVJZMl91ajVLWTBOTHBrZlN4Q1JpbjI4LUxJeXBhR0VpV2FLcjBKWmV2eUJ5WWtrSE9xWVZaRnZUSld4Y1FIWl83dVRqUmdUQTFuZnlFTTczZVRaaHI1UGI5NEN6NzdKLUsxZDdTWFZ0WkVqR0NiZHI5NTdTLXg2aFhaQVBNMXRud093LWRXSEV5M3IxQVRjczljZG5uT1JITDgtWWJVVklCZnoxUEpCNERKbFlSTE1FSkJnNnFqS25PN2gybGNQVHdueWZsS1hOQVRJVy1fOGljaWVTU0s3THhubGRsS3Z2b1JOSy0teTRtNXZIX2FoeHBaYmp3OHZlZlQ0aDFYQkJOQnc0NVU0QXNVYTJ0aGtnMHVtLXpUVEdsZVVQTlFGX1RLTWlVYTQ3Mm4weVc4MHVXRmxFRmxnc0JaZmJTQy03aEdaalMw?oc=5",
+      "published": "2026-12-23T08:14:00Z"
+    },
+    {
+      "id": "c843bfe6178c8c47",
+      "title": "النصر يواجه أهلي جدة اليوم في نهائي كأس السوبر السعودي",
+      "source": "بوابة الأهرام",
+      "source_url": "https://gate.ahram.org.eg",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByVFZjV3VEckxvWTROQ0l3MEVmRzhYOFhWU0ZRSUxyNVJ4b3BaN09YazlRME5uWTZ5WTFXalRfRXAtbDZRN0l1b1JPQWwyUmpYU2sxbl9B?oc=5",
+      "published": "2026-12-23T08:11:00Z"
+    },
+    {
+      "id": "6b646dadfff40064",
+      "title": "مباراة الأهلي والنصر في نهائي كأس السوبر السعودي.. الموعد والقناة الناقلة",
+      "source": "يلاكورة",
+      "source_url": "https://www.yallakora.com",
+      "link": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxOYTF5Uk96X1AxbjZSU09UcW1QME5BMF9iOGxiNUc1cTdwSGl1WG9XS3dzY3FOcTZDV243cHAtMjM1MVpqMFc2aXpod3NkQjhyV0JDb1VqWC10V1hKaWh4cHd6eDZxZEJYTC1Xa2hGM01kVUhMeng3LS1hUHhma0ZMcFZvZ29IU2g1cVJkamx6TWtjVzktRDhneVpYS1p3VmxsaExUakZ0MWlDMzFlRFhCbG85QVFPQksyNklhdVB0aTBCSVpwVGd2WGh6Z3dLbHcyT3dJRW5MdFZ3Q1B3NFdZTDBadUFTWEE5dlNTNGkwMjlkWlVmVC1lNHcydnlLQ1pzRzhsc0dRVFctUVUxYzFkWjRDc09TLURjSG84S3JKWVJrU013OWQydzk2ZmNWVkZlQjZETTl2UFBTcDQzWmRDNlFoWDBPVHMwamJJOXV4OW5rbkNvWW1uVFBCYWk0eGhnTm1RNlBlX04td1FnQXlBTEluS1VVb0hEMmktLUpadFVQS0s3Y293QWhUbVJuX0FzN2ktaFBjMGRhbUdWenk4Qmc2NXVWUFZzTW5kUFh5N2lNZE9DeVJGVXF4eVNHYkQ2dk5YLTJWMExNTTc4YXgyVW9RbDN2UU9nOTRXc0phV0JWWm16VkJYQjBIdDBMWm1mN3Z1U2hoeE15Q0VyaVZ3dElzMWZwcTVhWkUydnlmaDB2RmJ2WGdpMW1zaG5CTG5jSzhHZWEtdExDb085Vzc1V0NOaV9DcVczVmZzdVFMSU5JU3ZmM05QMnZlUk9FUkZtNGotYUdoNXowdHoyZHM3a9IB5gRBVV95cUxNZ1pRR21yMC1IZ0xfN3pxSGVmTF9lYnJMd3FUSE1jXy12bmdUakhXcGN0MU9uQkNTZ29xdjdlQXFIY0FUQTEwMVZIMS1waEdhUzlneU9XV1pfLThxNGwwdlNkRmd4YTdCZm1fT0E3VndRLVhSX3FFcXZUWUlBZzRCMHhfRVFrdFVVRHQ2emVfeHNMX042ZVZ6Ny1qU05RYmVyMnQ3djdBaHJvQ2pSaWxPVlp4Q2xtVDdaUDh5ODR4RmFjZVFGdUJJMnprQmp0cThla0Z5MWd4YWM4cTZVS21CWFJLX2o1UVVpdTg3cXgzbDh4UkQ0TE95UnhXcWY2b2RzWnVxcGNhc0dFUkFOZG9EUGpMeVJxV05xVU9RQ0Z5bUVTTmExOFJvb2hSTXRSVjVQNGJHaWE5djVLOTdUVzhocXp5c3dxUzFfVmREWlZadnZJRGJ0cXpJV3pnTkFoUFFrUWVPcS1xTURqZWdfRlV3V3NobTJUdlpVU3JNbGUxUzFseGJaeDVLemxydVg2QmowODhWd3hnRkwzTDhlaGlyNVEyOTVfQ1FGSllLbE54Ym9aYXhmNnRuUjRTajZDVDRrdlFvcWhCSEVYYTc4Y25qNnpyYzl6dF9UOHRPR2ZVX3NaZ1otYUQ0VVdHZHNkN1V3dHM3Qm8zQ0lONUg3N2V3SldpSkluNkE4UDQtUnlSNTE1MkhGbnRzT2NqUWxYV19pV042NlJ5WUZOanZrM0JDeC0wM1J6ZjNoSXpkby1DVm9LaGxobWRwVnZpNGw0VDZoYjVDeDQtVDhKbVIyNmNYU1JfYldkUQ?oc=5",
+      "published": "2026-12-23T08:05:00Z"
+    },
+    {
+      "id": "3e15f71a795e0d1d",
+      "title": "مفاجأة بالأرقام.. شعبية النصر السعودي تفوق ريال مدريد في الكويت",
+      "source": "إرم نيوز",
+      "source_url": "https://www.eremnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56Q2Z0S3RocEcySFNaQ3pCWndsNEhIeDdQUHdCQjVhdXJucDBzT21iOWU3WjNOQ01zWUlBNlZyTkxwTHpOMkdWcHJOc1NwajRR?oc=5",
+      "published": "2026-12-23T08:04:40Z"
+    },
+    {
+      "id": "de7947368819ba16",
+      "title": "\"من مصلحة البطولة فوز النصر\".. سعيد العويران يثير جدلًا قبل نهائي السوبر السعودي",
+      "source": "إرم نيوز",
+      "source_url": "https://www.eremnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzMG5Yc2tIYTBYRE9yMGFlSVlCbDlRUmRXMl91LUNEX1gtcVBkczZpR0NyckpzSTZ6c1hqSnIybkFpZHBWVFc1UnVEajZCWnFL?oc=5",
+      "published": "2026-12-23T08:04:40Z"
+    },
+    {
+      "id": "15f37ca5b34dac7e",
+      "title": "قبل قمة كأس السوبر السعودي.. تاريخ مواجهات النصر وأهلي جدة",
+      "source": "بوابة مصر الجديدة",
+      "source_url": "https://www.misrelgdeda.com",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOSkZoTU1oSWVoX1pVb3VULWcxYjZIQ0JtOWt2WWpvVG5WSEN1cWk4blpfRnVsWW5aaXJwM3FlYS1ycUdhVElLbWJ6MTFQLTY3RWdjdkRvaHZ5ZWlKcXNqNExZdG1qc1AyNXkzWkxtc1JFODlyMnpJRzZDb0hTM0lKaVlGb3JZZmJVMzVKZU8wQTB0OHNjNVp3XzhwMmxyaTRRakhPckNCMC0ya3VHMlFiOGl6NHZ1THpGX2x4X3plTlhLUGJCMWZkSTRpaVRYYlpmUjdkblctRm56Wks2YVp2RWh4TTl1ajFSY2ZydlRBcF9KTXBZVC1hWnJ3NlVwWHBDbEU3eE5Ra3dFYVBNT0hJN0JLZE4xaGJjcG9wUDNiekxlUDdnY3JGMFppY0pRUjZfUnhNM081ZUc0Z2QxaWNVOERxTGRhbDFRNGc4MDJ6OTZ4TU5oRDk3dkFURnBwMnJyYTRfNi1nY29VZE1nRWlxMkZUQTJNU1hEZmVJWHFsSzRBcGZWalFyTXR3cEZRT1RHZENGRmpmODNYMHM?oc=5",
+      "published": "2026-12-23T07:59:04Z"
+    },
+    {
+      "id": "fd2caf0bbfa46f5f",
+      "title": "بعد 7 سنوات ويوم.. زميل الأمس يهدد حلم كريستيانو رونالدو",
+      "source": "winwin",
+      "source_url": "https://www.winwin.com",
+      "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxPbFVOX1pvc1ZJZVdCRGQ5WE1TQ1MwZVlTRkpZNWJLMjdfUGtJcUFIcXN0UWppZmQ4N2xHellDZjRzUE1HbWVXajlTaTByMEl2TXpVUmVnYVRfaDQ0THA4aWhIakNhOUhlMmZjLUVkNkpsckdMc19SdENzeHgtQ2M5TWFsaWs4UUUwRExnY1pNRXh5elBrZnRQQVlNbEVsVzNNWElEY0FxenByUFJzblFsWm02YUFXRXZRYkEwM0RyWG91SVdTNVdsU2ZfS3N5UE5ZLTBma1dYTUtIMk0zMzlOcjd1NE5yakdQWFE1OTVXSG1maXJyMFpaZFlHTGoxaENWZjRpZHBrbDBDdWh3elc3ZDd0M182RHZ1Ull5eEJXNDAwT2JTSlFWTTZsNXkyZ25HNUpnZHlhYmNxREZYdm1PV25Wa2RxNmdLMTdtSUJQWXNWWlNrLTU4ejBWYzhZbXhGOWl3OE9xTzh0NjFUOTAycWtCZjcyNnVoSU9Nb2VocHJCSkVpUWR6cVNIcEw5MmotZzNVLUViQ3Q5NjYwOFo5ekl1d1lYVnpabURvVGZsWkY4VkFwdmFfVVl3VnMwMkNhZ2RFSkotbFNlemhrNUdmSzlpVnkzT0hCdTM2OVA0Skl1UQ?oc=5",
+      "published": "2026-12-23T07:50:18Z"
+    },
+    {
+      "id": "5b25ff05132f4821",
+      "title": "صفقة رونالدو تضاعف حسابات النصر 6 مرات",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOcEZ4U0hkLWRtQ0VzSmtpVV9OS3dMTG13b29XUzhSeWl5UURianhFY0ZhLU9lVGVaS2JCdVB2NGhESEVLb2R3dFYzcktMNGxVcTIxekhkclZidExRNlE4UXBJYkNPNjdOZ25tQlljY3pLc0h3NmtUV0xVTGNoRjBIZ3d1RGY1ZHZYdVoyVG54cFhOQ0xubzQtaURtLTNxQ2Rsa2F1NmdvdjlVTXUzNFZ5TVlDVlluSGNIX0dwb3k0RkN6NmJmRFJLWlEzNHN3cnFJVC1wVUNaM3lwT0h6ampHUlBrWGpST1lSYUhCckdrRS1jX1BXY1lwR2xvSTQ2VXF5SHpCZ1JYbTFVLVRTQUtzd1lUTDIyNnY1Tmo1MS0xQUVlNTdrX3c2NTcwcWxmZlVtRUZyRi1YWmV2VEJKR2d6bUJNTWFaQ1lNdkFZczhaNExNeGlJT212b0FYcTJHNGYtMHUtTFV4d0M3LUZuZFBVcGZxcFpWQ3B2Q1lqTk4xVQ?oc=5",
+      "published": "2026-12-23T07:36:05Z"
+    },
+    {
+      "id": "570ee8f49b9a34fc",
+      "title": "النصر يتمسك بغالي أمام الهلال .. ويهاجم الشباب بعبد الغني",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNZmxSQy05alhJMWpMU1ZqTnp1cE12TUdoUGlyNzRqWGNCVHZOU2hvVFJSSGNnVmc0NEhfN05id01hMkpna0ozUk0zT2NkcnVlS0IzTkk2OEwxZkE0UGlyUXZZd3VpSHg1V1dBeEg2S2lQN1ZZd256STB1NlR3VnBnNFdNdU01VW9Va1hDdFNNUHZRTlpDT2NaSHlLX1I4UVBZQWJwY180MmV3VnRqaUJuUWNlcE9MWEJqcTA2Ynd5TlZhWjh3aXE4dFRldHFSQmlqaW81UGJWbVlzbzRCTjB3amljdktYMTE2d0hkeDVyMS16dkFiVDFLVVl6UUNtOUkza3pUNzA0VXNHUzkzU3dfa3RibExMV3prWnJUVzhpZTdJa05aVHdCQ204cnAzUlItQmFEMUdNYTVBZWtlYXdSeVJvVnY3aWdjdnNJU3JRQ084LWVxRHZiU0tRaWVYMjc1R3VRWTM0UkVMamtDTEd1TVFMUXRTcWxoZzFsbkRQUjd1WHJlRlR4VGxmLTFuVzJEVF9RVGowQTMwUDU5UkxUaGNpaXlOWXgxM0pJN3BwQks3d21fY0xVcTh3NWFUV3dzNXVDdmF0YVJ4c1VxYnY2MURxMUtISlV4alNMa3VHSWh3dk9kdjllb3VYc1l6VWlCM1QzMGhRYw?oc=5",
+      "published": "2026-12-23T07:31:56Z"
+    },
     {
       "id": "6ef8d77b6ca2a2d6",
       "title": "موعد نهائي السوبر السعودي بين النصر والأهلي والقنوات الناقلة",
@@ -19,12 +755,28 @@
       "published": "2026-12-23T07:09:00Z"
     },
     {
+      "id": "d3ee2186ce27d0f1",
+      "title": "داخل النصر .. تحذير وراتب",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSHAzLXZaR21vTUhQOHhHZmpXa0dVNjZIbmtwN3ExNkE2R1M2aExLNDFzeTJyTzhzcGdheFlsTFBJcktzN1BKYzN0SFpfZ09ocUZWOTJ0MGdQbGpKOUlwVFpjYnRLc2dQTWtINFRyeHc2UzRCWXpoU1VfeUl0d1R4eWtiQlVXTnRfcWU4YkFacUZHMV8tY21EVEd2ZHJkTExmaVN6QkRTMHpfT1QyOEk5UXJOT2JnU1pNUU9YajdhU3doX1p3X3Q4TTg4eGVlYUNYbXB4eUFjMGhvNm05dkRGb1VaaUJVM1l3Rno5cE9vV21HSmdNZ29rS3pDTnotNWM1cGZwZjJBNGRwcXpESnNjLV9oTU1LdHhrVlE?oc=5",
+      "published": "2026-12-23T07:01:38Z"
+    },
+    {
       "id": "d6ac44b61d5ab42c",
       "title": "نهائي كأس السوبر السعودي.. الموعد والقناة الناقلة لمباراة النصر والأهلي",
       "source": "المصري اليوم",
       "source_url": "https://www.almasryalyoum.com",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9POWxwajVFSFFOZUVmNHZfRXltd0N4d2tQOXpZcTRHUTdnTHczQXhZb0VIUy1ZT2gyRG9lOGxpUFBnOHpmTjN4MzRMUHJqNnZ3ZlNRaE5zY1FWRkNtdGRV?oc=5",
       "published": "2026-12-23T07:01:00Z"
+    },
+    {
+      "id": "f78e2deffd487ae7",
+      "title": "مواعيد مباريات النصر والهلال والاتحاد والأهلي والقادسية اليوم – الجدول والبث المباشر",
+      "source": "懂球帝",
+      "source_url": "https://m.dongqiudi.com",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5SFpCODlWRGc2Qm5MVHBubWFxZWdOSnY3SmRRM2g1UDB0ZHJsVTkzX0p6SG14dDJfNkNJSTBMZnRONDYxSUladEk3NnZMSUVjN2h4NUs5SXFyeVRpM0dZQ2UxN2QwRDVPSkE?oc=5",
+      "published": "2026-12-23T06:57:20Z"
     },
     {
       "id": "eb3012b042ecf445",
@@ -59,6 +811,14 @@
       "published": "2026-12-23T06:07:24Z"
     },
     {
+      "id": "db747e0c03c1b54e",
+      "title": "مارتن: هيرفي لم يرتبط مع النصر",
+      "source": "الاقتصادية",
+      "source_url": "https://www.aleqt.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNSTRZc1FvX01pX2pOb1Z6Mk9vLWdFYzFoS0VZTklmU1pUM05Ec3RKNUV0Q2NHRHNtTzVrRmF6MGpfQ2V4aEh4MzdFZm5mazhDNy1zb2k5MmltdXBtRU9TVXk3MlNobG10SllMdkxmYXZsakQ5eXBjRmRFOU5Yc3RackVEMVVVUkFkRHBuem1leVRwUEdRbTFyeTZUaExGUUJ1TnJtSWU3b2NueGhNcGhfaVlobDRlNkRDWEFMM3E5ZUdpYW9SVTEwZ1YtUWZqNUdkRWJIX1RMNUg4bnNlVkVjclN6eVNaZVNtYVJGUFhxVjU0bzJ2Zjk2ZDFkMHhnd0JQaS1tekk3UlJIZV9EMkNzU0VUdUlLQkxZRmt2NzVMX3drNWs3T0xEYzVtdVpwNHBON0xDLVpkQTFSdmE4TENpdWE4Yw?oc=5",
+      "published": "2026-12-23T06:06:58Z"
+    },
+    {
       "id": "64130d9b2d7b91ff",
       "title": "ألفارو: أجواء النصر محفزة لـ «بوقيو»",
       "source": "الاقتصادية",
@@ -73,6 +833,14 @@
       "source_url": "https://www.365scores.com",
       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOU3RtZHNISkFMd0lQSkJoTEpLekhBVDVidDIxZDVQZ1M3MG1Eem9yRkdELVUwVUtmQnVMVkN4YUZNNXplLVV1MmpiVE54bXk4eGlwZU1Ja1dtLVpONVZnbTliUGUtUFhEeWhzUW1KWkVuTmJZTXp6c2RCUGU0MTJzcVFLZXVJUDFsbGczT2hYVnVwNHdwXzJYTUJXTDdnaUdqVkFQOFVVTFdLaVdvTG5tY2Ruay1BNU1lLWFrUVZmbk1kMnQxcG9uNUFUV1k4QVdudXBLNUE4QU92QU1rY1NSTlZoTFQ1bF84cHp3dmVwSE1BUHNnU2dFSHFfc3QwNU9VdW5qRTBqNWtjM2JSalp2TWd1Q2Jjc25KMXA1WQ?oc=5",
       "published": "2026-12-23T05:40:24Z"
+    },
+    {
+      "id": "0ddcb7580a768011",
+      "title": "الاتحاد السعودي يحسم الجدل حول حكم نهائي السوبر بين النصر والأهلي",
+      "source": "آخر خبر",
+      "source_url": "https://a5r5br.net",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82X1NiaEJfUVdBTmRHamstWlhzcFd2ZDdHZVU1NTJZc1lCR1NQZjVtd3JhYTNaOEkzRGZMckNUeWU5N2RjRldPRld3?oc=5",
+      "published": "2026-12-23T05:38:56Z"
     },
     {
       "id": "cb124dbc3b813609",
@@ -179,6 +947,14 @@
       "published": "2026-12-22T23:20:25Z"
     },
     {
+      "id": "96cd0aca83bd4078",
+      "title": "مدرب النصر بعد الخسارة الثلاثية: أنا من سمحت لـ«ماني» بالغياب",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPVDB3WlFOYmtWY3E2ajBNRWJBXzdQS3NkWXduMHM2R0RpYmtVX0JJRlE1dE11SHpCT1F3dTlLU0NIZFMtWnBnd2xic0JtcW8tUWRjd05WT1RLa1ljN2NaSWw3Y3AtbFFPY3FUb0kwNjhTWUFPNDdNZ0p4SVJWczVGTDN2cXV4cnNuY1JDQmJfSVF1Wm1iR3RQY2RxMXcyck02cGNDUGlsdFNOcXQ1bkpUeTVxZE0wM1Bidm8xbjRGMFBhZEVqdDZubC11YUF2NDFvSHlyOVlRRHltVlRvSGlZRzYwV29iWnZRamN2MVBJYUFaVFlIT2xTcFUyclE1WUZ2QjhPVTQyOE96dXdlM1EtRUNFeHhqeW9WQmJuMzA5ZEphQW5OTG9lRHdQR1Frc1lHaE5ITnNoSzdiV1dXNkkwV0otRm5OTDFqdU5lU3dvcnVhZ3B2UzdlbjJWRFZiYXZKV2Jyb2x6Sm5MdWRWcFN3dzEyVkk1bWF0dDJKQ0lsNEdTR1luVEpZNlQwV1NNcm0wYkl1NHVlMHJTR3oyYUtwT3VhU09ZUGd0dUVoeEZKT0lGeldjbDg5a2txNW55SnlQcGJIWjhvdnJ0RzVSb05zbTBqUUw2bk1tMXdRZUY5aHNnVG5YaWFXN0tzOXhjcGw0blNMSFdfUzZ1NV8zT2xoNFBGajFReWQzLXltc1g3NWtCZFFTM3VRZ1BWa01fLUhfTzlOT3JKLUJCX0hFWGJ5SWVCdjVjWlNGcmxSRlFCNGtnMnJZWXd1UHZ2MzJwR3p5RHlkVkltQVJWandicXFteElUa1ROX29s?oc=5",
+      "published": "2026-12-22T23:14:15Z"
+    },
+    {
       "id": "53a6f9edccb58afc",
       "title": "الفتح يُعلن ضّم علي الحسن قادمًا من النصر",
       "source": "الشرق الأوسط",
@@ -211,12 +987,28 @@
       "published": "2026-12-22T22:58:09Z"
     },
     {
+      "id": "57e9f0dcc00d1b21",
+      "title": "مدرب النصر السعودي: رونالدو جاهز... و«مبروك للأخضر»",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMilARBVV95cUxQblIyWTBrX0pmanpTdG5HalYyb1FFV3VlNm9GVVRtc29rQU9xVlA2WE5ReFlmTGFJcy16cFRMV2xsN2QzdHZSNW04U2VrNU5tMGczQ1BQX19ZU2pKNUFZUWhxdFJCUTFxTWlzbzd0dzhXeXo4VDkwMk1kaTNIR0Z5QWVpa1FLYktKQllPeEhlZ2ZBSHZMOUxuY0dYWE5hZXVELUVmU1JLRGZMSVNjU0Z4TmZkdWctOE5jdnBoWHBHZnFfTVdtOGF6UUtSU1NQQ3U4Vm1DWkpyXzhuYi1kMjAyZ05yVEhJbEU2dl84TTVWUU1WWVR6b1hubU5ybjc5c3dDTE84WGJHY1ZxWVhSaWtONVhreVBRRDhCcXI3Uy1YZ2ZLZUh5dXVWbVNFd2tUOS1tYlpYU21LVVhDVFpYVGtnUVNYd0xobTNMXzdtaG16V24wMkdyVHZzT2pRWjgzTXUzZ01ibWIxUFJuQkhyTExUWFZQX0YtYkZVS2RNS0tzR1VodW5Ed2t0OGpkYXF6N2M0cWR2WWQySnAxbmE3XzcybEUyS0hmbVN0VTZmWXFUbDBzRUx4NzdZMThnNlFyZlJBaE5PSFlRZm41OGo5S0lGX2JVZUp1ZUdvNmJCX1FYZkh0aS1WSlYtRDc2LVVsME81Nk1ibk5DZmxYZUVIZGxsTWl3UDZzVnRDQXBRQXIzcDVhUEVz?oc=5",
+      "published": "2026-12-22T22:57:04Z"
+    },
+    {
       "id": "dc1978542e379302",
       "title": "النصر يعجل بتجهيز الخماسي المصاب",
       "source": "الشرق الأوسط",
       "source_url": "https://aawsat.com",
       "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxQQzVib01LbENPTVdMOG9iY1Bob0VaYkZSdlB2V05EVklERU43WVlNWmhYTTNFOHN6M25UakhoTlNoc0Qtd3lwZ2ZNOG8zNEJFcms0Z1piVEVhcldvVlBJMlc3Q0RkYWV6bW94emZoeVBaTXBzeE50YTQ4UFVISXZWazhWTlRLcFRoQlhaM2Nxc0pQVE13SEprMVBMek5lUTVKWXJrbV9td1FwaFVVS1RiM2hIYjQxR2VpcXJzMDFnRXlvYW52Rk91ejBBZERsckFJbWkzbnhJNnlQbGkzcFY2VGxRNm5ldnNRaDM3TWZZajhDRkdvVHpPOEl5SVg5WG5ucG4xU0FELTRLMWJKRnQxVXBWeG5fZm1uUUtPWURRbmJodXVzU0dDa1dVcENvamc0OW1MbEREWkhJc3J4TVBwVnFjYlRwTmZ1Znh6dVAwbjhLRU9SWEpFLV83eHlsNlNQeXR2SHVPQjQ5OWczSVNmMWxrVzBfeVB3SkdTUEJQQlFhZ0ZKRG1zT25haWVyRXJyX3VLRkprQ2k5VjVMNkZGV3pETXhWaEtpdml0dHdhVkpGcjZNV2IyTDZB?oc=5",
       "published": "2026-12-22T22:38:25Z"
+    },
+    {
+      "id": "bee2145eab6e9da7",
+      "title": "بوستيكوغلو: «حقوي والغامدي وأمان» هم مستقبل النصر",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMinARBVV95cUxQWmJwNTZLU3VNdVFYS3IzTGVnVHJvUzlkbVRKeVVwXzM2bW9xLVRfWEFCSzhETEdkVkFSTlVsTEMxOE9FMXY0X3RrV3VTejdzR1RhUVVmSnlOajlYYmR6S0NRMFpHZF9reDE2dVZVZEpRMUNVX2xVczc5Uk0tZWNfdU9nYXJtT3gxSU5CaTNsSk5ER2RKNi1NT0Zoc1JoZzdWc21vdG8xUUNtMXZmczFpcmMzenJZd2cwMzNQcUFrVUVjd3JwcXhkcVR6X2thOU9jdUdkVW0yOW1hUWFCOGZyNUN6N1B1emExQWZWc2Nza1NvWFM4MW93d0ZDX2dsSkd6Yi15clRGRWhrTkJ6MkNtNEU3aVFENFE3RVZocmE1czN1NmhqMGh0Q09CckQyMmp4bDdZTWx3RjY0TzB4cnBON092Y3pIdlVMVVZRTS1sOGNtemY5UHkxNXVVUTBRMDQ5dnhCRF9ldjlBQ00wUTVVVGluTVBIOVhxZDZWZVVlak9ibnUyT3BfQjYtTW1QTl9sMlpuQlpyTHAtU1dJMWRxTUltb09rWXVBZTlsZ3QtUjF1d3JKR0RZQWhNaXdSZmI1Y0FDTWNXV2s2MktiTFFGRC1tc3Q0MnV2WnBuZUxYWDd3QUlqTUVDS2xBQ1BRSFNHUGF0cWR4RGhCeWlBRVJ0WC1EZXZWM29QanNlSDZFc1FFTUZaMXFKWGVQeEI?oc=5",
+      "published": "2026-12-22T22:37:51Z"
     },
     {
       "id": "0afc1be08845589a",
@@ -305,6 +1097,14 @@
       "source_url": "https://aawsat.com",
       "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPMHBjcEVCT2lOQVJOc3J6bTZEZkhLQW5fWHVaT1lQMmFuOXhSYkNyZ1BLYVkxdXVNby13NWRQSUV2VHM3dmdoaFk4TFZ4NUowT192dWM0WFhvVW9LOXNaR0NmMzN4QkN1cTh5THExX0RCVkNJeU5MV3QyZWljUVZwczBTS3dSNlpqa0xLbC1FbjJFcURJNmpoMWFCYWJXWE9reDBURlNFVlZFc05sOGY5X0NBcGE2MkRZcE5KNTNsc2pkVkRTcDJqS1VRc2gzSHJ2UVVEQ05fdmVEOVYzcVdBWG1URTl5RDItclNYS0dxSGFLOFVyX3NhQUxMTk1ibEtwek1JRWpkbVpDdldhb082eWdqNElsTWtIWlRfRDl1eTFRbF9WaXFoTDRGLUhzand6WjZGNzllZjQ5MHhYNUNEN1ZIY2tRa3dSdDFuNnhBeFI4Y1ptdmc0VktwOV9yQzB0YjR5Rkg2OS1nb2NZZnpYMzVUZzhFcTZMWlNBSGdKWkFEUnFDdDc4RXJ1R2QtcGVUVEp4ZU5MSEk?oc=5",
       "published": "2026-12-22T21:17:33Z"
+    },
+    {
+      "id": "bf12b0ba9a707e86",
+      "title": "النصر يستبعد كومان وسيماكان... ويضم أيمن يحيى لبعثة الرس",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOWDVWT3NiMHktckVOMUl2dXpLWGZtYzNkVXVZLXF1T0FjSDF6V3AzdlMtWDBJY3FGQ19YeUx4a2xQQzl6NG5WeElKUEs3empkeV95MVdZazBwODAxSm1sRFFOSnBTUU1qbkczSVU4ZE9kVWRtd2FJOWEyQkRBZmtiTF9JQVBKa3lneFpXeDM4aklYTlNucmo3WkVjaS0xSE56WFYwakVhNUVCWVJoV1ZKRHI3S3F3UmZMQ2FMYVV2OVMzdlBtallwanJhVmhMejF3cVplTWJtM0FaNFllM2hOdWVZV05wZjI4bzZXTi1IR1ZMS2w0OGJ3ZHo5RW1KRFNGWHgtRTRVQ0RUQ0JvVG1LS0pNRUVRcXk3QkNOVENGWkdHdkdsU2xUZVNHUlJZaXdDZGdfNVhTM2xWTXNpQm9vVjg0bVBtMlNWQmQtRmVCZElHMVpFZ2FUTGJQem5Jenlib050ak8wb3VyLUlJSHBLc0J6QWQ2VUxnQ0NhSmlVUXEzZEQyUXVGcV9taWV0Wkx1aWdqclBIN3VJWWdFSTZGLXhheXZpQWhKTS14X3JQN2Z4SFJZNkltVk1pdFdBQmZySTlDa0hIaWtCVVBpcWRYV0Faa01GMGN5c1hOdHFYY2Nhd0JvbnVBbVNmQ2hUYlFiTnBzdmdXX0xOcTBEc3JNbjFOWGRXeTBEX0xDWUR1WUtXaVVLWUxiRDR5RGdZNjJEWEloWHFoWE5PeVRkZnpCeDJFM1RWTGhiai1uajVVWTgyWGxpdVJB?oc=5",
+      "published": "2026-12-22T21:04:36Z"
     },
     {
       "id": "1fdd853d80796d59",
@@ -433,6 +1233,14 @@
       "source_url": "https://aawsat.com",
       "link": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxOcGhES3lVTC1PU2RMZ3FUYTFyeVFWT1ZjLThuSVF5bXI0aEJ6aGl4cDVMd244bHdmeWVlZldfVnI1dUp2Zm1pR2dUSGpvVWp1cVBESEhadk5QVUdBSHVnS2k0S2JoVWVrNTd0UEpWNGRMZjZqMVVIZzlkUldtbFJzTW1SN3hDVklUVTBxamZRcGxhVUR6MTBSYmllRDZqRlFMallwUy1Ga1JGNFFRZmREWnBoenRSdG5vRW5pdEpRQXZWempsYWFqcHFfNV9acmZ5YnJOTHo0RWRTNUhBYlY4Y2VSSDlEVF9JNGFyZEFKVkN4eGY5ZlBteU9YN3YwTm0wdFdVRlFqVUR2V2J0YllINkJsS0sxWnUzR0xKNkdmNWk0cjczZzNrMjQ5LW1IQ1FzZXlhWlNzSFdPTkc5UWV4eEpMNUN1eUpfR2lSdFNrZ09TZUFaZ1JWMTJXTWN4djlvVmlMaXJyTjYyZG9sV290VDBES2U2eVpVUHhlTDlMSm9fblYzb296QjVTWFR4ZGc1WXNKVkU0WWFLSmhfQ3lHcjdidGVwRm9FU3ZRdkFwWktwZ0hiN2NoSHhxT0tCdmd5dGVtdnhRUkJJenh3dTQ4MWR2MXVmZDlnRUowaDl1ZkZUV0JxTm5NMzJVaXgyVTlpdkNOdEVrN1dSUzlPeERoQmxEM1AyT0dNMkE2ajZBU0Y0M0FlaWk3N2lXVjFUVFVTd2MwZUtDUnpQWXc3UXRVOE9ubWVtLWJPNXFHTFB0Y3VHSTBnT3JJWHRhMkhCY2lN?oc=5",
       "published": "2026-12-22T18:53:55Z"
+    },
+    {
+      "id": "5380278ff0259aa5",
+      "title": "السلطان رئيساً لنادي النصر حتى ديسمبر... ورونالدو يتقدم التدريبات",
+      "source": "الشرق الأوسط",
+      "source_url": "https://aawsat.com",
+      "link": "https://news.google.com/rss/articles/CBMijwVBVV95cUxOd0FJTExxVUlJVHo2MUltN09wbUFRX3VFQktNeXdqaVRYcEZzNnFBTnJkMTNNQXhET3dTa2RBQzd3ZmFrTHlmTGt1MWRRZWhLbmF0Um9NNDVlRU1NSDAyelRmRmNOSFpkTjNxYTFWNWkxbURsNGJpOXRwd0MweGdxTFhBMlgtZFNBR0F2TnNHM1BoU1A2aE1OMWQwZEhsMmpQTnNoclZXMjRUT2w5TTgtVUJiWi1xRVVNN2VjTUxDRURZWnE3UDItci1FX2dSank2WXRJRG9UY2NjSktlUVVYcGsyLWtUaWxDSGR5VGNIcDJ5OEUzdDdzSktGS0dvYjJEbVU4azJpbExFOExiRW9CcG1SWGFXMHNDVDgzcXhFanBZRWlHd2RLVUxGUHJlWmNoZ1FiYTJFZ2gwX1Z6QUQyUmZEdDl3V0VnTThfV1hOeHhZdzJ2Tm5Mb2ZiTmJmSzFsLXdlN3R4dl9TTEgwamQwSnlKM2w1T0ZKc0wxWUUtUFJBVTROVHUxYWlHY0R2dEdYMFFCbmZCS0hiUDNhWjBqcnZ1YUNhc3Z5WkJQSGdQY2Z3QWRDYXZZcHl3OGdWTXNKWllHV3N5NmxYbDA5RkNjWTZ6OUhPRUd2SnBGakdqSVRTbmkwSkRaVWFYcjNUX3NwU2RIVFU0NDloalkxaVdWX3RDdTNEbzFzenktRG5ScUNpMTllNlByakZTcHYwN19VZmdKR2RWYnJPaEk5aDhPSFp5WGQtU05raDdwbDVXOHJGRHA2cFAyUXczWDUxejNtVDV3TW9ZMy1zQWkxRHZqQy1NZ0VjbFZWV3dvbzlBa19uVDBoR0ZJb1NGcjRCUUFQYzhyTW1PQ1F0Wmp0cklR?oc=5",
+      "published": "2026-12-22T18:46:12Z"
     },
     {
       "id": "a1978dd49c8c2a74",
@@ -1363,6 +2171,14 @@
       "published": "2026-12-22T08:52:17Z"
     },
     {
+      "id": "ce5a6178b2047668",
+      "title": "تحرك خليجي تقوده خولة الحساوي لشراء النصر السعودي...",
+      "source": "جريدة الغد",
+      "source_url": "https://alghad.com",
+      "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxORE9OR3VieHR5d3BYYWpEWTdNbDVXMEd5RzB0N0tvQkc3RFVxc3dqd0gtVEdmNDRVa0UxOGREcTBHdkNza3ZLd2IxT2hGMjRlOW1DTy1UZ0d0T1lBMTRRemVhQVM2LWNDY09zdVQ4dUVKbk8yVjc3dUJCbGZWWVRVZFp1YnpmNUw5QjBKSHZOMzFsOTJZakpBd3ljcFFhaXFJQ0tmWTYybTQzakpQOWx4NVBlNDFhbS1GTGJyaFFqNzJwYUJ2RVhOZk5fVnhELWFZekdaOVNxZ2ZOQmE2MXBOX19LSENHYmpvY241VEkxb2tEZ00zNmFDcTRUR3NHZmxFLUhpTUR6bG91UVVaX3hYSDc4YkduQmVCRkNkYXczNGNhZWVEN0RjTmVWc2RoMmNRbUJVeEJqV0NyWHlSazZINExWcDVUaVZsWFVXWmVaRjdIenp5WVE4aWU2LWlGeEdVZFdFdGd5NUNBMmtOVzBxRFFIWVo4d2l3VF9wbVVWWFBsSDdQWHRoSlFUbTltTWR2am5vbFBaLXFiWWFXWlR5Z3ZTcEpiSTF2LXJWcXFMcG8wZkFlMXBpN1BXUFlBTy1RdzhCczlFRlRPTk1sYjdJWGhmazQzOXYxVGFIZjVxdDZXNEkxcWR1T29tazg?oc=5",
+      "published": "2026-12-22T08:51:05Z"
+    },
+    {
       "id": "162337e65b5cb772",
       "title": "نجل رونالدو يقترب خطوةً أخرى من اللعب بجوار والده في النصر",
       "source": "الشرق الأوسط",
@@ -1585,822 +2401,6 @@
       "source_url": "https://www.eremnews.com",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jRHJJdjZBUnJiWHJQWElUMnhvai0wOGYyZEZyOFRSOHRoS1FCMXJTYUZkOTFWbU5YV2NsQ2lnOW8wSVJ0bFh2Z20zQnRhWmc1?oc=5",
       "published": "2026-12-21T21:10:18Z"
-    },
-    {
-      "id": "356cf60df898920c",
-      "title": "هل يحسم الاتحاد صفقتَي دوان وبوداوي قبل «كلاسيكو النصر»؟",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPZHlwanp6bG5sQUkwdFlQbmFrV0ljRFVkSG9zbDhPTUtOMnlqLWFoamp5dl83RGlGMW9LX2FRQUFYQ2QxZnNGSEpWWk1vS20zUUhpYVY2dkEySDBsLXhYdWhpTVJfRGlId2pXbEM2OXJNWExVWUU0OHRmWGprMEZBS2c2ZW5WT1haMjhHWVUwampRREE1d3ZpU3dyU25kM25zTmR3dEVhOUxTMWp3WWtCeTkyZjdFVWFFMWc5Y0ZoS3ZhczRWTElpZ1NYd1pjNVZDU1JraFRYalNVT1dGT1pxX1lwdDNlR2Jrb2toRkNzNnZaVFdTUHhtNzN0VGhGSndYX3lEYWNERU1mMTlGR1lackxxQXpFcThVMngtWFR2TWVxZGROcUNJV1lqaERNS05nS0pCaGxhMzB0LTdwOWZkNm9qTXh4WGgzcEZkMnE5R3RoVHE1RHRVUTFfbW1HdHVSdl8zbmRxaXdRSWJrLTF5NWZ3ZGpxMTVoRV9DZkZPWGJXUEU5RFJEMl8tLTJzbnZSUnZVUmRaZmlmTExNT3dvV2EwME5STlJ1ZG1QWmh4OVN5NnMzWmZrZUNkRUJTTHE4Z2lBOUV5d3QtMThpU2x5aGhCc05Sa2FJTHBVNGZPelRWT19sTGl4bmJ6bmFEbG01ak9pNDZRSGNtek5NSUVoOGhOTkUxWjFaclN3UzlXckxmeU9kQ18zd0RPZ1k2NHFsbWdPZlh4V0tTY21OS2dSMmcxNDE0YVd2dGpFa0ZGSC0wbnJfaGI1OGY1dkZKRFU?oc=5",
-      "published": "2026-12-21T20:55:47Z"
-    },
-    {
-      "id": "61fdd51fbdeb99d9",
-      "title": "بعد كلاسيكو الاتحاد والنصر... هل اجتازت الصفارة السعودية اختبار الثقة؟",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMisAVBVV95cUxNOFU5djNZMERjNElUYWZpR19kYkxxei1PemZFbmtwQjlCMDZwNHdMSWZHeVRHVUhIUVNTZDJkU2U2R2ZyR0REOFZJeVVGMENKcEFMeW1GcER3eHNGMnVfbDFqQ1I5eEFXSVQ0Yi1zNjhZdzY4b2NGSF9pUXNmVjNVbENKVXVEREo2WFhFR0djYVNMZXplT3BHY0RldVhETFN5OGFnd2xPZlNwMWlZc2dkTkdZNzhyVFczWkxBMzdjQ2RaYThhOUZaTlItUkdFdEI0R3phcl9wWHRLRTA1VlZ4V1k1bGU0VDJKUGJPVGVEc0FEenZkMEczZXEyTEVTRHJiMENLNFUzR1JtQXJIVXNDWHd0bnhzTjY3UVRMdWtwQW1sMldld1RFcHpmMG1RaXE4RjBWZmhISUdMbzFveG9EMU5hQmZCM25WRmtHM3hsSzI1a2RleU40d1pZdlpLOElYc3M5NHVwYWVibnVDcHEwV3VoaE9FNk9QRDM2S2xreW9Pd1NnUGd1UUd0cjJFeFFmVElUYmZ5VElldzhaTlYtd0ktcVc3OXZCVlRWRm9BdXpQdDFOY2FMUTBqVlJmTXF4YjVFdzZYRXFtNU5uOWktX1ZZQ1dYUUVVRjlFVEhuY1NNZzl5S2FOLWZUalV3SVpzUTVUeTBHUVFCdmlyVEhjOGhZcXJ6dUVHVXhyUDFNa3JKd0gyOUYyMXdVZUl6VDRhYUhCSGRDMEdkRFpzelZoSXotanp5d0hmekdwMHRYcGV2UGN6Z0ZTcGJpZGp0cXpvVVFZSEdvS3lhNl9DM05rdW1TU2FWLTFGUW1YSWQtRkZkNC1xVGJCLW1yZ3hXMXVXWWF0UEJfNUh0M0pJUkJuWGVNX0RJeVo4M3lNdVpiTWhJemc1cFV0VWptN3BnRDdv?oc=5",
-      "published": "2026-12-21T20:28:23Z"
-    },
-    {
-      "id": "1191387527906e11",
-      "title": "«الفتح» يتقدم بطلب لاستعارة فارس سالم لاعب «النصر»",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNQ05MNFBzZ3dPRHk4d1hjRXNlV3ZrRDdCQ1pZUExkWFEzdTlMWGpYVlNkS3Z6Z0JMYnhYYjh0VkxzLUdMWUhrWV9ZWWZudGFHWnVpSVFFNjdJNmtvck4xZXljVnVnb1FYTWMwYUlzUWRwZnphdmoyc1ZKVlZCZzFLaGJvSEhWUUVnd1J6a0lueHFMTkhEaUQ5ZlZreWh6Wk5nQVFyb0hsMlNha3lRbHJINXBYaldFV1MxTzJtS3g1ZHlBREJ2UzFWdnY1WDQzb1cteVRQX0NuOFRIbHhWeTV3SE9sY0xUd0xqRW8xdm0wWGVZUGx5QlFyQk4wVzYwemNHaldFSFZra2ROcVVtQ2o4enAtXzNWYnNkNFBaUHRtZUY5c01VWEFPcEIzU3p1ZmxvVEhIekV2SDBPU2NUSW1NSVhhWWloSHFHN3VwWkI5aXgzZkJINkR6ZVMxby0zUlAtb0RKTEtWOUpOQ3NLb0VXR0ZZbXFnUFNwR05oSlExR1JySFR5czBXSG1lTlZDZmxub2QzUW1DMUE1TV84RUNjbTRpRDBwMGwtYnZzN3ZqQjR4V3E3N3AyMzlULTd0cmUyanZ0NHFPRkNocHpjYTI3d1FEMFJIZkxUbFFTRU5uSWloVmZyaVJTR21hREVDUFNWWjRRMWJjU21Ob0VwTkVNbHFTSjBoa0lQU1dpQm9rUlJEclBKSWc?oc=5",
-      "published": "2026-12-21T20:22:28Z"
-    },
-    {
-      "id": "f4a59fb3a9b3ff59",
-      "title": "مباراة الأهلي ضد النصر : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
-      "source": "winwin.com",
-      "source_url": "https://www.winwin.com",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNNjZ5UFhuSlpSZjZhRnBfM1hwbWRwUmFkYzJpX0F1NUFJeEFXUEFGMTktZzV3R1pPY1FaRkVUTlVVUDlqS2xFSUN3NTYwd3ZrYU10SzJGcDc1ZlJsVlNXQkhpUTRKM0hUa2kyOVAwYWFSWlB3Q1lfZmtxVmx6QjY5Wk14ZlJObnlHWERpN19lM0NweGNsQlRmQmJINEEtOWJyTlFwWVNocjREZEdGRnJ2ZjYzaVdBUkRaYldod25sREJ6U09nYk1kbGxWVUdyZUJxZVZ3S2dXdTZtNVFaOG8wNF9ZZ2hpc3ExY3ZlRHFDWW9tRXlEWUNHUm1WRFRGUkhEX2lpa1FOQVFUSi1mVUs1X2N5Wk1BOTFf?oc=5",
-      "published": "2026-12-21T20:00:12Z"
-    },
-    {
-      "id": "3ce3540d8c76023f",
-      "title": "اخبار رياضية - الهلال يضرب برباعية وينفرد بصدارة دوري روشن على حساب النصر",
-      "source": "عدن تايم",
-      "source_url": "https://www.aden-tm.net",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13Ty0yb3BJYWVFekM3ZG52OVNxWk1YdnQ5dW1vVnVVMVUzT3RqNzBraHhELVlEaXgzd2Q5N2VJbFgzZFpmVHdzYzR3bw?oc=5",
-      "published": "2026-12-21T19:50:46Z"
-    },
-    {
-      "id": "8a15da5ba43db01c",
-      "title": "تطورات مثيرة.. الهلال والأهلي ينقضان على نجم النصر السعودي",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaSUZVUEtTQi14VXkxZ1lSWFJDSzc2YzVDblZUYzhoM0ZQNTktT25nVUdrVHR5cnRxcDg1eW9OYjl4QzFCbDFqb01sQmsyY3JI?oc=5",
-      "published": "2026-12-21T19:35:18Z"
-    },
-    {
-      "id": "3f4c26e481f586b2",
-      "title": "ميركاتو روشن.. حارس النصر نواف العقيدي يدخل حسابات الهلال",
-      "source": "365Scores",
-      "source_url": "https://www.365scores.com",
-      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPbk1PcmlLYWNOd3FOaExFU2ZJQ1ZYUHp5OS1WakU5NGEtbFdJU1BiT1hyMko4dnUxN1ljUmVaTDEweElGUll5THJ2MlUxN0g2U3FQeENuYlpJalRkb3VMc3lwZWxkVERucjRGdm9ZNjVVMDRvVHdLWGllXzY0RFpiUTRBSjhFM1FfOW9PMjVEVHNlYXdwQ1Z4ZkpibTR3NGRBWF9aMlJrcTNPWG9EdFFZemdXaGdYeHVrWXpyNk9GYktualUwaTlWSXhyem44ckhwaW1NTFpMMWo1TjFRUXMzV3Z6anV1eXlENGlyUWptRFBkby1NcHBXRUQtY0xfVXlxdkF1U0JwVzdlVnpPY2lkVVJEcVVrNUpmM1E0U0lkaGJwZFNaTXgtNGxtY3V0WktmenJFMzQ4eDBWYVVva2NDOEdxMVl1NjJuU3FlVHBPSTFiN2M2dFU1T29nME8wSU0?oc=5",
-      "published": "2026-12-21T19:20:05Z"
-    },
-    {
-      "id": "83434734a457346f",
-      "title": "الهلال يكتسح الرياض برباعية وينفرد بصدارة دوري روشن السعودي بفارق 3 نقاط عن النصر",
-      "source": "تحيا مصر",
-      "source_url": "https://www.tahiamasr.com",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVcTEtdUJzcW9vZWlyeDJwMWF3a1Juam9Mc3BHVXVJdU0wWGlVS2dlbHpYR2FmV2dTVnhBN2hkSm95QW5SWkduUw?oc=5",
-      "published": "2026-12-21T19:14:41Z"
-    },
-    {
-      "id": "27dc1e879fb6821f",
-      "title": "موعد مباراة الهلال القادمة ضد النصر في الدوري السعودي 2026-27",
-      "source": "365Scores",
-      "source_url": "https://www.365scores.com",
-      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQTDhtX0NOejB1NEJDWmR4Ukt3ZzNpa0tQajc4VXhWZTZBVGxRbzJnRDB1OXpCMUZMSno5Yl9UTDUzZW43VV9PSWV6ajNwQ0JlWmdlNVhPR0xHdW4wc3ROQUxXLVR2ckpsNkQ5VUNNbkFLSnJQQ1d6TDFMU3hqWXBIdm44Y19SWVlwTzc1SnZFUjMwaWdoT3NBVERtREZMX0JIbTlkRzlRMExuYkU0aFBCdGRIZFhIVkZmNWtMVmNBV1BJYkNPcXQxZjJhRnUxOFBYdzhSQTBPdmVDcVlLSmE4a2JlVGI1NmN1MjNad3ZYWUpPMk5lRHRRaWozYXBNdTZ4elktNE1EcmdkTDFSOVdoNW43ZlJ0ZGlLNmlZMFllR2VmdDdEU3ZZVWJ0c0tOR2toc1p5WS1QTkxTVlZnQXVuclFGSnpXZW1xcVF5VXZvTlBtVDdabFVmelFLandDTEk?oc=5",
-      "published": "2026-12-21T18:15:32Z"
-    },
-    {
-      "id": "5bfdb6e70ce382f6",
-      "title": "بعد رباعية الهلال اليوم.. تعرف على ترتيب الهلال والنصر في دوري روشن السعودي",
-      "source": "صحيفة اخبارنا",
-      "source_url": "https://www.akhbrna.ae",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50RlRxSHZQR2M0ZFR3WWd4V2RBSmFTMHBqQVJyOS05bmNHeXVTT2V5NTRsSjdBa2lYWEtIRmFoVjVMdkVJeEdqRVlZMlUxY1NxdzZsWHJvVkM4aUpoY3NmSnlqZG54eS1DMWV3?oc=5",
-      "published": "2026-12-21T18:13:09Z"
-    },
-    {
-      "id": "7554cf0a9b70ccd9",
-      "title": "إنزاجي يكشف مفاجأة الهلال قبل ديربي النصر.. 43 نقطة وإجازة مستحقة",
-      "source": "صحيفة المدرج",
-      "source_url": "https://almodrj.com",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50UXJyX2UycTl5VEdubmVnUG1USk56eUowTUgyUEJEajJwMXI2Z3FxWHZYemhuMTZQS0N1UTVWbVFUQmNuRWxzS0hB?oc=5",
-      "published": "2026-12-21T18:11:11Z"
-    },
-    {
-      "id": "b70678d7d2c3cdda",
-      "title": "ترتيب الدوري السعودي.. الهلال يبتعد بالصدارة والنصر يطارده",
-      "source": "جريدة المستقبل",
-      "source_url": "https://www.elmostaqbal.com",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNVFY3bDlLUzlvQzZ3LU9jb3NsekRaWnNacFFCenplQ2UzSUlUNHg1VXNaMV9RWVR0MUhkZkJwVEVQeUNLWnVwZWhNeGlXWUFmMVpfTjFPQlRVY0huY2c0akRvMXdPRkJWaHI4TnRwOHpKVmVWNkcyVXhlV2VFOG94M184bFhDTjFyTFpLU09tanpyVGZwWWFOdWtranNCZUpqYldGQ3N4c18zMlJfQUYzQW9SZkY5cU8tX2UtLWQ1OWwzZDBhOUFteE45OG9JaVJrLVRvVFJQOGFWaVhTaHByUGJQcnhGM3A4dU5sWVpsanJYMkhWYTZJOWJseWE2Z2owbGdFcC1qdFhlLXVsaFJrRDkyb1o1LWVNN0VOTS04dTZ3TzNQTGFXa2gxY2g5bWpOazVaT2JOMDBuNUsydlJqaW5tZkw4UmZ6Q3V2cDlEVU5OdWc?oc=5",
-      "published": "2026-12-21T17:55:13Z"
-    },
-    {
-      "id": "0991e1208e30e4c1",
-      "title": "بسبب كريستيانو رونالدو.. تسريبات \"تحكيمية\" تثير الجدل قبل نهائي الأهلي والنصر في كأس السوبر",
-      "source": "Goal.com",
-      "source_url": "https://www.goal.com",
-      "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxQU2s2QTgyeWs4dUhNRmptR2UyQmdjSUxLeVQ5VVlPVko1dkRGOGlWSFc4dC0yX0hLSmFHZkdEWm9SU21WVEQzT0VZSFd4d250WWJWbkRxNVNCaG9qLTE1Q1ltTU9nblZGYTBDcXAyRkdWdkhHQkpJcVFLRlF4STFKRzJtcWJNR0ItenRkdE4xLTR5eWREczFIdXltU1dMTGs4NHMxVWgya1R2b1lXZlVfNFE4LWdFdnRRMGtueXVSZExJM19lVmFrTDFfMGNqNHJBUEpHbXZJdG5tVHY0SmVMYjFtNGNVSkZmMm1kUUVCbmJkSkVZWHBHU2JSb2JyWkg5WWhPOThTQnlBdmlpbnpKYjNWY2xOOVNVNEY3blJFNjA0TGFZWmVFbHdESENnVVVySEJXUUVKWURvWTlJZEp4WllIYVAxdHNSb2ZTczZFejhZNzlmWjB2cVF0U05DSVBwdC1KRzZUOUMwZzZjX2QzY2JQLWpOVy03NUlLV3NIaGNrWDU3V3VBVW5VbWdXVmMzWmJwbFJjd3pSZncwRTRuQk1DamlHTXNQOXc0THlWTFQ0R0ZkRWwtRmZSRGxOQXFoYWlOSDlQdXhFTUVNYnUyYlVXZ0VQQjZhQUwwc0FFOXpKZ2lvMExsMUpkbGV5VHhESUU5WA?oc=5",
-      "published": "2026-12-21T17:39:53Z"
-    },
-    {
-      "id": "0c883ffbfcd39dfe",
-      "title": "📌 ما أسعار وحركة بيع تذاكر نهائي السوبر السعودي بين النصر والأهلي؟",
-      "source": "الشرق رياضة",
-      "source_url": "https://sports.asharq.com",
-      "link": "https://news.google.com/rss/articles/CBMi8whBVV95cUxOWEdJSTFxRlR5b0JsOUpjT3JLQklRMW01YmtMQ01fR0xKZ3NHdW5BWkNTclQ0a3NIcThuY1FZNi1nZzNJTGo3V1RLd2x6WWYxQXRPbWdfODZaTWJsVHg5WXNEVkdiaGpXbXpmWk1yZjM2S3k0R19TMXBJUU9GYlJicVVSc245YmxtUjlHTzd6N0w4MklMWlJValp3Q0lFdHR5RzNWTXdIN2pCdnVoRENCdHd4VzQ3b1FubkdFUFNMUmZQSGFNc3czTTdXWDlNOFR5SFItMk1ZQ040elV2RkdMNmo0dFdWLS1VSnZWbk1zT2xvNm9YbW9tb3NKbWE1b0Y4SnlYazJvaGYzdjhTNDNaZmk4MUR1ZlRZNlJydWZlaDM4dmd0TTJvOVB3M1lhU04zbUFabk1paHB3UjBYT0RVa2dubTJEbFJKZzJNeHZBamxiNXRnQmltMEVZUW5wdUI0U29wRHE0OXAyMHQwV2VZNjlMZmNtWEcwVkx5cnM1WmlkeW5QNndmUm5VN0JjdUxyRHJkM2VOZ3VPWmJHc3A0QTVKZmxLMkZmV1JMekxKakp1N05vTnU1c1BuVkRPQnVJS1lsQ3dJc2FQc2FGMXVnbXlsZXNQanRpd3Nub1RHbWVhZ1o2ZnJnSnVZVFFuMHRvbTN4eC14cVZGOHlmWkZuV2J5bGpsTzJlVGl6YjAtQkM0ejBqQ1A0Q0hUOTY0TlhqVGtQelpxb1FEb0p1dHlYRVJ3eXVNTmo5cWFUSWFlUUpSMno4azB6RXhUVl85V0JzdkdGMWkwVXNmWkdDcGZrSWVDdjhoSlktNWtZQjRGWkhuZ3p2YXVGTGN0Y1QwVTl3MWtFYW5SaWJKbUh5cXk5QjM3T3pwTUNQUDNWZ3pEZmZpWUtyT2FHT3lVX0RIY2tiVFM4RHFBY1RhT3cyU2UtbTJpd2E4Uy1BZVVidFR1YmJyQllyNnF6UTY3SnZORlFfQnNVZVU4QjEyQkFYOU1YTlF5dU45eDk2c2UzajZFODdlV0h2Q3pDR1JnVUlES3hueHZxUW8yY3JJRzhaeVpCZFltSlM5NGtEQlprLVZNampDTUNkbi1BalQ5UUlMaEhBLUhKOHEta2tUTFZaVFRHNldwNW5KelNqVVlFczZSenVvY3Vlc0hJbUJQTzRIR3BtUDY0QXpveGRsYnNRWFJfb01jVjdOcTBGQ2k4NVRvek4tNlpwNWdpMGtWMXo4TzUycTJWUVo4bTg4eXhabjg3RmlzVDdZaTBuLXVpaDZ3Ynl5SlpHQThsVjJyU2tzZ0xVbl82Y3dpVHU2c3JSZFBZVDd1Vk5ZZmp1Nkl2bG1yRzBJNDZYQzQ3bEhpTUtNRFBZSS1yWExHa3N1YVQ2ZmFtQ08xVnI1ZVh4WkctX0J1bkM0OW5LME5xcGsta1BSZ24zS0pmbm1VcXRiZWV2S00wMnBBdTFabm54RUVXM2NFRUV4VDFaTGtqd2x1ekpRUTAyQU51U0FnVHlOQlVxdmN4enRsVQ?oc=5",
-      "published": "2026-12-21T17:39:30Z"
-    },
-    {
-      "id": "936834fe465edd2e",
-      "title": "لماذا أهدى رونالدو جائزته «الشخصية» للغامدي؟",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMigwRBVV95cUxQUHdvRnp4RTd2VGdzcDY3Y25qd1U2VWpqaXF0eHBuT093anN4LXE5MzhUU0wzRUJTRmxiWUVnbXJHbi1zTXlrby1nd2t4bmljRXdGR2tvUzRJYUtvbHotOE05SE16TXE2dHJQQThscnlSV3RjWmk5NlhnMWtWc1F5TG9rUnpIYjFxNFJPYkszOVkxeHp6ODhLbnktbk9qY1lXa0RGSHprWmQ2UXhDcE8wZ3hqam4yZE12Z1ZpWXkxUkJSSndJN1BEcXRMZzhaTXRiZzlpOThRazJXcEJqRk1KSkVJNl9EZVp6ZVAtYVRPNXR4YnE4WGdSUDZldTZER2FORlA1dzVFbklFYmQ0dXJxRVljV3ktN18wRDJJUnVneVRxdVdIVEYySUQ2d0tHZEYwd3gtTE83ckpPcGc4WmpmRnNZQnQzdVF3M2E0b2RBT1RkTHdsYklZamZvN3RCZUVoYzBQRHFhTnJHWmc2Vi1zVi1PWFlVMkd3bVNkeWw4YWZTemU2d1F3ZXhiTGd0SVdCd19VQ2FTRTlIYzZmWW9rcXB2YmNWbnQyZFhnUVRod1RRdFFmUmxaZ1FnOGV3akgxcEs2SkQ1NENXT1ltNi1VQnhEbmhLUThPYzFrbktwYl9MdmxzTVNBaDVGRTZEU3pUZnVWT2dFWVJWWXAydC1MT3hkVQ?oc=5",
-      "published": "2026-12-21T17:32:11Z"
-    },
-    {
-      "id": "e4267a15f7925fc0",
-      "title": "مصدر لـ«الشرق الأوسط»: «عقد» غريب سبب تخلفه عن بعثة النصر",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxNQWRSOUNyUHA0ZTlwT1hERjlOa1l2ZWI2cVp6VGdKQnJ0a25xc0tiV2s1blZDbjRyVC1rY1JNREhIWnZBY2VscEpjUWdyeWoxQUE3XzgyeDAyZVlBWkJvX1hJa2dpNk9uQnE2TUxiSUZicVZoZTJhT1FhaERWT3dCRTBYM1U3Y3pycV92ZVZFN09MNnVmUGpqU2pjTHZkQmpNMHlmbTFVYTl5NW4tZFVnajVwNlJfME85Qjc1UlVCWWlXRVIxbjZYOGhlblVKSGFZN3lIMmxHY0xGRDZNNUI5RGNVOEphQWlvR3dOZlBWMXptU3FwQ2hFcWhLN0hhZWxIOWR0SXNuaThsYkZNMGFxTnlBN2J4aFMwNmt2T2F1VkR6TC0xSmRMSnpLRUpCZmJubmVvb1VtVWdtaGZLZWxfdWM2RklSZnVMZjlDalZEVmxJSE1CSDQ2RUlZeDVESGRsWXZ4cHh0VGlBQnBrVTVsZDVJTGM1NVJ6QXRpaFZsdDR1TDkzTWFqOEJtNFVfa0dleTYtaUhIbThoSlQ1bGR0b05ldm9NZElvNTdvVk5IY19rYTItNDB4S056eGFPUEVCY2ZnRUZUb01RNDhHaHo3STdRNlNpTVRXT2E0Z3JmMW40NHdJam5JdVQzMVJyTGFyakFZbW9SdFJVUnBGcGstWmRsRGMyTXc4bzRORXo0bHMyaXB6TDJpQkViRWVjcnpxMVZVMUI4LWVHSEtNOVhpd1dlQ1JFYktK?oc=5",
-      "published": "2026-12-21T17:23:41Z"
-    },
-    {
-      "id": "270d3e3e0611ef06",
-      "title": "حملة جماهيرية تطالب كريستيانو رونالدو بتنفيذ وعده للعراق.. ما هو؟",
-      "source": "365Scores",
-      "source_url": "https://www.365scores.com",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQSmo2aGVsX0N4RHVtWGp1NWVkYzhOUG5ycHRRdWE4MnZDR0hEYjI3aG43YjJEcDM3cFh2clFYR3JRc0NuNEVTUGhmdGliSG96WEZJeFVGTnRmZWphNGZZUkU5cVdPUGd2aUhIN21vVEVEYlFGVWxSWDFhT29PNUlEZGFDeGVhUmJBc3NpekstYWotTmlIQ2lCRGlMNWtEUmt5UFJxUV8tekllcGx6WEU3eVVzc2JId0M2cXlVMk9peDdtS2twdWhaY0VZakRxTG9WdDlJV0lJMW5hRjZyanpmUEx4Zkd6Ylh1Nk9XTnZ5RGlLdERUQ1poUGxhbVM3ME5LczBRUEFxRlJVSE85bmhtQzVFUk1zWHNQSm85ODBKQWJTX1R3MUc0aGhmdWNWaGJUX0ZOQjNuNlExT1hvMlJvcnpFdGYxUjhBMlh5a3Vkc0h6alpyZXF4bzBQdWM?oc=5",
-      "published": "2026-12-21T17:10:43Z"
-    },
-    {
-      "id": "9b6ed7bf5f3faf3c",
-      "title": "بعد الفوز ضد الخلود.. عواد أمان يخطف الأنظار في تأهل النصر لنهائي السوبر السعودي",
-      "source": "365Scores",
-      "source_url": "https://www.365scores.com",
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOU3VXdHFwTzk2M05jMUVyeERpWkY1clRxN2Y4aFdhWlkxMUR5c2lwYlFYam5TWHpnSnVZN2xkYmhac1oxMkY1RDk5RG53Y2lUejd3UXZMcC1MQkY2TUMxSmRZSmVIM1RlamI3cEpPTGtkdERKNm1GTXNfSzEzX25IN2R2Y3pXaGJPbGJYRDhVSUJFRF9pSE1TTW0xTVdjZEcyQllGcTJNZmlVRHpQanY0RWthN1dlMnh4YWMwSTY3Y2YyMTd5MXd6bFBKV1Z2S2RqMTRQMjlGMUctbDJuTFZxUmVfUV8wbFoxbkhBSldvaDBMWDFZQnlFWEVjMXN3UmFTamxsMTdXbF9xRXBLYjVFNGM5OU15Ni1PRVlGa2Fud1NmRzFjSU5yTjdFREVtMTVrSUZndXAtOWEyWWRnamxPNXhVNnVjSlE5S0p2SHJTcS1oM0JqX3JRag?oc=5",
-      "published": "2026-12-21T16:59:44Z"
-    },
-    {
-      "id": "41b1178b658a95b7",
-      "title": "فيديو: الهلال يضرب برباعية وينفرد بصدارة دوري روشن على حساب النصر!",
-      "source": "Kooora",
-      "source_url": "https://www.kooora.com",
-      "link": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxQSXNqTDMtMDhuZkp2ODNNTFY2ZEV0Wl9tMFBhY19qdm9xVGdHblBTcTRZMzRzMTJvY2I5VWFkZUZVQlRHV1lKeHZQcEdvQmY1Ny1NbDBfSXN2NERpNEZIcVlNblBEMlYzYnFfZXg1X1AwZVJJUzZIb2hwcFdrbmRXbGNTam1wbzhJOGo3a2Uta3Q1NlBNTUEzUTJIU3pSWkVjdVZYd3BycVlRbEl1bUZBOXN0SS10V0Y3aENXYmhNSEl5d2MwMk9fOVZxaDVmTXFWS1BlSWdVNTh1WDM5SEZGcThEdUpqSTA4anZneEc0M1BweTEtSlhBb0VYcVg1Z3lqZ0pNbHZLazJnN1JYNGlKQWtEd0tMOWJFMDZiVzlETkhFdURDRzJhU0JBVVRkZm5JSDdHYTJsVjB4TmtkQWJBaW1LcUFwWWdIVDd1UG9iMTZTV0Z3VU5FTjZJamV5djJVNFdhX05uWl9hczl6NC0ycDJaUnVBLTNINzdMRWpDQ2pfS196Z2FsZFVqNG53Z3JVRzZJZEZ3YVpRQkJjMHBHZUl3cWxIQUZrTGFBR1VsVTFuMkd1MmtBQUlMOFpJbDNSVWpsZUtEVDJwTlo5Wm94RUdHT0dGRzFTTEgtNm53dGh6VkpVSEdpT2hNWFRzdDBhblFLM2JPUFFqdldPLXBPZlM4VlY0RGlSN2JjZURJaHFoMjFDM3NUQ0pITlp1aml6X2FjY0k5bHNJWDk1aWh5UHBGbHNMd2lnV0tmSEVDcDRVaDlIdjQzY2hhLUR2VkQ2N1AyS0xBMzBLQ2g4MXVEZC1VZEQ0ZnhKSW50WHkxTQ?oc=5",
-      "published": "2026-12-21T16:47:25Z"
-    },
-    {
-      "id": "183ec91fc0fe8789",
-      "title": "طاقم تحكيم برتغالي يدير مواجهة الأهلي ضد النصر في نهائي كأس السوبر السعودي",
-      "source": "365Scores",
-      "source_url": "https://www.365scores.com",
-      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQX1U1UGpsV2l6ZUdWZW93aXFleUI3bVNPOTdlSVc4bENiTjNMdTFLV1Y4UFFTWmdUWWZ1R2NFbVFxN2dXQVE0RGZhbXJwSm5iSElnal9FWEhyd3pVX294V1QzQmRrU1BnaTAyZ2xaeGctSFVlRzIzcDlCMldlSVFiYlU4ajVma1N4dGhsNF80UktRaDhsWW81eXEwWGxRbDFvTUdWa0RUc1RiVGJEdTB3UEJJWFkxb1hFSFBMc0R3U0lIZWFFcWFaY2FHNnRxTW1hZDBRbm1OanNtWDZfeHRPTUtYaDlHMVRsNjQxd29CRHMtM01zTGNNSGxUSFdqOV9WNUcwakhZekxsQXhpMU53QXJGNl9TcHk3RVMwbEQydmxXQUQ2OFpzNEtVMnYyMXpQS3UtYjBtaU9xY2ZPZ3otOVZYdjItS1dKRmJnUktTRHhSQnhPVHh5Y1FOcUh2QQ?oc=5",
-      "published": "2026-12-21T16:45:26Z"
-    },
-    {
-      "id": "2d936ec2ac566726",
-      "title": "النصر يتعادل مع بام خاتون الإيراني آسيوياً",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxOQzAxUldQRGtYeTRLdGJZbG1WTkRrX1FEamp0bzZKYWp0TjJtVGJqVVNjcFFwcERBcHk2ZURHOE5ZcW9zRXE2OXZ6b1V0cWF6QTVFMVJvM0czNmZRTWl2LTNSVERBLWdWckx2bHNBcFVYZXl2X3RqWXFhd2dkM3VXOUJYM05zRzRQZDZSQlhmbDJaNW5MSS1Zem96MFVKVFBISlhTRlZYUzlJdVo0QkNYVXh4TjZ3YVl3YXBZbGY5MHR1VlBCckZlTEFhLThKQ3JRM0QwSkwxNEZOd0xiYXctMFhCcnV5akpQNkpTQWhoVlRhbUVnWVhsM1Npd3l5akYtTW1rQW5iaG9rck1wZ0YtMm5zcldtVlUyZm42NmM4UHBGQXRIRHpCaDBpUXJod09iYURobDVJYWk3VlEwZWhZTE0wRk9vT2hUN2JNc0s0dzdwT18zNDI1Z3NrYkstb1hMeWtUSnczQ1ItaUMyZHVyV0pnUGRiaVhnMXZoQ0xKOTMweEh3WWpKd1A1RGxocm9yUmtJX1lNZm8xaXhCa1dKeUhrekNrd25QODFUcF9OMmo1bVgzam96el9iQWRwaFQwSksxRkNSVHRWNTZsWHlLYlJ3NFB3ZmxJSVFBZ0pib09DRUR0bUpPcnI3Sk5Kck9OZWNIUmxHM3cycXRp?oc=5",
-      "published": "2026-12-21T16:45:04Z"
-    },
-    {
-      "id": "6e94869f412a8e45",
-      "title": "وليد الفراج: شعبية النصر في السعودية والخليج فقط",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sUU5BcG10aElmQ2tkVGtYcnlSUjRBY1YtUmdJVFRHV2Z1cDVFa2VBNDRSUEhJc3VMRDFaUGM4c3Zpa29vejlkdFRUcjBHNjgx?oc=5",
-      "published": "2026-12-21T16:30:53Z"
-    },
-    {
-      "id": "8555e7a19e9ab70b",
-      "title": "النصر ونهائي السوبر السابع… هل يكسر غياب الألقاب؟",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMisgRBVV95cUxPWEI1Z2Roc2NKaUxCX1R2dmJpSWUwZmZyZXBUR29HSXVHNHVqUHJHTmZidGVDWlFvVVl4RjRmeXM1cW00d0FjNmVXMGl5Q0JVbFowbEtyUndQRWpVTXVwMlU4RWZpcUl6ZFdOZkZuWHVuMW96b1hUc3VPOVBNdWhFUm1LX3NOWVNKdGhGS0JWRTNCVktEaDhvc3E0R29wdUNHaEhEVjd2ci0yVjNyYWJ6T2hmQ29oSEtkVlBoWGh6MVVkTnpmX2xhWWxqb2c4c1FoNmJ0OVl2ZkUyU2loREFVS05CYm0wUk5mTnlvSEp0M2NJSHFoVE12NFlLZTFNQU9RNVZ3dkNSVkdrNDFETWxCVUtTQXYxQ1ZOdl9zRTdSVkZHcjgtWk1STTJVTHVpZ1NiX1NGTHVxdmZoWk10U0dVLWE4SEdBVEtvcGZyNExJQmZQa0ZhX1NyQnMxUXdWNW1YVS1sMVJNbHg4NUNSSnJoQ1JFdVJ6RXpvUURPQVVkMjQ3bkROeWY0WVFRMWh1X3dra2J3M2NlNTk0cy1kLVBlQ1JXSmxKSEJiZGpLRG9SZ2JEb3Jwc2gyMkFsRkVHemJqZTFZUUhKODhjTlV1dHdCdWM4Vk5zRDc1ZUVIMUJ4eTNhSkR1RXpCa1AyV3ZGMFVRR2pFU01BLWE3bEpjZDdXdHVDLWdTWUZpa3RxcUFvMlBndlg0R2pSLUhtTVN2NDFRNGdIQ0hOZV92Z3BfM2ItdVJB?oc=5",
-      "published": "2026-12-21T16:26:18Z"
-    },
-    {
-      "id": "b22afc19ec3eccbb",
-      "title": "بعد خسارة النصر.. الخلود يمنح لاعبيه 7 أيام راحة",
-      "source": "صحيفة المدرج",
-      "source_url": "https://almodrj.com",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBCMHlISHZrS0JOZGNiYmZ5YTR5dW14eHhEb0xLSmN5MHgyRml5UGVDQ25jRjR6Rmstbmh5UWVWZmUxajNmdEZPSWpn?oc=5",
-      "published": "2026-12-21T15:59:16Z"
-    },
-    {
-      "id": "a0d7ad284ba5065e",
-      "title": "صاروخية الحمدان تنقذ النصر من كمين الخليج",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxQLTJUT05YNFJGbnpSZ0Jac2xZZVVPbEZ2Tzg4MkNsSzJ3dUsxV0ZrT0JWZmF4ejc2WW1hbm1ZMGVLWFFmQW03ZGNTMUJ0NTViZFE1dXFzQmZJRkZPamJPc3NoUy0tdHBSazJNT3VISGpqMU04cTdKcXc4YXlnWUYtZzBYdUpWZmFnbWdGSkY0cDZmUURqRGdDNE5ndnhQalQ4YUlCNW96Mk1JMlcySXltMWtwZW5xbWttSW92ZzFQekp1ejVrUlZGSnhHS0ZOUU9tRWRPNWJGekJCeE1rWVZDQzIydUlhZVlMQzAzcGtXNmhiY1BfRmtMUjhld29ZYy15LUcwTmIxaktidVdWbk1STGVTa2FtUTF6a3F4bnNteFNVeFVteWROQWpPQVNONVlPZVRZVkh3bTByWXB2VFlIZ1NNWFd5eW1vN3AwUTdZMDVETWFzSjNsRnBseHQzZTNBTFhpemZ6ekF5WTI0VEpSaEdza1RZM3BLQzdibFdFWU9SaGpVc3hpZ0RWZnFiYUZqLTFzWG9ydFNRbkZTTHBxMmRMWkRoWFpZOVRyN3MwRWhFY3lVSXYwOTY0UGdCZVBJVDZOR2tfN0Fab0hkOTJ4REVqTno2S0ZaUzhlT1RDQjFib3RhRm95N09PZFJDcDBwOFNHLQ?oc=5",
-      "published": "2026-12-21T15:45:35Z"
-    },
-    {
-      "id": "8e108e7c9283d422",
-      "title": "السوبر السعودي.. للنصر والأهلي على موعد مع التاريخ",
-      "source": "ملاعب",
-      "source_url": "https://www.mala3eb.com",
-      "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxOckcyNGNiZURjQ2FodGsxc2E1bHdBZlZLdDZTWFdZMW9FcGszdWpzUjBidTgycDNDTmxfWjQ0Wi01MFhJZkhJVGNwd0dxQWU4QlNKX1Y3WGZxNklPNkRQZlYta25kWDlrcGE1cWxfeXRIaVZWRndoOURvQXg1STdITmxPZ05zM1dGQlowaExPaXhtZ2RUS0ZoUUFzN25CT1B4TUVhZmlmUTRJNkw2bkxyVFVVLTFXYjV2bWlQMk1NVXBWZjNxVDFqMEFWek5TRVduczdJaXRVd1YtUkpRSlhzazRya0pYckFjOURHTUE0M0wtdmtkZTdkQVJtMFFxdEtSR0JZQWpoWFF1TGI4QzVsMVQyUVVZdk5VOVpQNHdDMzlJMGJGQ09TdVdXamlwVFlreFdOd3Z2NWlTMmJGQVZSTVhWb0xMOFBjbkJSOFc5UlBnX1JqUUZjTWxtRXZ6bjdwcGtEeFZOeFlMbE55b1FJUHVkRnRuNG5faUpKS1V6TWwyN3FUd0w0bHROd1FPS3RfMXR4WUNLQm9EMWg3MEsxUm9lOEhhU3BxbFB3SXNNQ2ZpU3dKZHhBMG9UTnZlT2trS0VjYm1yZzNjd2ctTWpiSzN6TEZYYkJSdkFlaDQxX2J4MkFtRm51SkhZSV9ScGVxSVBXdnF5Vk1KOF9LbEtuQVF0d3RkYVhKdnAwelNUcVZZZ9IBlwRBVV95cUxQd0t5TWI3SGVKYlQxNXFYa0paNTIzbFllX2E0b1JnejVRNzZCc0p5Y0FXRkl5c21ZVUFyZWRoWXNsSjRkZmJQLXY0UGQzNm9JT09jWkNBempDeFo4ZC1rellRdlkya1d0amEwcXl5VDlBTEpvVGZja3pDUGF5YlBZNkdRVGR3RXpvOS1wSkFlWTBwSXh4alNDdm9hRkRXckdWNlVjMUhKQ0l6blJkZnBYOEVpdWliVjFuWEZTSGhTRHdHckFxZ2dmUTRidUVWeU9DaWJZaGpDOV9hU0N2SEhFeUVWelRIZ25WZWZITUp4dGtUb0pyc1k0T0NLbVlmUVg0cjBocWtpdzNuYVBFQ0wzdl9ONmpFSVF4Qzl6d2o2bmNSeFNPUFJYbGZXQktmZUxTR19CaFhGZkdEN3pIN0NqOWUxaTlDOFRra2JDWkpCSURHSGNtMzdqb2diZnYtVm1hYml1NDdVck14Skd3WGRLUXVqMzhiOWlkRnFFTnNpaWxVXzhFQ3JORzNwRUJKWW4yeldLS1JrWGNfNjFTQUpWOHVUaXBwTTVmWTFKZkRZMER2MzRLOVZVdTVVb1ZsSXZ4VjFnTmxkTlJZU0dsVGJNaS1IanpSNUUwNnBJcWlnU1diSXhuQXd1THlDZmozT09iLTJFb1NzTHRTd1Bpb2RuRFdPVUxNcTJUMDlXTkNZT0hFRkdZVlFB?oc=5",
-      "published": "2026-12-21T15:40:36Z"
-    },
-    {
-      "id": "64e1b35824641274",
-      "title": "الأهلي يستعد لنهائي السوبر أمام النصر وشكوك حول ميندي",
-      "source": "صحيفة الوطن",
-      "source_url": "https://www.alwatan.com.sa",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdjJQRFpYNDU1aGJLMlA3T0JNemZmRWRBMTVfRlN5UGp5eDc5N0FIcmhacW1SUWJVOXMyaTdQUklEaEl6LVo4R0JlZnBzcHNHYkJrZ1NIX2MzWElKdkFiTVpMY0dnZGxlRTRENGMyeXB5dERIaEx6QTN5NjlHbjA3aWZRVW9TWTIyUE83azhodmNHUHBPak9vTXY1Zks2eXRYeFVmT19qMzRqT0JNT3o1X3BqdWt6Mm5VUVF6VkcxalpBdjFnRWh5WWRLb09pUQ?oc=5",
-      "published": "2026-12-21T15:34:45Z"
-    },
-    {
-      "id": "df2d3c9b09c3135d",
-      "title": "وليد الفراج يفجر الجدل حول شعبية النصر وتأثير رونالدو",
-      "source": "www.winwin.com",
-      "source_url": "https://www.winwin.com",
-      "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOMlVYaEV3UUVKN1ZoTkE3Ukp1dzdTeHRRRERMTFNmVkRjeVVlRWFTckNPWUdVRTBMaXhMaVh1Tnl0T2RxcmRhUHIwWlRsZTlUVjMtenZTVkZqREFJOW5EZHZxRW1ST2hnR2VJRzc5eDV3T3FJNWQtWk9ZVmVsempOSGVTOWhqMDY0bGVHTkpIcFN3UDlYak9VTk1weERUSk1kazdYazNzTWdWOFVURWZPaFNCZ0dTQWc4dk9Ud3NWWURzYjQ2TVNwb1JDeWhpVXpLM0dlSERlLV9WNjZhSXo4d3dYU2NqWXFuV0pSVzVDcjVTd1YxeWJ0bzBHVGppVi1tWE1oaG9MYXowQnpDWGd5ai12aUp1ZHV0U1poak16ZnpmUEFYVWRvSEtpejkxcVBVMXcxQ2szcWNDZGtid1FyRUFBazVtUUtCVkotUkd0SHI5Uy1iZDNXVlAyMmNmblJ2Y01nR0Yyc0hidjNDTXBFOVlnTzJCeEtjdXdaQUJuWmp6c19JRG5SS21vRFNHNkpFUkp4bk9ua005ZTJPZmJpWk1VMFJVTnR3aFFkNnJoelNfTXE4ejNEcFpEOFIwcHhqMHZSVndlUzhFVkh0V3RjemY3c3ZiN01yYXlIb2htaFlGVjQ4VzJZ?oc=5",
-      "published": "2026-12-21T15:29:37Z"
-    },
-    {
-      "id": "ae54f29d0b8287c5",
-      "title": "\"النصر قولوا قولين\".. لقاء طريف آخر مع الفتاتين الكويتيتين بعد مباراة النصر والخلود في الكويت",
-      "source": "صحيفة المرصد",
-      "source_url": "https://al-marsd.com",
-      "link": "https://news.google.com/rss/articles/CBMiugVBVV95cUxNOV9aY0pRTVNod09NSUNMdnhRX2VEYUozQk5sZjZLODBZWnJsb1Ffb1VSU1E1TmFOeWgxWlZ1T2xHN3ZUTWFWNEdQODVzTkRDeEJwTzJPN3BKdFZZUkUtb0FNaDZHLWY4SVJoVHZtMEZCQ2ZEWExHT05US1ItZWJEaEs3eXQ3Zi0teU9Db0tIZk9fakwzbHNzakQ5SHg4dFRQcmlMLV94WUM3Y1BZSzltN3NsdVlPSFdZQmhTT08tMEtMRWRFemxfU0dVeW1lVnQ3aUlyN2JoR0s5SEdpcGVjeDR5REJhNHFOTmVVeWZQSmxmaWpuUHp3WWRSMUFnZVBBV2hrdTZ4bzBJWlB5UDR6YzdNaGF3NWlwT2dudHFSNW9vM19BaTZOSkdKM0ZoU1ZBdDE3MnBlcTVFdE5uY1N2cWlOdmdRd29HTTlaVlpNWUVGVlBxME9VWHFBTUVfcjBZbXh3VEU4bzdBamFNejQyRDQwRmZQWFptWGFsaU9TODNtQ01kbWg3XzJSazFwZU9QaklDMjYzMWFFMVcyaWFnLS0xYm1WbUxUd3I5Wi1VTWdDZ1N5c0l6Skx3eldxaUlpN0NYMkx3Y2UxeTdtLTBCb1Y1RTVCYzNBb2xTeU5rSi1feHlrc3VUVW5rcmJBN0ZaMVgxdm5xUmtUTmYtcjlJUElNeUN0UllDYUVYV1lmX0F6YzdhcHhYMXVjVEtGYkxDVk5NN0s3WnV3SUs2TTJQV3RJSFJEQlNZUUo5VERPX2pnUGR4US1SUGgyZVhpMXJEa0VxaUN5NDdiWndpUEhtRmU2WGlPS19uaTkwNUZuMzJyTUx0ZXd4MURlQTJENVhxUng0cTZwNTFOdHBEV1NrV1dTNDU4MUtianhQbXdCZ1VQckp4bWFhdXhmQXlqN3BibGYzLVNuU0lfUQ?oc=5",
-      "published": "2026-12-21T15:20:31Z"
-    },
-    {
-      "id": "a39b92497b337696",
-      "title": "\"من يبي لاعب عمره 42\".. الهريفي يشكك في مستقبل كريستيانو رونالدو مع النصر",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLSjAxamhjdElhOE5pSjd0cWpmQURmR3hmQkxGNEVMSVhseV9VWUtXUDkycFNjN04xQnhFSmlVamNEYVZTV0lIVWJnRElOYmsy?oc=5",
-      "published": "2026-12-21T15:17:16Z"
-    },
-    {
-      "id": "11e2295000a7e1b0",
-      "title": "بيناس: فوز الخلود على النصر لن يفاجئني",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPS0pKVTdvRHQ5ZVJjNkw2QTZNS3o5ZzVMeGxRaWQtRU55R0JibjEwSEd2R3RpekVZdUxwMkFvcTFqZmw4c3lBZTJzUHNKMnNOandIamxIYjBCdFhGZW9Vc1c4U19kVmJMNUhQQ2xEVF8teVJMMFJXWmZtTHYxN2RWYjFUR1ZNTXhLbExJY3dGZ3FTa25ESWdSazhDRy1QbUFySEdCOUNLWVBYaEZHazhwTm0zTmRfNE9JRUs0U3JBQ2lDMGlPMnNpQ09VUXFqeTYzcFh4VkQ3WW9QSER5Z2VzUnloQWUxZzdNS19EUHBDcGo2NnRIQ0xkSzBGeTBLSDNMY2x5clR2U2lLVG1oaXNiYmtNSWM0emFEeVFrUEJRLVlTMWpTamRLd29sSFJTUVlFMy1qSnBXNW9vOHk4ekFTRk5IYlV5LWltSDF5QTlMMld6cHFxTWp3M2hNS3c5ZV83cGx1Z2o2TkZFNFVFUFVzWmRSLXpMMmQ0MmE4SDNoakItcURQeHItUmRhbmg3cnpoTVNQZ0htVmwwc1o1dEZVWWVxOHVzc0tmWVl2d1czcFVvWVM1R3FPRVlIa1lsdWloVERHNmlQcmRRMEZoTWh2Y2JRV0E?oc=5",
-      "published": "2026-12-21T15:05:29Z"
-    },
-    {
-      "id": "de539368809c03f9",
-      "title": "نهائي السوبر السعودي - ما موقف إدوارد ميندي من المشاركة مع الأهلي ضد النصر؟",
-      "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
-      "source_url": "https://www.almashhad.com",
-      "link": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxOWjZiQ2QxbFJ4STJOZ2NQdi0yZTFJam5QMXFvdmJHd2JhUFZzckRnTW1zVndobzl3QXcwQWVNTkVrSEZ6SVd3Q2FrS1dTcEdybWFJVVduOHdsU3dnS2F5MFpjRFFGN2hNRFRRdnA1Z3FRcGROb1hTT005LXNuTXBnOGRMX296NzEyVFNYay1LeHJ3Vlp4dTNBTDJZRUNsZGFoM2RCUFh5NjhCSnhhbzlVMmVJQXBxZDE5T1B1OC1nc3Zxc2lvUW94Y0ROd0RoTUthUnlVVWJvcHZ3QmhZQmNvY2M1aEVsWF9aTC1hTG12dzZvSThhSzVxQndlWXljWExfa3FvaVJQemwxWEJCOTVSazFHeXZ4azhqUXIzRURaSGh6MW5ZR1AycE1ieXB5eEtlWHdlU0tQZlp4cHZBQW1Rbml5OGthVURJQUpCTTNqb1pxRWN4M25fVWlKQ0VDbDA4M01uaVFZM2Rkc09sYkVMZ0JOQy1UZHRTUldBTVY3VXVpSXpFQVJpZDhzQUFSWmtJUkpPQXFoanhLZ0tmUk01WUtpdDZwWW1FUFRXT3FSTlNnbjFacnhpWTMzT0RoNmVIWnVzd3l5bVFOdG1TZGJGRHptN3JLMWdPeXJJMWlKOUs0TWUyeThDel9rTG4wY2s0cFBoUDFtMnBfTVFyZlJHQnhkQnV2dUtpNGc2UU5fSEZ2WXRaYmNOZjU4QlJ2OXRfQmVQNDlET3hFU2FVaGJ4MEw1OVQ4YkUxSVRJb0R6WXVvaDFUbDB4YkU5dXpwSEtNbHM1UEU0MkZoYXY3NjRVNlNnTS0wZ0JmYl9HdEZ1WdIB9ARBVV95cUxNcTNac05QLXE1cFFNcUgzQTdDSEN1OGFZbHA3N09OR1FwYTFwbm5McU85b2xjLUJWdFVPWEZpbGZhMkhveFpqamRSMGhPeVFUb3V3c0FFN1BCTEh2XzJrdldQbm1MeXdWZG9VVHhlcW5lMmpUN1BGMl9RUV9YS1lzNDVjWVpCWTBTLVpRU190WTc5NlhWMDhKMGpwTFYxaGg0dG1QUTFEN2hBWjg3Mnl0ODdKaFcwVDdHdl9odW41c1Rhc1BpMHlkcHdpUWdiNVJSeVRhaDBKTWpJWU05dkZkbDVtT0JDSDc4MG1VZXBScjdPTUNIODRNdThkeVQtcWFHN3lXYld5NzRoOHFabzFvbHpOVVcwUk9kZFgtNVQ0ZlhZWFpDV0tQRXdQbkE2Wk9NTzhIelJrNk5yY0RQM1BkTTJmdVBYUzZNY29WeXVmb3AyeU12SnU5NXNveW9wcEozZjVXWUNtdDVBRC1TWmhTeWlNSnFBeENpOERhLUgwWGNKV21COEJFRVpMMDRqcjNHN2J4d0ltTWdVQmNNN3FlTEdmVXJORy05NTF2dWM4b0swREF3Qkd6ZUZPRXpXd2NXNVlmUWswd2ppSFJRb0NJR29peV9WTlRlbllYdm5lWHM0ckhmRElWUEJiQllxQm9zVEl6TGtWSXJKb090QjRxZjZZMHN3ejBiVkstM0VwWlkzeTBDNzZqSnFaOS0zdzY5cXFYdklZbjl3MUE1Rm5xQ1JsTWZoc2RVWjNPS3hXbElwQURsT0lYNU0zT0ktVE56QzkwQl9kZ1ZUcWViWGxDRmVOQzBXS1d3RnllQ015VXdQa3ZC?oc=5",
-      "published": "2026-12-21T15:01:26Z"
-    },
-    {
-      "id": "91f32492b01ce997",
-      "title": "بوسيتش يحسم خطة الأهلي وميندي يثير القلق قبل النصر",
-      "source": "365Scores",
-      "source_url": "https://www.365scores.com",
-      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZHg4bE9neHdnMWY1S3VGZmlTamFNWU5oX3VacndZZzFjdU1KRE00blFuSUpXYnZoWDUxUlc2Qy1HOUR0RjJjT1FQUlNjYmlnM2VST0FGX2h5dTlaQUJzcE9oaHliSDFYbjJpb0ViNDA4a3BKeGwyczlOWmtCdGJJNDdDZF9IRkg3cEpVeVlPYlN3U05HQWhsR04ydndFbWM2QzZaU3dTOXlYV21LdmVxOS14bjQwZFZDSUJfQi1GRjBiNGEwTVRSUnBSTFZQN0dPcDJ0UWQ5ekstUjJUR0F3MlRjN3hwaGhGV2d3N296QlZEVHlOMzZscjNqNjZYTnNMOTBWR0JMZDc0aUJ3SXk2RFh4OUVqekJ0ODF0Nml5UjBMejdXQkVOb3c5aDRHajFTaWlCN0hzdjBiOWVjajI0b0xsbGdsMVJ4ZzFabmp0NEJhQXp2Vnh3UUkwcFpOZkk?oc=5",
-      "published": "2026-12-21T14:59:00Z"
-    },
-    {
-      "id": "f4bda8f8f184bc67",
-      "title": "\"هدف مسروق واعتذار\".. قصة قديمة تجمع رونالدو بحكم نهائي السوبر السعودي",
-      "source": "www.winwin.com",
-      "source_url": "https://www.winwin.com",
-      "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOeDg5bHFPUjFDZ2lvY0pUbTJ3dWtBLXJyLXVaUjhqVEhQd09BUGxvQzlWYkZrWWJYZ2QyQzFSVm1SQXplNjhwZDNFX0o2ZjhneTY2M3FIQ3Eyc2QyT1NGcUw1dklPTzVuUVE2V0V2c3JPYzRKSmRaZnpZRFdIN2liVUh2YldJR3BZZlF3THZWM0VLbl9ka1I2MmZfS2p3cDdhaTVha3RzNkRPVFRHYnAtVzJkTXM2bVVDY1JBS3V1RzNIZm43VW4tQWRfcUM0aWx6eTdES0J2OFMyamtjdEdwc3JDSTVDcHN0aVBtV0RWVk5PVUk2QUMyVldXM1RLM1BTNGUxOXZOVy0weTJ2blk4dS1XSlBmbXMyd0FiS0Q2S1pXc3FqemJDVGwwUlh3Vk5vNk9TeHZuUmIydzJwYnQxOVJ3YTRnQW90V1N1RktlR2tHcXFjbjMtSEpnd3dRaVJEeE1kekp4ZzEtX0RVY1hTRDNmSF9NTGVrRi0wcWtMRUg0V2g5UG9hUk5xUUNzTTFpakhmRy1aOGtjM1dITGRIZzRHSk9Eb2J1NFZLYkpZamF1N3NUY0hYTk5MQW5ZRHc5ZGQ5QlZra2VJTlRwZnB6MUlBX1VNbzBQeG1HVHhJS3hlb1BoN3NF?oc=5",
-      "published": "2026-12-21T14:56:35Z"
-    },
-    {
-      "id": "0422a45bd5d603d1",
-      "title": "جزائيات الدوري السعودي: الهلال يتصدر الثلاثيات... والأهلي والنصر يتزعمان «الثنائيات»",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMivwVBVV95cUxPYTRxSmVkRVVYcDJhdjFwLU5ZbTdVVEFRWE5weE43R2FLMndrQ3d3Y3FtdlRCS0xwV0c1YXZZS3M5d1VPOWRZalF0VE5ubUllVGduMkZLbFN0QjYtU2tqekNRcUhabjhSbEUtVGstUFNzZmRXMnZDS0lqN0VMYUU0N05DMklyUlpkNGVlZkFsRnp4anRiaXc0THd1N0xlQ2JRbnE1ck1EMnlGMXY2U3REX1NiU2RqRDQ4WEhJY0xZUDlGRGRwRnJMS2dZcWFNOEE4NUZoR3d4clZBeDdjUVZSb2ZaQTlBa2ozcHJXQ1ZHb1lWM2d4ZDZZWmlETHBMQnZPM0xxNzF6d2ZnZG9SSjlQMW1kTzB2cjEyMlJLYUs0b0RKQVlPTGNPWTBMckJUalRhYVBaeEkxdWVzeXd3VWxEeVZUUy1wZ21wZmdHUzdEck1lOWlfajNnY3B1bW12N01JdWVIRDQtQU5MNXBKaWh3Z3JCWmdRbktBT0JFam9ndTdmN1BuWXZ1THFJUVRvQVhrQ3lnbmd4dUdvel8wSTN4RzF4SzlRdnYwa0RsR2JldGVfWk9GT2xjLTFkUWhPVl9vTWxBeU9leWhHSkpVQzN0NUxyQXA0TlBfOFpuVUhtSXVybDRfUGtrcEk1M3pxdlc1YU5VTkFfcGhmMDc4NzJ5M1lWaG0xazJFS09wSTJuZ0NMX3JLa18yN2o3aU5vZkFnWmt0emR5MXM5dGNrM1B3UTZaUWJzWVZTQnZpX2RoTGk2a0ROVVZRX0JNZjdhNzN0YVdLZE5jMmU5OVJwZTIzSTVXT2R0NXRVZWtReUs5VnNHbzRUMTVMOTNUVmNTUWlNVG83YURIRENobml3eWh5LW1HN3VzS0lLaHJIUWJGbld2c2xBUUlwZllKQUo2N2hmNWlfZnN4TDN4OGwtYWFB?oc=5",
-      "published": "2026-12-21T14:43:23Z"
-    },
-    {
-      "id": "fb1b4bebde7a0667",
-      "title": "4 ملايين ريال تنتظر الفائز بلقب السوبر السعودي بين النصر والأهلي",
-      "source": "الشرق رياضة",
-      "source_url": "https://sports.asharq.com",
-      "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNdk5IR01fRkRmMnJJQWYzZzAwOWN0RGxBVWJ2cWE0TXMtMU1abG5ZTlFFYXNlbnBmUWxQbFlSOUNvMFZMZXRfQXlCVzdMdDI1LTg1M1JFeWJ2SFAxVXE4WTZUNEtSbWZXTk1POUpEcHVBNVlPcEc4N1I5SWVpRldhN0ZFem1kV1MyMXhvMXdkWEJzYlRNdlpzM1BXS2paOXd6cS10OXUtSU1aYzlSN0lFWXUxdWp0cWpyVnpRSmFrYWRRZ0xCSGRqazgtMFVJR1dWRHFiOGp0RnloZmtIWVlzcVNyT25SWXJxa256Ni1Ea2x4d19HYVdQd0tBamZ4alF3cngwVkNXRjd5eGNWQ2Q2VkJQaFRtcVJVZDNVa29manZYeFNYeGMzN1VqUGhuejJ6eFQyeE94WXh1c05fd1d4cXJTajAyNkNuMTZKZDdld0IwVVIyRl91aklZNjM3dThzak1SRndvdWJYR011YXVQUWd1TlVnY3gzOFc5VEEyUklJZnduT1AwOFVmbzI0OG94aEFHZEYzQm5xRE16X3NKTmUtVFlOY1d2dDBHVmYzNFdIWTlGSEdZX25QdkFIbFNlNUY5bmlPYl9oT0t1Z0toMTV5V0pwbWgyeldZSnVtdFJ3M2xzRFV1d3JSdTZEUDF1M1FkckdKMXZ4bENnZmFOWjVNTGY4WmdfSS1yU3o4dHEwdw?oc=5",
-      "published": "2026-12-21T14:29:26Z"
-    },
-    {
-      "id": "a560a9f3ded2d21e",
-      "title": "مدرب النصر ينهي الجدل بشأن مشاركة رونالدو في نهائي السوبر",
-      "source": "يلاكورة",
-      "source_url": "https://www.yallakora.com",
-      "link": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxOQ29YUHRyWkxLOHo0WFNoS2QyNXNhM3hZWE1DTjFuSGhwc201TTV5UDFrelZlcHNJa0pRekFqODFOSTRIaXdZQzlseHVOaXQwWmdWdkRodG5GXzB5YkFkeDY2aFE2NnFsMUNPVEdTTmhTTGFHUEJlVVhkZ0V5ZnAtZi1ZY0Y1UWRXT1BiWmtlTXdTSWVWTG5LbGZ6RUxRM3Zsd2YtNTkta19mUVdNNEFpV2dQOW9ObE83Nm40cTVBWTNHUXdGRExaSVZNVWNQVU5BVGQ2eHBsNlY1Wl9RWE05Z2M1Q1JacDB5ZHRhUGM0cWhOTlJpUlNISk9tTDB1Mk1JUkRjMnNGTGpSYmxWZ0EwVmtaTmJuNWlPbkcwZm9ZeWNNb3d0ZnhuYzBYQzJfVlpDWDhGWTYxQzhNUDhxemdfTG1RcFo0QnU0ZndQdi1fdVdhc091Z3d6cU4xbjNDRFZVOF81M2JSVzN4Ty1sYndVSnkwT05aVnZ0VjRlZ1JmMk1xSlQ3Tk95OUE5QUJrOXpsTTZGVlVUVUJoR2xQMjMybEVkN2JNY0xyUVZmemZtUjBTNEg1NVF0ZjZ1SXAtZl83Z3YtT2U3a3dYV3cwRFQ4NzM2WG15dWd5bXd30gH8A0FVX3lxTE51ZUxVMVppWG9wZk9hLUVmX3hYeWVXSGNNdzNBdXhpMHlMTHJ5d2pRSWFEREZKUlRzWTktanZyQjQtWFYxYmEtMndFdUxBd0haZ1JrQ21aTl9iWFgxQlpWQ0RjRzF6R000bXFqVVJ2d0txZ3BPa3Q4blIyOEhUeFRfeGplSmJ1cXZJX0U3VHdKMEFQMTdnODVTenJHYl8xWHJsMk02YVBqZ1BIMTlnenMzMW9USzk2WTFUejB3THlxRkdQTjlfLUZIN3I0SWlQcG9hVTYweE44cEN0MDVRQkJfWDdKRmt0Zi1YNU51Z3BrWGJzeWp1enNrc3c2anJON3dJemVsTzNjbE9FSnlaRVVTNGlUeVdpNVlkS2F4MUlnaVFveDlxdlJ3d1NtOTJxNmZDTHZMMWFuRkVBT2prV2IwczVBZl9ZckZ0Y09HdURtYlZCcUI1a0FLQWx1Wlg1Tk9NTk9ZTDFvZldfVGpNb3VoV2xyeENkWUJIeEVMS1Exc28wZ0VlQ3RmQ2ViN1RnbFQyOENMY3M5ejlQMGdTUnFubGV0UTd2MWtNV3kydmZjcG1wR3BnT3BZN3hLSEc3dGZvcjdhYS0xV2xjTGlmSTB4N1EtRlI0XzlNM3dZOGJ1OVp2eDFpcEh0bEhMSjdVTHpLMFhhTGprZjNYZDA?oc=5",
-      "published": "2026-12-21T14:11:00Z"
-    },
-    {
-      "id": "3631f9dfd381f79b",
-      "title": "ميندي يثير ارتباك الأهلي قبل مواجهة النصر في نهائي السوبر السعودي",
-      "source": "الشرق رياضة",
-      "source_url": "https://sports.asharq.com",
-      "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxOZWZGOEVkUmlBVjFnQzRIczVBQThqVVo3cVljSS1iWGlWM3JuUUVSUmJuenRlaUlqcVE3cHBlZHVpYVR0Y2tTLWNTTFJGY2JiU1BJY1hkbno0OF9TMVVzMnBjSWlmOVFrVU5IbUFNYTE2U3JmM0lCWVpfRlpoZDRMaUp2a2lQT1pJMnByb2p6ZDllZS1Oc0YwZmVsTVlRbGx3NVZsaERoaHRTSUpQeV9saVVwQlRnbjRwc09nVkZhS2o5VnJCVkRTTzd0ai02MnJKRjJkZEpNdTlsZnd3RWRnWk40QVFLY1BtbnFtbnVSaVFjRm1vT2ZBLTNGNEZlQVJkZXUwRTlyZE4yV0M1WDJVOW1wUjJxX1NSX0xCamJsODBDWWM2RlJQVlRQVTVJNnZYZHNnck9mYjlQcUttdW9ibkdJNktkeGhWX1RfN1ljRFRxSjVCSUlZN2dqUDNOOFUtM0VpNkE0R1gxMmZ3QjEyX0FTb2V2MDRMcUFTbkJsS2ZMcm1WWmxoMVY3SFljVkFlekRBV2YxaGxvb3JFaW5tVWlsZGVkTVBIZ01wZGJ3d2RNaGlNZmp4Wm9tZHoyVFdVVUhQTjZ6WTRsVk9JcFloNjBPQ1o2b3ptUE5NaTFPVGI1WThnY0xPTkhMS1RpWmZyR2xz?oc=5",
-      "published": "2026-12-21T14:02:50Z"
-    },
-    {
-      "id": "55081d6ba412751d",
-      "title": "أخبار النصر اليوم | جدل \"شعبية رونالدو\" وبوستيكوجلو يورطه بعد واقعة السوبر .. ورد قاطع على عودة سيماكان إلى أوروبا!",
-      "source": "Goal.com",
-      "source_url": "https://www.goal.com",
-      "link": "https://news.google.com/rss/articles/CBMijAZBVV95cUxPejdndzlLM2dXZHlQN0pEZEZGZER4QlluNTBUUnlhOXlRdVRBTldvdkk1R3FrT1Vxd2I5YUxKZnQzWFBldFpkRm04ckdOT3FvaVpWanBRRDhYcmZ6eml2RDNxN3hCWlhqamJkYTREOFNkekNqZTZsNmxzRVJMUlROUThNM0lTc2t1YUNTQ3ctZ3Y3dGM3T0lXVnp4R2FSTHhPTExabzV1YktkRkFSQi1YRGViekhfNUxoR0l1Z2NWWTVQUlBjRjNiSGkzYjNLUGR4ald2YkZZdXE0NlQtRU9CY29veldnOVNzWHRsNU81c29aREVXTFROSElkQXJMTVRLME9hMVJ4ZXM2T05ySE1aZkNMZVV6NE9wTEZyWFlUeDROa3RBTDltamRoMWtHYVNVTTRwbElSNWJVTmppSHBFN1plbXMxaG1Dd3RkaENjSGxldm5JaVFIQkFRWnA4UWM4YnUxYWhkdzNsVGJEUTI0eS02bndiZUxmUTg5VzN4UGg4aFFMQ0hNazd4a1JGbEpoTlZIWmJXLVU5dEgtcVY4RGozZ2o3dFBISVQzTWhKZW83Z2NsNVFfTW9xUDFnQWtFbXFDRnlCcmxSUS1pZWtoeXRsb1dMaC1IZWdxUERMX3l4MGZNRWlIS09ISzVSVW1WUWRjRFBiSmttVHk3eC1kVVd6d2EzSUdIVFhRWndpUU94R2FNYU9pZUF1VFVObWs0akRJUmp1Y2UxM3JnSHhzUlU0WDF4aWNvWWVNZ0UxV1REdGdPV2h1YmhwWm1RdXZLYVppNnBoZVM5dTdPSXFUcnhaTk94TThxLUl3UnlLclRoOTc3RlZlb3Z5X2lCb2pIcVoxV3ZPcWxUc0RBYnZaQ1ZnWE9iNzhRamZYeER1U2ZrVElHV09TRk82VDhRcjNtajYxTkl6OWN0Tlk1VkhueVNPS0NiN2JVSHdqUVQ2bnFxZE1ZZ2RNSENiSXE0cEUxSkJpaGZhV0xlay1pYU11Y1BJVnpMNTk0d0xkNkNleFRPX1JrbFBLQ1VqV2I?oc=5",
-      "published": "2026-12-21T13:41:07Z"
-    },
-    {
-      "id": "6bfaeeaba11bda1f",
-      "title": "ماني يقود النصر لريمونتادا مُثيرة أمام الاتفاق",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMinARBVV95cUxQRU4tNldKRnd1VW9CSDd6TXBMVWRLUjZrdDM4ZjZuZkxLaTQzSXB2bGU2MklwMWxja0gwRzl3cmxONEJqMkFTa25kdGlsZmhOSy1zNDlrMlNQQzE2NjdreHM4M0dVb2xVOUlaMGNwaFA1TkpCQVhlSFRLUnI0S29NbUxiTUx0OVFaQkhmSEFSRUtTRkt2eURPZDFMc1ptdE5SS3NLVGFuR3I4RnRmOVRSM1RuSmI2LUlXZW8zT2RJNlNRdHZOUjRFdWoyX1JoVE16QjgtZHNYOFF2UUtkcTRMTWtvTjNpSGltaDVOOHhpYldHSzg4ekt1dUdzV3MzSEhiaUF0Zm0yTGFQVGlsaGVtZndTZ1NBRl9wM19YTVp4aVc5MFZlNEx5U1gxZ0xUR2FjZ2Jfc3ZRWGlJd2ptLTE5bEpVbGstNFNiVzktSmhfSXVockhFT3lTQUJ1VnVDcHY2RGtKaXRzZDhhYU9Xa2h5dFJOakJOdDdYRVhmYmdoa3p6cWNxOEp3emRMdXhtdTN5bER2U3M4M3dFUmtQeUZUUnkzNkpwc1ZrMDlIa2o3czVXWGtvMFFvMm5fVGRabzVGT1J3NWlzaUtMQnc4eXJIWUF5ejUwX2Y2aEp3bnBLWjE2VUxoMDhVUEp5d2NKNlpsUU5OVmhhY1ZTaHRtYWpLT2VYenVoNWk4Uk1Od3NCVmM5bnpRLXF0dlZ3WlQ?oc=5",
-      "published": "2026-12-21T13:34:07Z"
-    },
-    {
-      "id": "6220826fe2994a06",
-      "title": "4 هزائم ولقب وحيد.. سجل رونالدو في نهائيات النصر",
-      "source": "Howl.link",
-      "source_url": "https://t.co",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2WkdVVER6SHR0VmpXdmZxSmhERFFCQTlFSXFPTGNNbGU4bW5vSm55RzdzVHZNSDF0bDAw?oc=5",
-      "published": "2026-12-21T13:33:01Z"
-    },
-    {
-      "id": "bd80c78a4d0166bd",
-      "title": "يونايتد… اتصالات أولية مع النصر لضم سيماكان",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOYkJiQWNEcnBYdE52MVRLMXBFaUlWbmpLSW1pLWpIdWR0UGZyak1mQ1h1QTlzSXRNTkhtcnJrMmpWWDU0RzVxNkYyWmpNYm5YaDBmNVVCVE1KNW5OUU9tLUZPalpZXzZXOEwyRkpyQVNVcHljdk9qazRDZDlXWmhkMkdMNXk1bFdkQzNfZ01WVWpjMnFYeEFWdWx6Q2ZsR09qV0o5WHhMWTBnSG1DNFNDbHN5c2xmVmpSRXQ4N1V4WGhzSExvcjlWOThQV2dHNXpGSU9pTkF3WkJISklkYnJWcEZzUjFJTURGeDEwZF9VT0I5U0NVWEZGcDBCQTNDX1k4ZEZNRjZobHlFRDJrT2ZpWFJKXzZrRUdxcWxkVVhmWWFJQVQtMFdkMlNlVlRSMldkYUdvb0ppcVpmOEc0cE50V1dUT0JkVFdhZ21nVm9EWkhuRzlYTlBJQ1plcGstLUVPTC0yZXd5OU1xd2hyYWpfNjN6d0tOaW9LWG1URzBZWmhEU1p0MnVkZlBBTFZzTERha3VxSWktQ3ZtVFZhV1JWOC1fRkUyMUQ5QklkN3dnZ1dTUmRaZV91NGxfSnBVVkZsZENzRUxVU1Z3VXByanBZVkdmRmxFM080R2p6NmM3cTF3NEwwU0ZjYnBSOUNPX0MwNDBIcTBLU2xmTUhQcGdaSDBSTDlDeTdZ?oc=5",
-      "published": "2026-12-21T13:30:13Z"
-    },
-    {
-      "id": "39ba7d3f8581552a",
-      "title": "«الدوري السعودي»: تقديم ديربي النصر والشباب 90 دقيقة",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxNWDJWY0s0dzYyVGFHbmY4MWRsR25ubkVVNlZRYy13ZkVrMFF3LTJSb1Rfa0hPOFczSjZzU2xhVDUtT2lRd3pGTXRoOFN3X3NMSkVrMFRnTXFBVXdOdExsR0ViYktVSGt4SVpIMmpTclV6ejlJV0htN1pOU1JKY2R2YVJvbjlYU1RMeWw2UExEUWlfSXBXT0ZPMzJscktXS0gtUlBnTndxaGdKdVpnV0tPS2RQVDhueDFXQmhjZkxLaWlkSVVXUlpDLVlWOEd3YU83Vk5WMU1wWUNIVHltdUJuaUdvTUUxa25BbzVEempWdHNxQjV6dEFDU1NMTEJjZTB0WUdQdVFFQWl6bUhqYkIxWTVORzc5SzBqQnI3QldyU3Z4LVdHYnlMTGpoZ3RpOEEteXVXLWJsOHN1SUN6MzdzX0d2cUhkbXczYk1JSWYxSXF1elFZQzNRTVJoNGhRT1FoQlVaakZVQ0M4WUR6aVo5bHF4UlJKVUNPWFBsdkpJd3NTdUVCYjRYdG9ib0g0R3FJcTNydU44Y01NRmdiZ0VySW9EQXMySWthZC1iOE1NeGxGdzdLUGxtc004QThXUFR2MkdyZ2hHcHNLdEtWUmlNYVV3aGVwN0U4azgwSmlOVEoxQVU5TGhTa3pSSkVHd2g0ZFpKdmZHNlNWazR6RFpfYXZrbDVoSmFEVlBCRGhDQkE4b0xfWk5YNURmcWxDaWJL?oc=5",
-      "published": "2026-12-21T13:29:30Z"
-    },
-    {
-      "id": "5588d692cbfd0ceb",
-      "title": "قبل نهائي كأس السوبر السعودي.. شبح الإيقاف يطارد لاعبي النصر والأهلي",
-      "source": "365Scores",
-      "source_url": "https://www.365scores.com",
-      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQajhJa3d0X3VuS25Td3NaZk43RmxrMlVUMjFXOHhzZ1Z2SGpYRWU4bjdJbWtiWmZ0NzdQRnczZVcwbVBRQTdJdGU4QndmRFloazdIc29uMm1CRFI1MWFXRmtHVkNVRnlTRFBzN0U4NzFJdmNMX0UyWEtDV19Zd3ROQk9qQ2g3M1lYcHphaUQtNkd5VmNVNzVHWmw5eWdyRFJ5UkFLMlVtOUh3LUxsUXZxN2hjalFwRlUtZDFGOGY0a291NURzUGdtclFoQVhpOGlyOGhXdW9sY2ZhV2Y1WVM3QjZnUDUtUjhHM2dHd1BGOGRPcmUwcjN0UDA1UHNVdFBIU28zc2cyeUJ0b3oya18zYTN5QkEta29RMkpMTHExT1lNNE44SGdVY01Jc0hwV0YtTjFpNkFkU2wxLVBKY196VGE0V3M5LXNEbFZNM1pLY05YNzYxWmoyREJXRjk1dlk?oc=5",
-      "published": "2026-12-21T13:25:53Z"
-    },
-    {
-      "id": "84fba6b64bd7c49b",
-      "title": "نهائي السوبر السعودي يهدد نجوم النصر قبل ديربي الهلال",
-      "source": "winwin",
-      "source_url": "https://www.winwin.com",
-      "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQRjRXUVlqNER6NnJlUkRldHA5MFVZNGdVMUFoUThZcGZfWHVKSWtSMXJXOWV2RHdjdGNSeVFRSFZadFViNFVlUjNobUw3T1E4a2FlX2p1MFI2aXFrWkpNaGZCemV5MkxvdV9xM05QeC1KTmtTdkJjRnZGc3JMSjlkUjBBX3ZITkFJSlFkNVI3M20wSm90MzMwN1RTUi1UaTY4aWxDSFJZY2ppbGxydnVXVU5PMXMxQ2dIdWo2blNPeS01NGtNdmRMRlVQV2JXdG9rbkRGQnNDNmptcFlNYlliU2hHMGlKaE5kemhadThBZ1NFUDFOeVEyX2VteDJIVmN6QkluVGxrYXlZZ05Ock5WVm42ZDlVblVSOUNXcmg4WFByYXlueGQ5alI4c05md1JRd2JaVldFLXhJcmMxbkZWelZUNGM2TVBidnA1ZEVCZkdXY2ZXNVBJTXBJQjJxcmF4WU9QVHVzNmdOc3VnV1JnNzgyRjVyVWJUQTg0UWdESGg4a0NRdldSaHVlUVRYOGJHajllX25aRUJ2dHhQaWVoWnlaYTFVdS1CUnMxOTMtQ3U3RnZwblVxcE5kMjNiTFlpTXdtZVI0OXE2dEhOc1dweUVEeDI1Z2FTU01fT2R1WGRlWlhPZ2Q0?oc=5",
-      "published": "2026-12-21T13:17:52Z"
-    },
-    {
-      "id": "2904fe37ffdc7a86",
-      "title": "حسان تمبكتي يضع دفاع الهلال في مأزق قبل مواجهة النصر المرتقبة",
-      "source": "365Scores",
-      "source_url": "https://www.365scores.com",
-      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOZU50SnRXenNSY0toRFV5UzJuVnc4R1VITjFpTTlmOEc5S0Q1eFV2NGIwbGw2REZmNmcwdG85N2xYMUg2NnVpOEFZRnBWakpKQW5ERlFqb3dSWDZuSC1xc3ZMdUdYWlJUUHRWa25tYTdsaTJLM1ZoZjBiU0lSV25mVzBDcGJaUTdRQ2lPVVRuajhUUU9ZOV96empSbkRRWTZvbmN2NlZuaEMybHNGZkdRMF9lZWdYaW9HNUlrcWVkdDNQT2VUY0U4cmNDUU1WZ0t0bmc3R0N6S2NodTBCVWJnMEFrLW8wV1pfdjFNblJxUHA4TllSYUNzWWtXdmlHUWlwbE5IM2RIb1htb0NjdTV3V0x6U3ZKeUJFSVBKQ3pCX1J1WXVQS0h3Z1ZGUEdWb2Npd180UUQ0ZE9xcERxZFdYRUExQXhSSmRZa0JUc2VCWG8xbnNUT05tSE9HOHNJeXc?oc=5",
-      "published": "2026-12-21T13:17:23Z"
-    },
-    {
-      "id": "dc90ea835dce59a0",
-      "title": "سابقة تاريخية في السوبر السعودي.. النصر والأهلي يكسران القاعدة بنهائي مكرر للعام الثاني تواليا",
-      "source": "بوابة الأهرام",
-      "source_url": "https://gate.ahram.org.eg",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAySVNHdDFkQUlIQTUwZktoelNHZURSMUlTb1FXM0lXdEoyVlF6Zjg3bExQOEVwUHhEbFdJd1ZvWUU3VU1vMjFGNzdhd3lJbWtseHVCVmx3?oc=5",
-      "published": "2026-12-21T12:57:00Z"
-    },
-    {
-      "id": "eb58e78a4a17d83c",
-      "title": "الحارثي: مواجهة النصر صعبة",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNR0dKb21wZUlsRlc5M3ZJb2RVT0ljT0R1aDZzOEtfTF9pb0RZSVpYOE1IX2lWV3RqRWRHREtmdUxlTlVjRlJnNmVEMzJTY1BoemZxZ0NXUURGRGxpdFh5TC1reDFRTlpSRFdrMVp4TkN2MjNaeWM1anVJU29Zcmk1ZmhoMHdSVkUwcUhmcXFSVUhibFRXVk9IUl85UzFpem92dHVCTER4ODNkMktTenRVU0RDdDhNWkEwQlF0M3FHRHFIM3B2aFc3cVNReExmb1ZYTE9kYk9LNVI5bUJSSGR2QzJYZGJHbklua3B5VjJJR2xlMTVZR001OVRpVFF4eDhZVjFQUWR5THVtS3p4Z3hfWkVLSFBLMTNEbC1lYTVhVjFKd0JWYzdsQ0M3Qk9ibXZHV0FLTDRmSXRONE5mTFlFdzdJRzUweHp5aExEUVlQTXBYWnR0WEgzd2U0RWFrRGZvS0syeFJkQThINldUemJyWXBFZlhyZEhaQjFZeTNaSk1IdV81Q211SQ?oc=5",
-      "published": "2026-12-21T12:53:46Z"
-    },
-    {
-      "id": "edc6f94e9cfd6420",
-      "title": "السوبر.. النصر يجهز الأهلي وميندي انتظار",
-      "source": "صحيفة الرياضية",
-      "source_url": "https://arriyadiyah.com",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPNWY3N01NZGw1NG9PT2lfTUJHQ015MDlCTzk2VkdGSmtqRmlFVnh1b2NIb0tFQnljWnRDcGpqYVVjc3NpaE14Yl95NnJ5YUdhNWd2QzQzNlotRkVqeE1pSTZtYjlwTmhwdXJUR2paTFZsd1gycjNrMHZON1BkWGlDTGRWdkhBdElBXzdVUHpTNDdQNzlvVUw5S2owcEtySnBORGJaYTNXQzBJWTdOTWhwWXFKV1dGMWtZUnE3OEYxRHV4ZmdvR2RwcG1Nc3ZJU1V0N3otX2pIbFAwWmZKdWtjeDdnMXhXTzdWM1l1V0NFOHdtZGdkT1RZUFdKVlFabG42ODU1cDAwdXpMZnlGdkJ5M0o0U3RrRkxtbWNaRDhBNUdEellkRW5lUGM3UEJNWW8xdTc0cjVLWnRRcGRuemhHcVRBeFZIaWY5MklValZWSDNxVXFma0VZ?oc=5",
-      "published": "2026-12-21T12:51:29Z"
-    },
-    {
-      "id": "9618998d5f577008",
-      "title": "حصة العيسى... حضور تهديفي لافت بقميص النصر",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxOWGNHNE5ndllCZ1d4TllmdzV4X0ZjcHJ2ZHpPa3kyOHZ6V0dRWDlhUTBfRGVXd2REQlJCV2dmb2JYSXZxdmV1MkZJZlVtVGFObUY2Zm1udVVpdllNdDZRX2tidXl0ei0yUGZrYXlDQWtGME51NEtzeFQxWU11dk1pRGtDdVNQZmdEUU92Z3NoVC1Wa0g4MldZY2JDcWZja1E4NXpmbDlNTXlkY1hGRUo0dFB5b3VrUE9EWTVmUVRZVWZ1MmJxSDBsUktjUWh4dmdxNW01ZmxKVXlSUjFFT3lQLThwVVFMMGN1MnJHRzBrYzZPSVZYdGZkRGpRT2NzU1lzaTlKNkdSVUJFSFZrRHgxQm1keHVRWHcyb09wU2hEcjVwRHVZNl9iRXRVTnZRRlZUVy1fM2w0ejRNTlRkaHhwSXFwTmRQdUhuUVB6aXRYTDdzSlJCRnRYZEwxVWFuZDFueG1pNFpDUURLdVJtTWd6NUpvaVlObTFWVUIwUWtUb3hWNXlmZjBzZjN0RDJfR21wMUpDZTNCWVc0MVpvQzA2VGotdDRsR1pUTjJFS0kyV19takhNZllzdUhPTHhvQW01YlBwUGJjaTNnWkhGVUlOZWR0NUZKeVhtOTlrNktGWGs1THVG?oc=5",
-      "published": "2026-12-21T12:42:42Z"
-    },
-    {
-      "id": "735860a53510472a",
-      "title": "على ماذا يراهن النصر في الموسم الجديد؟",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOb2Foc1E0UkU2UnMzeHNlcnlyMEhHNm5VYmRYeFktVFdqRy1JZkVJdnk5ZDFGaXZuYVRDR054SE1fVkxEcnVhRVRoRkpXMXhDV0ltUVE2aU5BeUdlYlVhSklkUkJQMjFWcERLbzRPUzlPUlZxU0pEV1BFSnY5OTRTQTF2Um9XUG1zd2ViNHpWRUl2OXVoVWl0RlZIbUpzZGNvV0YxVURRdzMzSV9IV013b1loN1I4U1ZGM0ZxdThTaW9rUEg3MU5TZ1Fwa2JpVlFtVUZyck9iTnBGX0pxSUc4WkRmTUdHMTRCNHp3QXBIVVZaRmltc2VtV1QyZUtEN0hvSmV3ZGNOTVRDSWxTU0JhaHcwc0NRM05WLXNDR3hUUzJwV3A4S2V2cEw2dmxiN2NMd3lMVC1mVUhSTG9ybVA4LUxjVWZPSFc3SHUxV0VNdVRwQy1PY1JIem1JLWtGX0RFTUxJYWFxMjZuelpPeHF4NkgtTW9RWktxRmxvem43NjdwRHdEQ3IzQTdZRmVZeU5GZC1IOHlzVWxIam5haFVmVGlfY0xlSW1fUkVJQ3c5emNJSThnRzJVZUd1Uk1ndEZUQjhXcGxYOU5jRXY2Y29PZHItbUpyZkxKd1lxdg?oc=5",
-      "published": "2026-12-21T12:33:37Z"
-    },
-    {
-      "id": "2689514663aefe69",
-      "title": "موعد مباراة نهائي كأس السوبر السعودي بين الأهلي والنصر",
-      "source": "شبكة رؤية الإخبارية",
-      "source_url": "https://roayahnews.com",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNS3QweGl1SkdRZ2g5MGdnSWs2YWxZQnltSFY0US16MmFuQmo0Ny11UHV6dmhjVlhaS3ctMkVrTHlFQ3BOZDE2TnltRDNCUUVKRUZpMFBYUW5OSG1FcXliYVlyWTA2aG4tVzYtX1BfWjY2ZzIyRWhoNDlQeXVIREc4N2s5TjhBb3poLTFCOW56WURsWFBlVjE5TVl3Z01SOFVXSExpMmlOa3JZUzdzQmIyVkxXZzQyNlVPYlRJM29mQkFVRlpBLU5ncjZXQ2NpbGI1Q3djY003X0lvdEx3WDFrT2RTWXNRNEZZOTVoUkYzemdxd3VKckVhMG82cDhvbE1pRlZpbVNPTEptZk9NZlhyeG5wVzNFbWVMX3QzbW9DRjZDaEJNakZHbVlkRGI1SHFwcVl5eUdqa0dyZDgxbDl2dGU5T2I?oc=5",
-      "published": "2026-12-21T12:30:24Z"
-    },
-    {
-      "id": "5c3c42b05147ca5e",
-      "title": "النصر يحقق أطول سلسلة انتصارات تحت قيادة بوستيكوجلو",
-      "source": "FilGoal",
-      "source_url": "https://www.filgoal.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JbXZmQmNpMmMtMEpOdHJrbmk4ZjA1VDZ6d3U0SU14SktXRXIxbmFCVDNfWmF6b28ycXd3LWN4NElhU0NHbk9ranMxZ21NOHJx0gHAA0FVX3lxTFBUdzJXck10X2xEZ29NMXlPajFLZU14XzRrenUxLUxoZzlPYTk3OUNFejVScHlsN2UzT0ViTXg3ZEMzUDhpVnJYR0JfNExmMG1TWEViLWRZMkNMQnB1YjVFMFhVYVpRb1hSMzlEN0V5ZTNyVzVXOGc1TGNKYjhlbU94Y1pNZmMzbGRuVHVGdU9ncVRnVUtIc0FmaURnRmdRUzJZUkR5M1k5VnJIR0F3S29sYUtzMFliQlh2dWVaMEtQeGM3dFVleUNtVlFwTnlwR1RDU0pEMkt5VGZiR1gyM3ZmOVhxQWRYbGxja3ZSOXdwLTl6bmlUMWp1WHFBcGRKSmwtbjJNZUFRSVUzcHZ6TzBubmd0N19UU0Q0RWREQlN3c2NlVHZScEpPRUNudUJOMnZMSHF4ZllOOVVfYzhDS2pJeUtOTWlJa2M4MkNqeDFWNTRxOGtmelBTOE5ybW5yaUtvaHFndjJyVnYwZ1lTaHBGbDlCTldpcnRWUWNwMFFibGVJc0x2R050N2pOaWxPeDhPemcteWpGY3JYbkFFSHNlckZEWDNYam1CNlJaRk1BS1dLRUlpUk9Ld3ZYVUYxRFE?oc=5",
-      "published": "2026-12-21T12:24:00Z"
-    },
-    {
-      "id": "874fb751ab10c8b6",
-      "title": "نجل رونالدو قد يشارك مع النصر أمام الخلود أو الرياض",
-      "source": "سعودي سبورت",
-      "source_url": "https://www.so3ody.com",
-      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxOVHZ0VkMwNl9vT3RGeElPQmR2Z0ZJYVBUWEotTFZFOHQ3RElaV1dDOUgyd1Nha2ZDNnRmSUd0UTZSZ2hLRUtTc2JoQnJZNTNDX2hBbDVNRlBHVktOdVduRG9DRV9xY29FOGhEREVSbzdSVWxQWURraGtLaFhaaHUxYzNZWUtPc191X3ctYW9IOFpIQzNRU3VmNzlGT1VPXzlpaWp6QlJFeWVXQzVYSDZReEJVOGVnNVdRM3E4aWtkMHBPWG52NWxvNktqM1pISWYzZUpfdVUxMjItOHpoellPNDlYSU1EbW8wcnhSeWRxQV92QzE1NnRYSmJIeGlkR094V0RPLXNXXzhFOFFkTFF6cG54RV9BdW9Mbmo1TmROTUs3YjBQUjlDWnN1TzRqclpjLVlTYm45OVVfNWxpR05YQmN6VkYxTWp0N2pGb0RZdlY1cFltZE5jbDRlbEYtT2QzVkUyYkF2TDVFcE1LNlJ0TnVmUmU0R28xbGd1YWZ2TEFyRmlC?oc=5",
-      "published": "2026-12-21T12:13:00Z"
-    },
-    {
-      "id": "dadb18fad9acdb8f",
-      "title": "موقف رونالدو من نهائي كأس السوبر السعودي",
-      "source": "أخبار 24",
-      "source_url": "https://www.akhbaar24.com",
-      "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPYXVqdWdBVDlGSVhRcm9Dd3UzSkp6bi1jZ29XUU1MblhqODBfYzN1ZkNfMm5OYW5GS0NVdmZabGk5dURQRnJGQnlQRURHRVFRTngwS1dCU0UxOFZ4TFVsRHNudDB4VWhuSGl0SHFyeko1SlVzWFA3cEFtYy1GWUc5RlVHNmhtdzhOT1drVEdqblh2dl9jM3gtVHhXU1NMRWdNUkJBdTRqcl9Nb1JNZ3dKa1NlWXRhQVhYYWxPTFRlWVAtZVV1UFNUaTZUMFlGNGF1SEpOaERVaWpNQnF6bEl5a0FOYVNfOWx4Mm5LR2NUWDF1ZUhqVm5UYlJVNGgyVkxZZXZIdjRGMjZ0VjlGMEdJZHdaU2VDZHZDVXRIalFjaGZIVGRiVzkwMVhBR0pTY0pXS0dkQThEQXlRX1VZLXAtLWl3NXl4aUplRWRzQldNWXZ3NkxRbzVnQWZIbXhEdjRKbVBvRVFzendldzlLTHpsakRFb2FjMEQ4YWVKZEVQbkp0ZzB2cWxoV1hydVFNNGhGMENqYnU0alJsdXRXMUo4bUJWRG51X3Z3RTE2dlhhenFHNjNnSjJ1eTk1Y3RwOGhkYmtTWi1nNFBDRjJ2SFQwMjJzY09Kc19EeWxrZ2h6T05oV1M1WEVSUUY1VGFGMHJhTEJ1RUVnZ3I?oc=5",
-      "published": "2026-12-21T12:04:41Z"
-    },
-    {
-      "id": "040d9cb5ae75d5c0",
-      "title": "خاص | بعد النصر.. نادٍ سعودي جديد يتحرك لضم موهبة السنغال",
-      "source": "winwin",
-      "source_url": "https://www.winwin.com",
-      "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQZDFfcUxUSmZGeUgtUmxXTHVFektCdEQwUF9Eb1ZKWlhFOGNPWFNXUkNJRlJBcnRUV0c5SUlJZ1Nobi1lYkwtSTdFTUNXN2JUdHlreFROWjNMLUhZRW53c0FYNk9Sd0JtbHJMa1BGVVJFcDF5Z2hndkh5M2ZYQWV3aXE0RmlycjJJNmRBd0c3MFc5R1hmM1lJQkZJbnBYTlJnN3VVbmhCSDJyT2RoWUwzRzQxVlU3aHdxNGJBNkw3WVBIR1o3TEtZa19VUm9VNlF4Q1Y5cnc3RUtYYTVSeTk0aDU0M0h2Q1ZwVHoyX0tzSHUyaEZzM2xxZGZna3BWeVJQTXRiTjR0WGlHelV2eEpqQnNCby1UNHpfYTd2SFVEbFd3QVVMU1cxYmlMaDFhcmN6eEJ5UzBDUGlHbmZEaTVHV3lGcWFCdi03SHM3eEszLXBKNzUwUlZacC1SWWpPM3FHZXhpVVZ6ZFJBN0JnVmpRVUo5V3EwODJYTlZyaW9rMnZhVEo3aVB3ZFhBUGJlRGQ1UEk2cENKUjgySWJ1VWIxTi1vTzZuOXlWb2Zmb3o5UUl4NGpGWU9DV0lhbFBnYkhkcDVhNFJiQkFwdDNiZ0hjM0ViZmdWSkVzcm9wbllsWS0?oc=5",
-      "published": "2026-12-21T12:03:13Z"
-    },
-    {
-      "id": "299a1103180073d8",
-      "title": "علي المرشود: النصر دخل المباراة بهدوء ونجح في استغلال الفرص.. فيديو",
-      "source": "صحيفة صدى الالكترونية",
-      "source_url": "https://slaati.com",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJN0ZPVnhzSWtlbmVNR0tQV3QyX3Iyb2UxTFdEVEhZS2hUem9kUkJmX21hSFpJOHNqWjdabzB0NFV1b0dac0tndlJJZWpOaE0yZnBGd2p3?oc=5",
-      "published": "2026-12-21T11:40:28Z"
-    },
-    {
-      "id": "e3feaec2b5bb70b6",
-      "title": "النصر يستهدف الثأر.. ساديو ماني يعد الأهلي بمواجهة مختلفة",
-      "source": "أخبار 24",
-      "source_url": "https://www.akhbaar24.com",
-      "link": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxNVWFrNXR4Q09COHVCUmQxVEtVSmlGNmw1dG91QS1ZY2gtMVNtcUMyMnRjeks5RTRmWGFZNTd1anRsNUNHYVpTb1ZwdDRDdDlqNjlSNEdRbHo5S1JENi11TGViX3pBT3Y1Um1SRFlyZm1FNklHOHEybi1KZmFCYjItSzVJWFluUUVMeFRqdXVIcmJEc0pRNUh5N1lMUmJBQ193blhFemdRQ1pvVWU2WnNRekhyUFVpN1ZGWVBRNUR2VjFZLVBZSVdOQl9kRGNkVGJNZnhUd2lsVWNnMWdCN01RaFdMd3NnVDZpU0pIY3NldnVKejlJVF9RckhHeXBkd2E1VzBaWFBQTU54V2ZRWHNlLWVBT25QY1hRTVJRc0x3MHRGbjd0c014bTkyRDhDbkZvNTVrNTg2VnF5bnRWc0RYMHk3emJWNENQNGVja3dtcjQ1aTh1RWFjUlBqeWktWm51S25kdldBcERmbkU2eTlfMnVCdkpQcWZqdllWMTdqQjJSbDJPSjdVczFRdWNWeTE5RDdLWjNlMEN0T2RUUHROSkRmTExjaUFfT3FySXBhdEV0Um5jTWhScWNzTGtEN0w0WnpCNl9YS296ZzRvVFVMWEJsZkh6U29qekJuVGVLQ0hWRVAxSzZLR0EzNjBvcGE1VVFsTmVEdVcwdXhuU29iWTB4WF9rQWVUaXR3TXcyTG1nS3V3VUxVTEtXZlZLUU9RYnN4RjhjRlRSOXBEVS01aDE5dmFzV1FyZGc5WHNfNTZsdUYyTnBUcTk3MFNMbW02dnZna1dtTENoLThqbG10QWxyUQ?oc=5",
-      "published": "2026-12-21T11:25:24Z"
-    },
-    {
-      "id": "6808ff1cad137158",
-      "title": "لا تكرر خطأ علي جاسم.. حيدر عبد الكريم يتلقى تحذيرًا صارمًا بشأن مستقبله مع النصر",
-      "source": "winwin",
-      "source_url": "https://www.winwin.com",
-      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQMEl6QVF0RDZNY2VnRE5Nd1RfSjFjMkw3aU94OF9VbjVoWEJhU0RZX3JuX0VDdEZwT2VfdVl2YXFaY2k5RFo1cGRGQkVUU3MwTDBUNG92STZvcEw1XzJkSk54RVFqU3pNM3lwOTVUZFZFQy1mRmwtRUxRX1FGczFsTVFRVTZPOTVlOXA3bnhIcEtMazlzRFNpVjRRWVRERmR4TEVfeG5jQnk3UXdMVFZiSmx5eXZ1d1daRDZlRThRd3Y2SzYtTzhuWHRKSFpyZGpLVEdtT1ctbWlqZ0lkQ05nVTQ3VkpHU0JXazZ5UzduNWVZNUZuSi1OaktEam9VYy04Rzk1RWk2akdlbXJQQUFOcUhldUNieG9vX1lwa3VtRl9LcXpwMHJCUEpsMnRLUWZjUUUyclFVQkRqdDhvVGJwcVZCTjF5UzEzTWMtZ0JTLTRNclR6YldwWVNmaHVobGRRZGJzazN6Z1lEbnRZenA1OTBkeDhVZ2xiVkVvaWhtTi1CUG5aUDZvOW9DWlR4WDF4dkhNQjQ5TWY1TEowelNUay1aZXltN0xW?oc=5",
-      "published": "2026-12-21T11:22:17Z"
-    },
-    {
-      "id": "0b5799a0abe431ad",
-      "title": "ليلة قياسية في الكويت.. النصر والخلود يكتبان التاريخ في السوبر السعودي",
-      "source": "الجزيرة نت",
-      "source_url": "https://www.ajnet.me",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPR0YxZmlmTU9zYmxxakNPQjFJNWlBZ19kbURCc2l3Q3ZQa0ZjR1BPNTFiZFlOT3ItY244OEZSZjNrNGppOWFMeThyX1VpSVg1eTUtcEFQdGNiSVlLejlSNG9UekUtbmZKVnQyT3BTWHlwbW5vSlhRYTFJV09Xc2h4UXVNcHJacjFrdl96dHV0MG1yYzNDSHNKNGNRYWx6RElRQlp3VHhOdXR6TWNFT19reE1BQTBpOEZ2TU5YV2laaW1NcXFPZXo0Tnk5Tll2Yi1sM2p4cEJ6aDFiXzY5WFk0WGY4eWxaeWtmNGpNNjFtNGRfRENhTWFJdHQ4anR1R3BCUWVSWTZlYW81RnViWmdKMW42NVdzRzJmMzhlaS1MOWRDOXk5b0JBRlNTazZFU0ZtbEZ6Yks1ZEktcktuWmxvc2g0ZTY?oc=5",
-      "published": "2026-12-21T11:21:51Z"
-    },
-    {
-      "id": "d374d9434c0e87aa",
-      "title": "متى يظهر كريستيانو جونيور بجوار والده في النصر السعودي؟",
-      "source": "مجلة الرجل",
-      "source_url": "https://www.arrajol.com",
-      "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxQendKZDJlM0xTQkNCeDhNa3lJX3dtLU1XWXRyZlI1ZW1fQzVXYklKb1dFV3lKWEhoaXVyR3BKc2d2c2dFOFNLeHpQMVhIaTRmN185b295SV9feHVyeVZ1NEw0RGpSdlBBZVo1RXNFWWJ1d0FnLU5IaFRfTmlnT1BORHFpT3BtUTM0c01kXzJnOTU1dmpBU21vU3BzZUgwSXRkQjE5RElXelZWY2pET0ZOb0JBMEx6RmdoQmtHNWF2QVZZRWR0SUotSEx3bGJ4T0tfZUk3andhYS1xU1hnTFZETmlFTUtOTzE3ZzNWVmZ3X0hfc0lrY0llaTJZbTZvcTI5UVAtUFY2QlFDVzI5OWpWeEdyano1cElnQXZCbVFleGpHamxaTzRYbDhrcmphRU9fWXpFMGZmZmZ5dVhOX1QzOWRkNmhraHA2QmR5bVQwUm5nODZCM0ZWWFVPMW5sTDJNX2lPVDVwWm5HamtLQS1DLTFfSmNMOHBNOVRURndhajNOWjJvYmlhNFF5WkRwT0FSbDhKclBpcE9ycGtFSVI1WkN2VWhmaHdSQ3RXTlhCYVVLVmFseE52RmgzbGUzcjU1RlQ3SzVNMEpuNE9IcW5VVnJobVp6emRldVUxSXpmR3FJTzRpZV9aczZwT0NyUGJjRVIzeXFSWHgzZzVF?oc=5",
-      "published": "2026-12-21T11:13:08Z"
-    },
-    {
-      "id": "47bec5e9258f4e59",
-      "title": "رونالدو أم النصر؟.. جدل الجماهير يرافق العالمي خارج السعودية",
-      "source": "winwin",
-      "source_url": "https://www.winwin.com",
-      "link": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNM0xfbERRa3NmZVI0bmRQNTd0dWNka0pUZHhJOGdkUFJEcnVPdmMyNm5Sc2U0cGJxRjlfM08zeVJrUE9pSkViY1VrYmNTTWtOLVE2TmRTMU51MnRBUVFySEtZZGN0NHc5OWdiYUFyTE8yOFBwbjZGRHpFdXg0aEExZUpnXzZWRW1VSFVSNWVIM0I0dkFlQjRNWFY2dEN1LUJPd05mbndITHA3bnpmQVlqZHMxeGZzREtSR3U1OFFocktPSU1rcGdIQzNDelotYlpqN25kVHVZcGhMT0dQNHNBR0ZWWUxJSng4aVg2Q3BKOUViVXRsVjVaR2pIQU80d2NuRllRQTA4Y09CNXhsRkRuX1hldlNhaEQwSGcyTGVnRDJOVzlPZzNVTGhKaUM2OFMwZzNkMHdRTkJwcHVQa0ZnbHlYVDNnM0E4NEpHRUs5aTlySm51c0s5eklDd0NmUF9vLVNiX2t5UWFYT1YzaTBhRFBrOXVpSWRVSzlMZ0xuWURWbkRoSHhjSW9xRURETUVqczJNaWtmUWVXWDE5dUxSYXJZV3FfRXVFZUJQQ2NuQ2FnVl9xTUJMSV9JLU1SUjZlNUo3OUFNUE9Zb2dlS09YOVpqRlp4OTdfMk9mdW8xV0xWdHJJZndNWDNwWEVmSG9yUG9lR05qVklDTFh1V09pck5hWTZ0TFZaME9rNEJWSQ?oc=5",
-      "published": "2026-12-21T11:06:21Z"
-    },
-    {
-      "id": "653d1cc35b713d97",
-      "title": "بعد رونالدو وميسي.. من أقرب لاعب للوصول إلى الهدف 1000؟",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NTHhyb1NlWGRpcjFMaUZvbE5DSmtJdkJEOE1uNjdfU1ROUjVNeUJoRmd1N3UyOW9xdnU4RWlhRDBjT3ZJRXI3MHUyRGU4NVR1?oc=5",
-      "published": "2026-12-21T11:05:07Z"
-    },
-    {
-      "id": "54d8852a096f4473",
-      "title": "إنزاغي تحت الضغط قبل مواجهة النصر.. هل تكون نهاية مشواره مع الهلال؟",
-      "source": "سعودي سبورت",
-      "source_url": "https://www.so3ody.com",
-      "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQZk1TQ2YzZGc4LW9TT3QwbkFCaC0zZ0dHc0MzSFBCV1cyQjBNQUF3V2dMTVFReXRRTUhJQ1d1TzZuamVqTkFsV2JEVzgxak4wMUlOSTlhcmdLUkt1VF9PTkQwU0Q2RVQ1SEgwb2o4OEQ2Z2MwUV9sM0o4VW1PMzQ3U2xkU2dFMW85VHk5YlU3X0VqRzFxRmRTY0lhMmNKd2hwTEdVYXc0dVhxU1dGU0U0RjJoMkVZV05sRjJURE0xRWtFa0d1OXJlMEhWekZNTkxvTEVnRTIzZGVfQzBGa2VQUTdXNWlWc2x4Nm9YU0R5SHNMWjRlVmVYc0NucnVMcGZuaHRCV3lZZ0JXQW1temN6TEQ3MnZvb29UVjFTTGpLcV9ZenZjWXdPZTkteFpqblYtRnluTi1MUG9EeGo0WjVLdmxxb1dialRaRDR2UjlxekF2czlDaE94N3U1R3JTaXFNM3pCUnZOVnZDY0RTVjdmY0FkQk9LSkJzWlpMeGNicjJsRTJsQnFSQ3Y5R1RyNzNjeldNclJpdlBTeEhJbDBkTC1fRnBfUXBNc2QweHNZdEZ0WWtWMTFEUVlTb0xIN01BX0ZLNkZtUVZna0l5eDlsQTlrZ3o0aGthMHVmai1fQzhET2FXRlZXM09IQjRnRk1GM3cxMHkzUTU?oc=5",
-      "published": "2026-12-21T10:59:00Z"
-    },
-    {
-      "id": "1a1d87a52c3169b1",
-      "title": "قبل نهائي السوبر.. الأهلي والنصر على ميزان القيمة السوقية",
-      "source": "أخبار 24",
-      "source_url": "https://www.akhbaar24.com",
-      "link": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxOSlBpQVRfcmRpOUgzTzhyZmtNZGZPMWg0R2t0STFYbVR5MWhKZFZRSUh0S2ZseGlqaU1ma05sWVpzcTlKMEhUcEVDNU1aYk02NVBVOVgyZFBMNzlkZDRnRmdCeGUwSEJKa3luYUFObVktTjU3Z3MzaE5zbWc2WWpUUkp2WFVuX3dyc2RDSWVLWkxoVGR1VEVkT3JTVzFHNUhHVm54VGxLSnNJbXVDN096ckN5bUhPejNUbFZodW40SUdPR3ExTG1fbGpTRFhXWW1mYVdDdTFJZFpUZl9EY0FCSkhId3NlRHByYkpra0ZVc2ZIT0dDc2JsYnlpa1dhWFVibFEwdDAtREtJYUxFeDM4cDloenRNZVBkcXBTOVFmQnVfTUJ2TG9KMlJIWTFpSFVnbnlfS05uSklYMHkySmppY0N4Y1BHenFJcHViaDV6TDVqT3VyLXo1cjU3eXFQTkx4bVlDN2RiTzV3RDlTMVZ5d1NnbE8wR1Jnd0RvMUpZY0R2c2VucmFqREhJdE94WmVob3J0YkFpb2JYcno4UDc2bVBLV0RxanNCX0ZHb1YtWXBRaHhsdExRSmw4SGFCTUxiWXJXUjMzRFF3blBkVHhFUVA0c0RSaU1HSDdlanRhbEpSZUZvbVlLVnB4Z2lIWDk4ZUs5WmQyakhxUHhWQXdsV2p2VDdEdGxacjNrWE54N3lYZWtQZ1ZKcWo3NUF1QV9lOWdfc3hrb1k2NXZkanRmVm4wVFpWTnhqQ0tqblFaaG44M01ST085TWlkRXU3dG8yNWdRckJXSEVXUGxFay1mNTVYdw?oc=5",
-      "published": "2026-12-21T10:57:12Z"
-    },
-    {
-      "id": "bd94656c9adccef7",
-      "title": "الهريفي: النصر بعد الـ 50 دقيقة يكون تائه.. فيديو",
-      "source": "صحيفة صدى الالكترونية",
-      "source_url": "https://slaati.com",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NZ2U3XzFUUktzQ2JiSlFMZzg0NnM0M0ZsTUFtaDROblVNX1cyTFJCeGV4Z0FLR0FHYlg3eWIzX2NXdnpuLUhwamZ5R3ZSUThoNU1JbzJB?oc=5",
-      "published": "2026-12-21T10:30:18Z"
-    },
-    {
-      "id": "7ea0e82bb9df33fa",
-      "title": "بوستيكوغلو عن تغيير رونالدو: البدلاء يمكنهم تقديم الإضافة",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxPVnVwWExCN0k1ZzlEVVctTVNZM0NsUzd6Vjg5R0FnOUp1VkFLYWZYMHktZUxaN3dya3NXZENqWHViMlVuZUEzRWQ0MUhuWUNkdmJVdWp3VVY5R0VxRURlazdOTFVINmJ4Nl9KMWUtZS05OTVjMmhFajhwV1N2eW1OTmZSdlZPblprODNaNGNDcE9MRV9OVXE5dldmWnFpcDh6Nld5VGxZdkNsVzVOODIzTHBLY0dVWTJLaTNOUUF2UmVGR0psZi1EeERIU0dTWFgwSE9wS1NYVHVwbTVPSEh1dzEwQTF3Y0xFT19XRzBxT3NjbEx4c1lrR0FfblhVTzEwYnlBeXJrODVfMUJHZ2lfZjhhYTVyZmo3TVVLNWhKU1NhbktPM1FCMnpzNkVrbnl2blRnaGhHSXJwcGpZTXd3ajA4emFtdTllRzJpVVJOVVhZeVZQdXQwQUhvY0VsSnpKa1JHOEo3aXdGVHk0dm5Qc2NyUTYxNGVaVHltMUhRUkJTbWxHaXl5aW9qQTlNaFpKWXVWMVkwa2tEQTBCSTJnc0xhdWdteFdTQ2EzZE9IZlVJZFQyeS1YMVpFTEw4UUxMS3NyeGNyXzl5a3JYcGpJWEZWQjFEakZPNm9lc0lueXVGY2c3VS02dDEwSEdVYmFsQUdMeVVqVk9KbHhKY05KMEtjQ1RSY2tybHcya2dUWDFnNzNTR2FidmNpS1MyWmtSY1VaU1M1ODdvY0cwVUdDVDdqakdtWVkzd1ZUSWxLWktpMEJmOWh2cjVBbm5sY0VUZVAzb1Z2c294WWIyRUV5UTNyTmNjdw?oc=5",
-      "published": "2026-12-21T10:30:17Z"
-    },
-    {
-      "id": "da99da707323edb7",
-      "title": "أحمد عطيف: مباراة النصر والخلود كانت مميزة والنصر لعب بشكل فني كبير.. فيديو",
-      "source": "صحيفة صدى الالكترونية",
-      "source_url": "https://slaati.com",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nNE5zZF93cU56cUdCanRwV3hsTi03UjBkVWZLWW5fbm9ZVll5VEw2bXRjV1ZUZ28zSWMtTXNoS2VNLVBJUjMxTENtbVhDN3BsYUtpQlpB?oc=5",
-      "published": "2026-12-21T10:20:27Z"
-    },
-    {
-      "id": "8b0728f71ff8fb17",
-      "title": "\"شعبية النصر أم كريستيانو؟\".. رد ناري من تركي العجمة (فيديو)",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vMUhPTVhRTGNuZDFybkdMLXU1b0hYeGwtdTd2VmJoY3VmUG9mNzNobmVGVVhKUzk5SkJ5U3JyU21NekNJeGY3ZVhTemE5ZF9V?oc=5",
-      "published": "2026-12-21T10:19:58Z"
-    },
-    {
-      "id": "6f3c45ae2cf10382",
-      "title": "موعد نهائي كأس السوبر السعودي 2026 بين الأهلي والنصر .. والقنوات الناقلة",
-      "source": "Kooora",
-      "source_url": "https://www.kooora.com",
-      "link": "https://news.google.com/rss/articles/CBMilAVBVV95cUxNbHRPZ1B4a09rM2JTMWtyY2FYa09mLVdKbGZzWTZ3Qkl0Y3dUU0dJR3B3NTlWRGxQV3h4a3NiTEotdDE3Y0VVdlFSeHdQUmw4cHpqNFR3WHc2elpFMU5xV1hOS1pzdjN3a1RTX2tuTXZwZEhLUjFvZXFPSG5JQVdvOTZMY2VFdGcxVDE5N3FLQU5FSGt3aXA0SUdPd2FPMGtBeUY0cWRXZnpUX0w5cVRkUTZyc1hVbkxhVW1qRExJNDkwQWIzY29XaVhsdnk4YzdYUHhueDdTWjI3di0zZ0pXSVlIOHFEQnRxSXdaa1hIUk8tZ1JZT1pLckk2dFI2bmRrSThWMllDdWhqVXF1OGpxei1zeFUyeTVTSzVwd3VTQlJLamltT1ZhZ1ZoYnphNDNqeDFvT3VGM2lWRE9rOWhrZE9Nb0lHYWFGQVJhY2J2aGFMRVhkbC1JajJzejZwS3VNMXJHV3ItX3g2SDNhcm5sNndBVzBaeENTd1ljbHlEM2dnRTd6dFhLR2NjcUZabW9FN3FPdTRxeVlqUmFsS19fakxBN09WNHRvWHV0c1J6RGxGd2xvbDkwaV9EcnhiWHlsS0txSVktTkVFdVFEaFRYaV95UERwMzlEbmRGdnFSNUJmYVNuTEhQSzJnOTA3ZHAxNVVYVUxtcUlkMHVuc0dzTTROM1RyZTJ4SVVDUDFlWkRrYjNwNlVjNi12QXUwTWFxY2JTLXBBMUMtZXVLaXBNcHRWY3VSbkhjX0tMLXBkZVVrb2RhVk9OQTZDd2w1dmZkN1J0d0hJVzJlZGZZTHZtc0Y0Um81Rk5JOVZiVGxYX1dDcFlVelRzNzMtd0VfLVg2OWozdjJVRnZYc2hhSW50MHR4N3g?oc=5",
-      "published": "2026-12-21T10:19:41Z"
-    },
-    {
-      "id": "4d8d945e7654b4d0",
-      "title": "موعد أول مباراة لكريستيانو رونالدو مع نجله في النصر السعودي",
-      "source": "annahar.com",
-      "source_url": "https://www.annahar.com",
-      "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxQNmZhVV9iQV9UYmRjb0tIWmx6MkdYUmJMRldjOTVLdlFqMUJnYlctdUV6WlQ1dThrVGkxUVBlbksya3U5WVVsRjhRSmdXTHhfeFJ5aTNSMDV1Y09xSnpqN2pmZy1sUzlXRDV2TWdPT2lwS3dnb291TDNlWklNeTlzX3Y2LXJXWWlwYkszcTdfZTZPY2xrc244TV8tOXJfcUl4cl9mT0s2SkVvaHU5ZzNhY0EtVkcyM091WGgyZmtTTGRYOUh0WG9CWExhc2ZxOEpYcjNZYVJ0bXFKQVZGWnNxWFVzMURnUVBXb0xlYV9ZUG9wdVMzQ21TaHpJSUc3Wlh1WUlWWlV2SXFFZkZzNVhnRTR6Sks5cl9HWkFmem5lN3A4WnVuYWkyaEFZZGNPRk9SZjZsS1lBOXVYT045SFdYWUsxcWViS3hBcGE2THJUMjdMb3VES2l6QllETWNhUDg4QW94WFNQLXdOWVkzcDJka01CbXZqMFlEZkhWRDB1QzB2MEJPdi1YWEFJZHZsT0I5bmJFZHdjQnprQ0UzYm1zY25MUmFCZGE4ZHdxMlhPNUsySXhrbE1GbXNyWnBRS3ZmN3RjUUlQNXFfTUxVUE1RNUpxREN6Y0g2aW9yUU5Cbmh3cS1sXzFUMVNmdjdoejYwLTFuenFZLXdRbEJ5?oc=5",
-      "published": "2026-12-21T10:11:00Z"
-    },
-    {
-      "id": "5ea691d27d48b923",
-      "title": "بعد واقعة الخلود.. هل يغيب رونالدو عن موقعة الثأر أمام الأهلي؟",
-      "source": "صدى البلد",
-      "source_url": "https://www.elbalad.news",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9QWU5MX3VhTHVQaHJ5OUVtdXNieXVxZlMzZ1ZxZkdESjJHVFloVzIxUUtmSGQtYUxuX0JVQUZMWmptdEFrbDd3?oc=5",
-      "published": "2026-12-21T10:00:00Z"
-    },
-    {
-      "id": "a7d4bef22dcc1e70",
-      "title": "ثأر أم عقدة؟.. 4 معارك نارية تحسم نهائي السوبر السعودي بين النصر والأهلي",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6UkcyV1YwcUVGRzNTUG9PeWp1eVdvQ1VJWXF2Si10UFh2QTdsejdzcWpvMldDckFobzE2aTR6RWVVRHBmNXZrazBnY2dDQTl3?oc=5",
-      "published": "2026-12-21T09:15:58Z"
-    },
-    {
-      "id": "5e9f72ce62c1f7f0",
-      "title": "\"سيلعب برفقة رونالدو في هذا التاريخ\" .. ترشيح موعد ظهور كريستيانو جونيور الأول مع النصر!",
-      "source": "Goal.com",
-      "source_url": "https://www.goal.com",
-      "link": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxPbEtDMTF0T3pBQ3Qwdk1jX1ZQYWxxWHVKQzFWM0llRHRTb1JqZUd5Z3hRSDZBWVBQY3FSOXF2Vng3eEF6dHdPNU1mUDRYdVZoWEQyWGV0dEdsU1hJZERXQ1hCSFJfWGctV1htTDl3VGVWS0hxRkdValdkVF9aemZ5b2YtLTZSYjNyUXZrTjVaNG5vaS1rTjZtU2tEQTFjdlZ0cExEeFU3ekdmLWQ2MnJrZ3V6WXJrdDFlZU8wM1NhR1F1Qk1ubFVKTjM0d1pQYjdrMUp1QUotLW13M01PSkcwdGVlS3hPMHljU25Jc0lNeFBjajJsaFVQLWd1MmFDTmFVNFRNaVJ2Tk5jS2JJZm02OS1lRWpIc3prSDZJZHdxaEpkbjZqY01zZ2c1b2diN0l0R3JtbXg5MkJBNC00dXM3UkJrVmhUem1rRTg3UzJwN1ZkSDd3NmxrOEFYNERCTjdmaVhKZzNkZnZKcWpUQ1RDVVFoOV9qa2FiZGUxX21sc1d2LTJpMkZOUXF0R2YyVDFtZ2xKb0pFR3pUM3NyM1dmX2pwb21PQTVPX01mZmtCNEZMRHZUVEFPa2NTQWZNZ2didXlDV3ZZNmYzWUhFUFEwclNiN3J4cGtCNDh0QVVpUjdzcVd5SkhhSjYwRWNoSFpyOFZENldpRDhncExSSGNvVndTRXhsX25TVG1iU1d1dE5mc3puYjhOSHNyal9QX1BReU1oY0ZYNGlGY29icEVsOG4tdzFHMk9rckY4VGtGbUhfVVd6Mzc4b1EyZ3Vvby1lY2ZwamNOQnNjeGZ4?oc=5",
-      "published": "2026-12-21T09:15:06Z"
-    },
-    {
-      "id": "0aa7314d0a0ce2ce",
-      "title": "بوستيكوجلو: الانضباط قاد النصر لنهائي السوبر.. والأهلي حصل على راحة أطول منا",
-      "source": "FilGoal",
-      "source_url": "https://www.filgoal.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXT1RYSmdOMGtkOERRTzNMcVV1VlVMTUFXOWl1azh4ZVc3TmtYVS1UcWp0aktRSW5VV2E1YjQ5R2tFcFlzdFlqV25Cemk1XzI00gHWBEFVX3lxTE83akFZTGtEVnNDcjUxTWdkMl9lakxlX09MZV9LdnliRjBHU0pLbE9xb0JCaWlNTTc2dTBHdGQxcjcyalRoQy1XQVZaY3lVN1p5ei1ndjlQSDMwT29rQ1ZwUkN6NE83Q2FOeVA4OFpZNkhlUml3dGF3OE13SmFTN0lhYTJLQkdBQ0NfTVl6b1MxTThWVEV2czloN1Y0OFFFRFlNNks2dWZXbWM1UkJ2MW5KaTNxZENMWE9QZllVbE00UmJGUmk4bFViQ0RINXhjeVBDdEdaZU93MW92M3E3bHE4a3hIc0FPYXhyTDJHSlNFQUNMYlRJOEJxbnVlRDZzc0JvQmctOGtqMlFoLUF0NXAzdjZZYnQxeDNXU3JaWmhVQi13Y0lJWkNMR2Z1RzAwSXVqQ3dZQ2xqN01BUDdfM3Q3ajQzaWxYbmpadnp4c015NGplbmpQRWFqOU5OSHhVN2lCRmhHT1lRTGQ2QnlzbFpadEdhZVFKN29hN0pxT1BZUlh6RnFtMGN3MjVTQnBna2w0ZElocUtXNkFhMkVDbUtHVUZXN2JFajJQMVF3WkpNWkx2Wm81SHJKUmJFcUt4RW5PRE01UDV3VzBUWE1aQU5rQ0RzbVhfZEZDcExZMzluRTQ1UEF6cjlZcDVXUlJSelg4SGdicXNjSTlzTGdxcDlIMmt6T2pBWV9KTGFKbXFYTllfZVEtVU03YjFYaEdlem44b1BQLUh5dzBEazdDak9IbWZ6ekdHb0Q2UENKWGx6UDZJQXJGVkhYeVViaWQ2Mk5xd2pBX1E?oc=5",
-      "published": "2026-12-21T09:15:00Z"
-    },
-    {
-      "id": "d3bbaca3f9899972",
-      "title": "خميس: النصر حسم المباراة منذ البداية وبوستيكوجلو استخدم كريستيانو كـ “طعم”.. فيديو",
-      "source": "صحيفة صدى الالكترونية",
-      "source_url": "https://slaati.com",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyMUtnSFdOZVN4eE5iNERJZDd2NV92UE9SaVRkMHRpejdCT21GNXlxZFhka2NyNkpLUTZ1T2JzanZ0UG1ZdmhJWWYzalJwcFVCanlkQWlR?oc=5",
-      "published": "2026-12-21T09:11:43Z"
-    },
-    {
-      "id": "9a5ea675b90c913c",
-      "title": "قبل نهائي السوبر.. النصر يوجه 4 رسائل نارية للأهلي السعودي",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hTG0zRl8wMlo5UVYyNjJzV1ZZcXlEZkRmZWZBczVKZXpsQm5oZ2hzd0hXUjRNS0pxS0VCUk9JX19mT0FFdmtYS29xcnRoY2lX?oc=5",
-      "published": "2026-12-21T08:55:27Z"
-    },
-    {
-      "id": "def177da2c73eaa0",
-      "title": "\"ينسحب خشية الظهور\".. تغريدة نارية من النصر السعودي احتفالًا بالشعبية",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xZW9nVk02NTBYZTJZaE9tNm00Qjc4WG1uRHQtaWNFWmplbkZpVHRDTEV6SFlPNEZ4aFpWY3o2QWhKeFZYUDQ5bENBWkZxR0hy?oc=5",
-      "published": "2026-12-21T08:16:57Z"
-    },
-    {
-      "id": "0090b5dc17e3e2c1",
-      "title": "صورة مثيرة لوليد الفراج بقميص النصر السعودي (فيديو)",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtUVdMWlg5dHlTT3BPcC0ybmx1WGhYeUFoMVN0cnhPWlpLSW0tbDBfbTJ1RndDMWxJeFZLU2xycFQ3WTZhcXpvRkZud3RqRnM3?oc=5",
-      "published": "2026-12-21T08:03:45Z"
-    },
-    {
-      "id": "99d85b0bcc33f647",
-      "title": "الهريفي: رونالدو قد يستمر مع النصر إذا لم يصل إلى الهدف 1000",
-      "source": "كورة بريك",
-      "source_url": "https://koorabreak.com",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FeWwzSURpeS0xRmd6OFI3Rk5SV0hnc0g2dlMzV3YwN2JOUUgyeDJzVnpuZWxheERzS2pJRTlhaENYaXlGdno0ag?oc=5",
-      "published": "2026-12-21T08:03:11Z"
-    },
-    {
-      "id": "e1b36f92ae367367",
-      "title": "مصير إنزاجي مع الهلال يُحسم في مواجهتي الرياض والنصر",
-      "source": "كورة بريك",
-      "source_url": "https://koorabreak.com",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40cm9UM3F1VGU1Nk5pcTJMMk1jNzFsTGlXV0dSazZWWkE5RDc4cE14Y0tuR00xQVR1VHlzT0dXZzAyc09iWE9FTg?oc=5",
-      "published": "2026-12-21T07:47:17Z"
-    },
-    {
-      "id": "bd5ff388614c840c",
-      "title": "شاهد | \"من يريده بعمر 42 عامًا؟\".. الهريفي يثير الجدل بشأن كريستيانو رونالدو",
-      "source": "winwin",
-      "source_url": "https://www.winwin.com",
-      "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQb3g5ZjNXV2RsMzByalhpR2ZFYzkyTFZzbHhJMVk3WTY0UFJQemJGa0FtM0FVZ2NwbHBNRWZKcHNsY2RwX2J5ekVVZGlUaVJwd2lnaU5lQkRLVVFjVVB1NXFZMzc5MHVxOC1CNjFPWGQ1TXl3RWpLSVo3a0ZpX0txOVc5NGJwZFNwcExRc3kwVERsSGFUUXBSQWFKRXpzOXFPYjhjTGNubTlQWG1HdWpkYVJ3R0FwTWplSmJFY1hhN2pZZmZGOHFBdlg2MFJiLXNBN0thbWwzOUszZzNLUU5sTENndlR1V3IzZkhIZXpHdVhMSU5yQ0s1T2l2elFEUkVSUXlEQVRPLVZsdm02X3h1cFdXa0lBN3J3S0U4UU9lVVNWN3BSU0t0ZTlXZjVLd2pRSVVrTkFDMGV4UVljMFkyUkU4OEVsMG1JeHBqS1BYNXlRTzZFUGRyOUdvbzltNEw2TGRabE8tNlo1em9tQnVwd2xBdGJPMlNXNTdJVUo3bExqMW1vZVlnZlJiWWhvSVVFRlppMDY3N1pWdU1HYU9ScEZCd1Y0X1hib180bFowR01LOHo0a19BN243RXRGSmJnYUZCM2Z4VFh2VDVZQTFTYTQ1N0pwQQ?oc=5",
-      "published": "2026-12-21T07:40:23Z"
-    },
-    {
-      "id": "a254f51f9107d37f",
-      "title": "شاهد | فهد الهريفي يثير الجدل بشأن كريستيانو رونالدو",
-      "source": "winwin",
-      "source_url": "https://www.winwin.com",
-      "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQb3g5ZjNXV2RsMzByalhpR2ZFYzkyTFZzbHhJMVk3WTY0UFJQemJGa0FtM0FVZ2NwbHBNRWZKcHNsY2RwX2J5ekVVZGlUaVJwd2lnaU5lQkRLVVFjVVB1NXFZMzc5MHVxOC1CNjFPWGQ1TXl3RWpLSVo3a0ZpX0txOVc5NGJwZFNwcExRc3kwVERsSGFUUXBSQWFKRXpzOXFPYjhjTGNubTlQWG1HdWpkYVJ3R0FwTWplSmJFY1hhN2pZZmZGOHFBdlg2MFJiLXNBN0thbWwzOUszZzNLUU5sTENndlR1V3IzZkhIZXpHdVhMSU5yQ0s1T2l2elFEUkVSUXlEQVRPLVZsdm02X3h1cFdXa0lBN3J3S0U4UU9lVVNWN3BSU0t0ZTlXZjVLd2pRSVVrTkFDMGV4UVljMFkyUkU4OEVsMG1JeHBqS1BYNXlRTzZFUGRyOUdvbzltNEw2TGRabE8tNlo1em9tQnVwd2xBdGJPMlNXNTdJVUo3bExqMW1vZVlnZlJiWWhvSVVFRlppMDY3N1pWdU1HYU9ScEZCd1Y0X1hib180bFowR01LOHo0a19BN243RXRGSmJnYUZCM2Z4VFh2VDVZQTFTYTQ1N0pwQQ?oc=5",
-      "published": "2026-12-21T07:40:23Z"
-    },
-    {
-      "id": "d120a53b5ce5f904",
-      "title": "النصر السعودي يحسم مصير إنزاغي مع الهلال",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XZElUVFhYOFRnMXFMYjRfMWFYQlBnYnVIVU5kUU83NlZXQmdRNTZ4RWpCUmxuamk3UzdJV3B6Qnp6dW90cXhHd0ZlZlMzdk4x?oc=5",
-      "published": "2026-12-21T07:25:29Z"
-    },
-    {
-      "id": "a241f31e44ac257f",
-      "title": "\"تونا نقول يا حلوكم.. هذا إسقاط واضح\".. بالفيديو: الفراج ينتقد تغريدات نادي النصر بعد فوزه على باختاكور بسداسية",
-      "source": "صحيفة المرصد",
-      "source_url": "https://al-marsd.com",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OSm1HckpRU19MSjBhdjVsU1pSNmVtNUx6bGhfajd2MHpWcHhZamJOcXJfX2FxUWNvZDhOUGRPZWN3OTVoRDVJY0hySQ?oc=5",
-      "published": "2026-12-21T07:19:23Z"
-    },
-    {
-      "id": "3cb7be5ee7b93ce5",
-      "title": "النصر يعبر الخلود بثنائية ويضرب موعداً نارياً مع الأهلي في نهائي كأس السوبر السعودي",
-      "source": "المشهد اليمني",
-      "source_url": "https://www.almashhad.news",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZNUg0cnYtWElsejBfdEc4c0ZOVmgzdlVjaXFvbmdpVUNGWEdnQlNkMTI4RG56QUVVT3cxT3cwYjZiVHhDUWFUZHRHUkVydDQ?oc=5",
-      "published": "2026-12-21T07:15:50Z"
-    },
-    {
-      "id": "642a48917cc5aa9a",
-      "title": "تقارير ترجّح ظهور كريستيانو جونيور مع والده في النصر خلال يناير",
-      "source": "Shams TV",
-      "source_url": "https://shams.tv",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBnVXphZnRyWW5RTkowZVRJSTB3azJ1b0dxTUtoNlFhVnd2RHBGajNuY1hRRzVrWkNrZENEUWVpcW1iQWdjc3FsTnZ3?oc=5",
-      "published": "2026-12-21T07:12:22Z"
-    },
-    {
-      "id": "da914d21120c96c5",
-      "title": "بالفيديو.. العويران: شعبية جماهير النصر في الكويت أكثر من الهلال.. وجمهور النصر الثالث عالميًا بعد ريال مدريد وبرشلونة",
-      "source": "صحيفة المرصد",
-      "source_url": "https://al-marsd.com",
-      "link": "https://news.google.com/rss/articles/CBMivwdBVV95cUxQbFpHa3ltcHhXaDFnVWh1dlFXQ25HdDVCdkVTcGxtWWk3Nl9mUXdnV28zajNUOV9PalJQOWMwUjliUk9pM0hFcW16T3U1WDNQYjJ3R3Ric3ptbU1CeTF1VVc2Q3NGRzE5dmxMci04M2U1ZHBBem42WmlwenZXZUcwZXZhRThDWmJwQ09qaDBRUWVlTWFnUkxnUVVJSFI4MVExMmpSZkR2RFdROWlyQldNV19nRVJoWUxWX3pGNmNVXy1RTmtjeVhRQ0dVNURzZklhVnZldTVhd0ZwQWFqSlhBZGU4WUFoelBxWWtqOGF4andGbVJ1Wkl6aWZtaENMdmgxQWNwVVBQVUZELWpueHRoS1VXLVBJTGlGVzNuTV9tYWhUd0syQW8tWXFDZVI5N1IzLTY3emxyOFJjMGtCLVhveHpvZlY3RmZYMjV5N3ZmTk1RamdKemN5eTJBQUVBMG10ZEktT2F3eVRvSU05OWpSMHpyN1hDOXQ3Y211SThTQnJfVnB3eldoUjQ2NzQyb2ZrUlRQYVJNOE5FSGhULW1YZ3lqNGZCWWNOWUJwWDdZSllnM1FmeWxvVHdFSTZ6VE1fRGZ6REl3a192bGRaZjQ4bEJ6dEhLQi1yLWJoeXlDM1dLVHl1ek8yTEo3REVhVUlPWndHWUR4SHU4WlFZTi1DVUNncWI5Z0l5M244elNOekRMLV94c2ZVOWtoc1dSbUdVYi1zeFc3UTFHcGZwRm9HbmVkT3BtY2VJWTk5aGRieEV1dWJvb3hSbE9udnRjN1hVdWtIQVctVHhqRFBodTF2MVdSQzRoVVlHWEVOVWEwRy1Xb0diR09JaHh0UGdJQzVscUhpYVk0TE9icEtzVTFKR0c4XzFkbWJXYnhrQjRyVjRqdzhsT01lcWJhQ0lldTI4OVNfLUx6aVZPdU12dU5WY01tTDMxY2xJVEVfemR4eFM4TERBUTdiT19nTkkxM1pINXUxMjZySzc3RnJfc0tuZ2M5SUFhLVJKa1hYbHVYSWxkby1vUk1nLVhsemcyR0pfcjBnTXpsUzlpNXE4QUNCeUpXWGtwQzZORUxweEpLenlaUWgwTmZaZ2h0dVhuZ0ZCOGhMZXJuN190MXhvOHBuSnhhdjBBTjdiT2l2Rkt6UDB6ejl2LXk2d3FNS3U5VlJRR2MtbTBZUzZ3MlhkaUstQWtlRjdoWWlGbk0zMzRLeXNtMnNqVk90SWF0X2YzNVdpQXNldzY1LXlzWUJnZ2Z4dVVkTnR0bjZzbEpuUjZuaw?oc=5",
-      "published": "2026-12-21T06:01:08Z"
-    },
-    {
-      "id": "0d1706d323c41453",
-      "title": "بالتاريخ.. موعد لعب كريستيانو جونيور بجوار والده في النصر السعودي",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsS0VVWFk4X1dhcFN3Y1lZdTNmM1BDQmJQR3BhSFh0cm5NM1NxTGdhazZ0UWx4by1aSUJmUVBBSVUxclgzaFU3YjhkaHN0Q0Fi?oc=5",
-      "published": "2026-12-21T05:39:52Z"
-    },
-    {
-      "id": "a8f874a470815bc7",
-      "title": "نقلاً عن مصدر رسمي بنادي النصر.. بالفيديو: خالد الشنيف يكشف ملابسات واقعة رونالدو مع الطفل التي أثارت الجدل",
-      "source": "صحيفة المرصد",
-      "source_url": "https://al-marsd.com",
-      "link": "https://news.google.com/rss/articles/CBMi5gZBVV95cUxOcndJb1RHUGtWUGlja2hlc2gyZDdrcGVrTDI0SUFZN0JDWl9DWEtkN2hhaUJFVl9sV25QbXlBM0pBRkczRFpId1pVOHFlVkpoMVlrOERNcFRsSzVuYmk0RWoyMTNrWTQ5VUdOZWE2MFV0RVQ2STBGQ19ycnhQOHg3M29fR2hhX0RDcVZ5VmRjTDFPdXJQck5rWVBqZW9fdWZtLURKWmoyTzdHZHNnLVlEMXQyV3l3ejlINHR0UDdoR0FkSzdJNmFfbFRiYnQyeVROYWZ5VDU3d05FaGs4SlMyYzNNd05qdVdOMGpjd0Y0RHpCOVRhTjJfQ3JacUEza0NCcVhwSVZVcmxUcUZwaWdJUzk0cTNBZmhOcGNsRnZXOG9TeXRUdk4zZFVwZ1prVElKcWhOeVVKdlNYUC1hWEdzbGJLQWlnVi0zYVQwbXhiN25RY1NxVzc2bU40RU16QjZrWU1nZzdPQU11d1VfbEJ2ZEFHc1lTZnIxVkZzTHRONkNjeFpVUFhFemE4MmRMNUFLeGdnRmV3Ri1YdUkzODhMS0k5V25vMmE4Qm9va0JRM25mSkhLT2tkM2ZTTFVNbUJjZllXX1ZpN0s4VjItZl9MNjVISHBhMHdjWXlrUFE4dTdOalBIblU5S1VFdWZKZDlCZjMwX3dJYjJ2cUlaVXRpcHZqTlZvUjk1WTZuZHdoeG5wQkNxTG50S2UySWRBWE5RcDRPeHdsdmdkYVNiWTlBRlRFUnF5eXhScG1CNVpST1NjMTRZVHg1RXg3QUxId3phYmU4OTd3ZmRpSFc4SHRNOENlWDFpaTVDa2NidHE4MElJanpOaFl5d29BUVBVX2tDN3ZOeno5aGxfSEkzdldCaU5IRGEwbUswaFkyUmQzU04yVGZMT2JpUVMxUDB6VkppM1FocVdORV8wUU1oY3ktQnVhSHB0dnR1NzJCWFZNOXJtQXduVFdOcEJ2VWpoMWhqVXRONUlmbGFFNDR5amdYQzByYTZDem92WHhPbENMeFRpanJzVlNzSTJxU3JyNFY2QVItY2hLU2JPOHUwckhaZHVPTGt0LW1nU05ocjNiaVNFVDc2TXBmV1Uyc0d5bUEzUUstQVo0b2ZqVFRncFJOaVFhWFBPVzJOeHZ0U3BfVngtajhoM1E?oc=5",
-      "published": "2026-12-21T05:39:04Z"
-    },
-    {
-      "id": "c9fec99aedfb1718",
-      "title": "ثلاث مواجهات تشعل منافسات دوري روشن.. والنصر يواجه الشباب في قمة الجولة",
-      "source": "صحيفة درة الالكترونية",
-      "source_url": "https://dora.sa",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhQTNscWtQdFJNd01hMnJsZ2tEWnk0RnR1MFRYS2duR0daQ204cWhlQldKYklhSGhzSmhz?oc=5",
-      "published": "2026-12-21T04:31:36Z"
-    },
-    {
-      "id": "087b66e8d334ab02",
-      "title": "النصر يهزم الخلود ويضرب موعدًا مع الأهلي في نهائي كأس السوبر السعودي | التلفزيون العربي",
-      "source": "التلفزيون العربي",
-      "source_url": "https://www.alaraby.com",
-      "link": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQNzg4ZjdQeUFDaXhlSWFNSG42YVRQQ2E4TTk0NUk0MzEtLS10Uk1teFk5SWlLS3J0amFzRlE1b2YwYnQ1SlB2NXVUbWVwT1lWVXp0eFR4R2F4Q2tqWXhiaVBhOF9GQWlTTWVlbFNUU1lZazZ3YXNneU5pTzdzR3VjS2pYRHhkNzRyWTNkMUZwYnltZkVNam54akVFaTFweTZHcnBHVFRLeW9sMktya2JNbVhISUg0a085dy1JSXRTeF84NlhLSU91V05jNHZWSjNiUk9sTFlPbF8zUEZGaGZ2aXU0VFpIR04td2xxejlNOXkxeUlaOTNvMVE0WHdaa2VnNXBpYk1oaGZQZ0NHckFEVkJJVTU1RUQ4c2JTN0o2TXpWcUdldFJJaGpWWFVGbUZpUjYzVG56V2Q5Y1BGMWhDRkdRQmt2VWRPb1MxR2RNUW9QTDVoby10bzlLSUFTdGp4U0lYalJDOU9nVHFEbUtEOGF0bU9URjQ5NHVSb09TdmNublNraFh5cXRhLU52QUJHeTR6MUFKek9wLXc4RzNRV2JnZlMtenB4T2VwY3ZHSkNEelNjZU01X3F1YlA0RWZhN2o4RXN2U2E2OWd6aEMxWUl5SlA1V2d1NVlpMmMtTXdyNlcxS1RGakhyTXFReW5LcF9taDJEUzhvT3NnSV84NlIzWWNBbkpvU0ljQ2ZQeXJaOFFtY29zMndB0gGfBEFVX3lxTE4wX1hoMzM3WUZ2QlZlOHpPY292ZUp0VWRNMzFXRm03Q29pOFZMQ2RWMHlzREdmOXdDSjBRYVpSZlRoUGpZd2MyVUYtcy1iVHVwUmQ4RHJRMWcwaGpBVkE5N09BNXBaWTd3VnBmM2FCcml1SnRZQ3lMNF9SYU1PV2swUlRXWFQ2REJDcHdlaDRtMzFuZEZOb2ZPRWlNOFl2TDJ2cHQxZ2tnR0lEdWVkZ2pqWGhCVGhiUEdoLVFsVFNlVEdRQTJMdHpNNy00UFduWkR6ZmpVN2RmWjFmbXY5bmVvZEpobzRIUWp4bkJlRUVCY2VDYnVLMXBSUEo3aVJNSUtEbkJENVpnMjVEdzV2MlFxbjUzdDlUUWpiU3ktekZJd1d3elRkZlJwS1M3YjkwZFc3Y2VlaVNxRmszNFdKQXJuNjk3dTlnUExfbFBoQjhhVHc4UWgzS1J5M3dxRFgtOXpiOVdKWnV4SEJzZFctc1pLZTB2VXl1LVJMYmpJdjZjWDV4YWliRGdLWS1VNERjYUJjU3lIYzFuNHJLVW43anRLQTctaGtFOHlfVGRkZTNoT0gtNExQR0x0eG9FeTJIUS1DcXoyM3lZejlBbEkyNjNCYzVLWWJUUmpoNGpqdjhISlZrZE14Qks5N3BLbFRrT1ktMV9mRzlKTF9aSW5hRWNBTDNaWnF3MVlyelByZTJGempGUFlJbGZkUkhLNENqRQ?oc=5",
-      "published": "2026-12-21T00:58:29Z"
-    },
-    {
-      "id": "2338a71e68c861be",
-      "title": "بالفيديو.. الفراج يعلق على تغريدة النصر المثيرة للجدل «يا ضارب الطبل.. طقّك غَبِن».. والداود يفاجئه بكشف المقصود منها",
-      "source": "صحيفة المرصد",
-      "source_url": "https://al-marsd.com",
-      "link": "https://news.google.com/rss/articles/CBMi3gdBVV95cUxOcDlxRzh4clN0bkZIWFlUdUdjXzNvYzBUdzIwX0t6XzQ3b1lfaW9JR3BLYnp4cFh6dmpJNVV4VElaUER5d3RBRG9WRXFvY1NkT0gtamlibDFRTllYanNNejlXbFMzVXpmMnJIcEhKRFY4eXNKWFJILVJYX0l0SWFnZWxnUk1wYW9Wa1lYbTd6Y3F6NTVZZFJmUkNjNktUQzAyTGpuVUxIQThVQVpuQnpJdFZMYkFubVRFVkJUb2RBT1BiWF9zenl2NDhXV28zVVZha2tTNm5RTlVMMC1qRlZraTUyanR0eHgwZ19mR3dOaFRCcXhGM3FuTjRkZEhQRlVXZzgwQ2N4UEU3R056NVlieDJmMXEyTUl0SWlrWE82WXJjTFA3MTFHT3hPR0NPTDRuVWZZNk9IS1RvRXNIdVhtZjVnWUdWTlpyajNLMVFqcGdfVDljeGtfdzcwZUI3ZDVEa2I0blR4YXNxaUVqU0dCa0QxRGlJdk9uT3BURGQwMFo0aldFRl93VTJmZElSZEplLVF1VS1GeHZRRHFBeUEyajIyMzlYMXF2WDYtQW5iNHYwZG9wNXJfUUJJeDNuOEVuY2lJeVRCRG5ra2t1ZE9OdVphNkE4dEQxdkxBcnlvMVpyZ3I1ZUVieHhDcGxzTmtIYWM2bFpYckVQLU1xOU5admRqOFM4WVFVclp0TkdaaHMwZVhNanRFbGRjdTJVVERoS3Jqd3VqaFdNOXZBWTBBT1M3dmU1YXFiZ21NTEVUVVNxZE5HZ3BnaEcwUXZWYXhaYTdwMVJJaVJib2t6NE9SUFVzWkFZazc5THN5aC0wWG8wbXNwRHJ6M09kYXVMRWlZNEtOTlJMenRRZURPeDROemhEa1BKRHhLYzh2NGR6ZTFUYzR3Y0xtdlZ3UkdVN283V2EtbXMwZV9UREhRbnhnQlZLdFlPYUR3T0g4Z0pjeEx0LVhiYmhScWpiYmJsSWRPSTliZzFnOW1YaVktUW43SUlPN3lJeXRlTUFKNFBOd1cyYzBWdm5QNm1lZDVrWDRheDVjNTFUWEIwLWVSZU9LQUtVTGZxeXdRR09UNXJjSVlUQnBDYTBEUURyVDVCNm9zOWJqbjJyU2ZJaWt2c3hPb0FmWjczVmdlX1E0QzRyOXQtTUtlbUpFY2VHOGVScGdkS2N0cWlXRnJNdnBDd1F4LVNDNFc4WWlIV00zal83ZnAzLUF1Z2ZhRjlVWlhVSk1xTlM0NDdrRjhTeUc3NUpxN2I5Zml1dlRCLTJ3ekR0aUFrSVE4NmswUzdKVVRsVVNXRTM5S181V04tWmp3Qnc?oc=5",
-      "published": "2026-12-21T00:47:57Z"
-    },
-    {
-      "id": "18c7e13068066862",
-      "title": "\"ما شفنا إلا قميص رونالدو\".. تعليق ناري من وليد الفراج حول شعبية النصر بالكويت",
-      "source": "إرم نيوز",
-      "source_url": "https://www.eremnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CWnN6bTUwLXlxcnB5VEFYVC1mYVRDMTVXQUJ1V3JLYnhVYXppcHdodmZOVzlDU25LaDRWTmo1MXhNa0xLd1N1aTV4dzBPcTBZ?oc=5",
-      "published": "2026-12-21T00:45:00Z"
-    },
-    {
-      "id": "3b9e678302eb52dd",
-      "title": "ساهمت تمريرة رونالدو الحاسمة، إلى جانب مساهمات جواو فيليكس وماني، في وصول النصر إلى نهائي كأس السوبر السعودي.",
-      "source": "Vietnam.vn",
-      "source_url": "https://www.vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2RmQXJja3ZTNWJLN05oc2VYOXZjOEcxRWMxLV9tTFlwbDRhUGhMTU1VWUlmLUUyZUVTMjJ4LVdSdFp6Q2lGT1RjazZ4UWtnNnpXRUhGLWlZc3V6dnliQWIwRklEMTRFRzB2cnh6MXhlUDdlb0xza21yNzNSeENVYWJ3OGtJMzdOa2ZyOFFDV1hVeURYMUpKQTJ4ZlVmeDBTOGl6bVo4Mm83ZzdNdUVv?oc=5",
-      "published": "2026-12-21T00:37:59Z"
-    },
-    {
-      "id": "fd7affe6719f2afe",
-      "title": "ترتيب دوري روشن بعد الجولة 13 :الهلال يحافظ على الصدارة والقادسية والنصر يواصلان المطاردة",
-      "source": "Elsport",
-      "source_url": "https://elsport.com",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wZVJBd2cxMHBvYnFveXJSak1HRzBVeERBSGlRdTkzbW8yYVVvVkltR3BCbXo2bjh4RmdESUNwWXhBd3M5OFVOQmZtekhneWt0Y2lKaVVMMEhhOEJ0Wkw0WGNB?oc=5",
-      "published": "2026-12-21T00:00:35Z"
-    },
-    {
-      "id": "5334898265211ca2",
-      "title": "قبل نهائي السوبر.. بوستيكوجلو يحقق رقمًا قياسيًا مع النصر",
-      "source": "Kooora",
-      "source_url": "https://www.kooora.com",
-      "link": "https://news.google.com/rss/articles/CBMivgRBVV95cUxNZzhGNk1aSThCdjVjZlFRMTBXVHJKQ0IyRXpHUVNCdlJ2UFNBVU83Y3RabjMzY2JPcld2TWdyUlNsN0NRaUZ3ZHN1NDRvdkZkNmdMN0VyMmhOTjlvWFRMajh1TDFqYnhzZTE3RVhacDNzOWR1X1NCMjhwTlJfaXQySi1kOFp1ZkZqNmpsb3JLOGY5dHhuS1hRNExfTV9pZmtBMEwtRWtIYzh5V3BiNDFmc0tPcVBrc1hMZThhcWM3b2lCb01mZ1cycTVjRUpkeFRFTG9IWWNYZ1RCSTVTZ3Jkb3FVZXh5RXQ1U3NrdVpBdVN2WlFDZXI3YXlKcXl4ZU4yMmM5QWRnaW9rM0hwaDMwS0l2bzJ6NHVTcEJGRkJLR0Z5eXEyd0IwY0dvSEg0V04tWWpXR3lmMy1VSjE0N1cweEQ2ekcwUmVoUWF5REROdTBrcWNjOEZ6aDJFdzZWLWRZRGJ5R1Y5UXprT1NzU1pXRGdpdVZmWWZmQ1dQSXpMd1pZckdwT25vN01yNllkS01tRTlnZnhtMGEzalUxeXpxNUxsV04xSWFlS0h4cDc5a1ZGWUUtbFlmWmhtTFdlT3hjWnhKRElHRDBqdDFOemE5UWc5WFlocVYzM2RlR2NGRV8wSGx3ZFl5djZYbEh0M3JzS0EtOThMbHNBdmNEUmxkak9pVXI4aHIzU1JfRXBXYWRCTlZTTFhRdDlrY0Nkd3hqLWtMRmxFaHJWOVQ1Q1AyZHZaRGFxQkFoVXpqOV9n?oc=5",
-      "published": "2026-12-20T23:12:43Z"
-    },
-    {
-      "id": "0a4db1939a924b46",
-      "title": "بينتو النصر الوحيد من الدوري السعودي بين أغلى 100 حارس عالمياً",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQSW53WGR4NG5TTjB2ZEhUWThpOGlQd3hmdlF4V0tMbm8temRhUVQzamNoS0hibVN5YkZ4YU9haVBHUmVUcmE3Nk1qeUZJeVNWQTgtUXo2SkVtenVvWXZxRXJZVlA4aW8xSF9JcGhTNzIyalZ6dGRxRlpZYzc0R1k5YXlacU5NQzNvT0dSN1pwbkFTTzc4MXNlcVVsaXhZY29aNE5KelNhekF5MGZ6a1doVmNoVWIzOVMySlU5S1YyT3hXMzlMWmZSeTg0LTJFY2JocVE5QmNQeEREWUxCMjVqdGhieTR5T2FPc1FVZzhNT3RJLUk1VEZvVzZCV3B2Mi1uRFJza1JSOVdKQnZ3bkd3elFLaWJscjR3bzJ0UkJIbVJKZVFHekVSbXctLV9nWDhYOHllNF9JaFkyaEVycDNzYjNHSFhfY2V3MGVnOUhxRGVQU3hSdWFoSG5UakhiN1hQSVdweHpGQ1pMNW5kQUlvdERVLWdhcGJSRlc3MXpOM1JuUmhZd3VTdDhjSjY1ZW1hdXpmaHJIWTFCLUpFUWRZbHYzMHg4Zi12SmtDeWZKS0xPVzl1MUd5WGhnMGVXSm9KS1FsMi1BTC1NZ25VQzNZaWZVM0dDcEtUOHZKblFJZ2pGN01SdVFkVUFiOEtBd3M1ZnlvU3FJaWJaV3BWUi00bm9Ca01nZUt3b0lGOXFzbUIyX3ZGOWJ4UTVpZTJUcTZnMEp6R3ZHbEM0ODZFY3Y3Q0ExVktGcjNPYUlMSzh1dmFiN2VVdjFZWHBoTVY3eU1jNVgybkRKS1lxeDlrV1BPVjJRQmRQV1hWbHdnTTVB?oc=5",
-      "published": "2026-12-20T22:43:28Z"
-    },
-    {
-      "id": "1b90094147e179e0",
-      "title": "النصر والقادسية... تعقدت الأمور فحسمها «الدون»",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQdmJ2MVNnOFhHSHdpdTRtQ2dTbmpNdU1WVTJYZklCanYwTkRQR0RLNTFUWnNBX3NWVk50a2N6TkZaV0JObi1INkY0SXRKOEVkdWhRSkRldERSeEpRczlXam01YzJxRm16eUJ2UzYyRUNIZE16SWZVTl9kWURPaWZtY25RZUxvZ3BxTzVhNjZqMC15M0RWeGpWSmt4cGNTZ1owWnBpdk5QeGFCeXNpTndpQ1BhYm01c3BuSTExbXlyRTVxYWhnbEtqLVlhQTRIelhXMnNPbkxQM1c4RlZ3ZjJROGxlbW5VR3cxVVdrOFV0Uk44NGE4UXVnSDJBTjBGb1RnZFR3bk8xOUZkcWlLenhkNl9ndU9TWE14em5Bc3daZnJ4LXIwWjZOcS00M3FHSnBtRmVKcm1BNDVkMm9OSWc4VWtjcWdIcUxIOGtrWXJjWUxjWDFlVXhqZGRMdjJIQnNlOUtVb1FpU1ZPblo5UUwtZWtVRTZ2MmR2bkhRMDdZeWlTNXNGZ2pWQXJrR0VRS180Mk9nUi1NWm95MjlLaEZSQVAybTZfTW05bmpKVlpsM0czQzFjaWZ4TVlBRUtlU3hxRkx6bllPdjJCWnlrZldSenNfYm5YOFRSc3lia1d0dnZtUUkwTWJORXJzbk9FdVdqbTR3Y3IwWHY0alk?oc=5",
-      "published": "2026-12-20T22:42:55Z"
-    },
-    {
-      "id": "39630dc9f67f6572",
-      "title": "نقل النجدي لاعب النصر إلى المستشفى",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOMzZ2WjJBeXljZHVwRFI5ZVRVV21qQVBaV1pzck5NM2h2ZnJvRTIzTXYyUkZ1N0tSejBUTlNBWnYxdWZYYWRBX09zV3lPQ1c2cUl5Wm1OSFdraXlVYWV5c3NGV1pBX0JHQVkzeGZLcVo1SDZuOEhDUXhCUjFVZlRHX1VCUjljQUVSVDVyaUg5TVNCSDlxWXFOZWxON190bC1qNkVzU0hYaEFWY0c4T0haQkMyblEyR25MaW1zMTBaY3dGRDZCdXVDbUJwN2w3WUJVd1FtR2NXSGZCM3BGWmFEcTNzT0RkdkxiZ3VjMzFWd0xjVW9XUjRiUVhtQjVueHIzaW5LeHFhU0lvdGJ6RFNCLUY0SHl2RzFIbHhRdnNPN2pjWlcxbGduV2JteUNmTXIwUmFlZzQyb0FFSkFaelZ0blVxazExUVZNT3cyUEFkUU9nWTBvckswTkxYQTR0V2lzVDE3aUh3WWQ0bFlxMUxRcVM4VU5wNVNkUmFzOUxXZFFhZWZLMTduSktxYjN6aXVva0Z4dC1yUElEN2JkSk1hSHNIdF9QRzVoQjhKazZJbnVseWhMdzVPSG9NQW5GV2I5SU5J?oc=5",
-      "published": "2026-12-20T22:41:03Z"
-    },
-    {
-      "id": "18a1e96a38337898",
-      "title": "غياب إداري يحرم النصر من التصويت في عمومية رابطة الدوري السعودي",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMiigVBVV95cUxPMW5fVWxITU9pcHZLc2pndEMyOTVNVmozaGZPMmtZdXZ5aFVOLWhTZ01zOVZHLTZTYi11Um1oekdTLTlMVDVsLXM1cFVGMUZnaE0yTGxiTzE3eXI2RTZ1aEJ0cUl2YXpEaDFvWHVMeGw4N0VQM3J3ZUNwSmNQQ0dWV2trRk5GbGpNamJZUEJKUjFaaW02dlFnQ3ltQkFnQk1iMVJtdEJvMjFsTllnLXJjWWZtNFI5NkdHblpvZ1VsRS1kZW9oTXdVcVB2RzNFc3ZVUE1DSnZQTUMyQjJKcjFkQVFIdDhjTkZoUUhjZk45YnRtaTQ4QllKRnBUS2MyOUppUkpvc2NrZjJGdFM5ZFRIREh0OU1WU1ctQkJGUmJUZUg1SERobTNLamk2LUhfYXUxajdHQjNvSTFfV3loNU1WMm9QZ0E3LVVMeUxnSHczWl9uUjdrYUNEdy1UVkozMmJmazZPejVWcEVzaGFBMThlcGxtVzhOdXFtVE1zSUZHNEVXQjN5ZXF6RS1YbV9DekpvQXRNSlgzcVNqU0prbDJUYUVlYmY5OEJNY19ld3VaZmF6ZTNfT2p3U3VsbEd4cTQwQi12RWJ6OW1IU3hzWWpsQ24tOUV2VXpMeWlFdlY2c19YZjdBeHBuaEdpTy1BTVd6VTB0T2lPZ0lRTnBMNDltZHJGc3NWN0pVbm4taTJ2aE5iNDhDRDd6X2xjblIyOUlxX3ZMQ3hLNWtUaFgybXBhOURveE5jU1dvcUI2VjQ0bmxIb2ctQmNkZ2VkUGJzLTFrcmVXLTEzM01HLWtNQUJvTzRIeTRWNWVuOE1zb0VOV0hhWnZDVElhWGRrbU01d0wxYnduWVItS0dXdw?oc=5",
-      "published": "2026-12-20T22:39:54Z"
-    },
-    {
-      "id": "66e966b1fc117bc7",
-      "title": "الدوري السعودي: النصر يعزف برباعية ختامها «لدغة رونالدو»",
-      "source": "الشرق الأوسط",
-      "source_url": "https://aawsat.com",
-      "link": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNVzFHZ3RKNGxXb0N3SFNoV29PYmRVZFdkeVUzYnNOV1JCdktTNmpNNktQWkswaW00NDJsRHh4blFRLTFIa0pqbnV4M0lGOTBYcjJBMV9sSC1tZXVveWlJYzU0RjUwOXdnUWlzbHh2a3I5Q3NxR1pHU1UxWk51SVhzMG9IQkhoQ2tudVo5cnlxMHNKVEl0WVZRVzRMN1gzODlVeVZ2UGVuZHNUTDZtUE9fNFE1TjFkT25abmhTWi1QYm5TNm1ucWstQXJYQ1hBQi1ydENSQjc3R2U3QVFEaVV2V0QyWHFxSjhEc0xyOTBVbU92Yng4ZHQ0UTB0Y0NhS21IU2Fla19vZ2tWdXgxTDN3bHJOUnJLanFRTldKM0xHVWdfX0hKam9DcUpHbG1OQ3NDaUc4Q2ZVRWoxQ2FaRUZVeXpfbkJjMHZXMFcxN1dBTjkzNmQ3MW5wOEZEczlJUzBKR1J0cWIwMzhkUzB6V3B4ZWJ2ZUh0RkNERlJhVFJFc1hVaGY4bzhkZmRKZk84OUdKLWh0THRQc1NHMXpJTGh5NEpQRTBRV2hhWGkyZkVFWmpGeVZHck5MSlVid2sxNG95VlhOUzVJTklnWHVCTmM0NzFMS0I3dm1YQ2dCenBhVm5MNjFoclpFbGMyLWwtMXJzT0FlZXJjWWhCUUpRVHRkWWE1aTJBZ0xVSENkWUcxWjZ3QUNuTUNtRkhSdFlBOWZlWjZTaE9wM3JmNVp2Vmd4WFY4UGJFa3RickYwYXd6b1luT0Y5TWFIdjdfOXQwUQ?oc=5",
-      "published": "2026-12-20T22:32:30Z"
     }
   ]
 }
