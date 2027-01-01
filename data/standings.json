@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T07:13:52Z",
+  "updated_at": "2027-01-01T06:59:23Z",
   "tables": [
     {
       "title_ar": "دوري روشن السعودي",
       "source": "ويكيبيديا",
       "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Saudi_Pro_League",
-      "revid": 1393762050,
+      "revid": 1394304909,
       "rows": [
         {
           "rank": 1,
@@ -68,17 +68,31 @@
           "name": "Al-Ittihad",
           "name_ar": "الاتحاد",
           "is_nassr": false,
-          "played": 16,
+          "played": 17,
           "win": 9,
-          "draw": 6,
+          "draw": 7,
           "lose": 1,
-          "gf": 31,
-          "ga": 18,
+          "gf": 33,
+          "ga": 20,
           "gd": 13,
-          "points": 33
+          "points": 34
         },
         {
           "rank": 6,
+          "name": "Al-Ettifaq",
+          "name_ar": "الاتفاق",
+          "is_nassr": false,
+          "played": 17,
+          "win": 7,
+          "draw": 4,
+          "lose": 6,
+          "gf": 24,
+          "ga": 26,
+          "gd": -2,
+          "points": 25
+        },
+        {
+          "rank": 7,
           "name": "Al-Shabab",
           "name_ar": "الشباب",
           "is_nassr": false,
@@ -92,7 +106,7 @@
           "points": 24
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Neom",
           "name_ar": "نيوم",
           "is_nassr": false,
@@ -106,36 +120,22 @@
           "points": 23
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Al-Kholood",
           "name_ar": "الخلود",
           "is_nassr": false,
-          "played": 16,
+          "played": 17,
           "win": 6,
           "draw": 5,
-          "lose": 5,
-          "gf": 27,
-          "ga": 32,
-          "gd": -5,
+          "lose": 6,
+          "gf": 28,
+          "ga": 35,
+          "gd": -7,
           "points": 23
         },
         {
-          "rank": 9,
-          "name": "Al-Ettifaq",
-          "name_ar": "الاتفاق",
-          "is_nassr": false,
-          "played": 16,
-          "win": 6,
-          "draw": 4,
-          "lose": 6,
-          "gf": 22,
-          "ga": 25,
-          "gd": -3,
-          "points": 22
-        },
-        {
           "rank": 10,
-          "name": "Al-Diriyah",
+          "name": "Diriyah",
           "name_ar": "الدرعية",
           "is_nassr": false,
           "played": 16,
@@ -149,6 +149,20 @@
         },
         {
           "rank": 11,
+          "name": "Al-Hazem",
+          "name_ar": "الحزم",
+          "is_nassr": false,
+          "played": 17,
+          "win": 4,
+          "draw": 4,
+          "lose": 9,
+          "gf": 25,
+          "ga": 32,
+          "gd": -7,
+          "points": 16
+        },
+        {
+          "rank": 12,
           "name": "Al-Khaleej",
           "name_ar": "الخليج",
           "is_nassr": false,
@@ -162,21 +176,21 @@
           "points": 16
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Al-Fayha",
           "name_ar": "الفيحاء",
           "is_nassr": false,
-          "played": 16,
+          "played": 17,
           "win": 3,
           "draw": 6,
-          "lose": 7,
-          "gf": 22,
-          "ga": 28,
-          "gd": -6,
+          "lose": 8,
+          "gf": 23,
+          "ga": 30,
+          "gd": -7,
           "points": 15
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Al-Faisaly",
           "name_ar": "الفيصلي",
           "is_nassr": false,
@@ -188,20 +202,6 @@
           "ga": 31,
           "gd": -12,
           "points": 14
-        },
-        {
-          "rank": 14,
-          "name": "Al-Hazem",
-          "name_ar": "الحزم",
-          "is_nassr": false,
-          "played": 16,
-          "win": 3,
-          "draw": 4,
-          "lose": 9,
-          "gf": 22,
-          "ga": 31,
-          "gd": -9,
-          "points": 13
         },
         {
           "rank": 15,
@@ -222,14 +222,14 @@
           "name": "Al-Taawoun",
           "name_ar": "التعاون",
           "is_nassr": false,
-          "played": 16,
+          "played": 17,
           "win": 2,
-          "draw": 6,
+          "draw": 7,
           "lose": 8,
-          "gf": 11,
-          "ga": 24,
+          "gf": 13,
+          "ga": 26,
           "gd": -13,
-          "points": 12
+          "points": 13
         },
         {
           "rank": 17,
